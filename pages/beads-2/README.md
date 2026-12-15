@@ -32,7 +32,7 @@ Every agent Bryan delegates a Bob task to (a TUI launch, a `sase run`, or a rese
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [beads-2.1](beads-2.1.md) | Scheme guard for bug external refs (sase) | ✓ closed | small | 2026-12-14 | 1 | 0 |
-| [beads-2.10](beads-2.10.md) | Install, document, and smoke-test the loop (chezmoi + dev) | ◐ in_progress | small | 2026-12-14 | 1 | 0 |
+| [beads-2.10](beads-2.10.md) | Install, document, and smoke-test the loop (chezmoi + dev) | ✓ closed | small | 2026-12-14 | 1 | 1 |
 | [beads-2.2](beads-2.2.md) | Reserve the | ✓ closed | medium | 2026-12-14 | 1 | 0 |
 | [beads-2.3](beads-2.3.md) | Read-only bob agents requests contract (bob-cli) | ✓ closed | medium | 2026-12-14 | 1 | 0 |
 | [beads-2.4](beads-2.4.md) | Agent note species and bob agents update/list/show (bob-cli) | ✓ closed | medium | 2026-12-14 | 1 | 0 |
@@ -48,7 +48,7 @@ Every agent Bryan delegates a Bob task to (a TUI launch, a `sase run`, or a rese
 flowchart TD
     n0["beads-2: Bob → SASE agent loop, epic 1: named agents on Bob tasks [in_progress]"]
     n1["beads-2.1: Scheme guard for bug external refs (sase) [closed]"]
-    n2["beads-2.10: Install, document, and smoke-test the loop (chezmoi + dev) [in_progress]"]
+    n2["beads-2.10: Install, document, and smoke-test the loop (chezmoi + dev) [closed]"]
     n3["beads-2.2: Reserve the [closed]"]
     n4["beads-2.3: Read-only bob agents requests contract (bob-cli) [closed]"]
     n5["beads-2.4: Agent note species and bob agents update/list/show (bob-cli) [closed]"]
@@ -84,7 +84,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.beads-2.1](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.beads-2.1/README.md) | [beads-2.1](beads-2.1.md) | 0 |
-| [bbugyi200.athena.beads-2.10](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.beads-2.10/README.md) | [beads-2.10](beads-2.10.md) | 0 |
+| [bbugyi200.athena.beads-2.10](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.beads-2.10/README.md) | [beads-2.10](beads-2.10.md) | 1 |
 | [bbugyi200.athena.beads-2.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.beads-2.2/README.md) | [beads-2.2](beads-2.2.md) | 0 |
 | [bbugyi200.athena.beads-2.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.beads-2.3/README.md) | [beads-2.3](beads-2.3.md) | 0 |
 | [bbugyi200.athena.beads-2.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.beads-2.4/README.md) | [beads-2.4](beads-2.4.md) | 0 |
@@ -94,6 +94,12 @@ flowchart TD
 | [bbugyi200.athena.beads-2.8](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.beads-2.8/README.md) | [beads-2.8](beads-2.8.md) | 0 |
 | [bbugyi200.athena.beads-2.9](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.beads-2.9/README.md) | [beads-2.9](beads-2.9.md) | 0 |
 | [bbugyi200.athena.beads-2.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.beads-2.land/README.md) | [beads-2](README.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| dev | [`6e70640`](https://github.com/bbugyi200/dev/commit/6e706407f86704a595969cc6e2b468c9d0a20287) | docs(readme): bind dev.md tasks to agents with the #bob macro | [beads-2.10](beads-2.10.md) | 2026-12-15 03:40:31 EST |
 
 <!-- sase:referenced-by:start -->
 

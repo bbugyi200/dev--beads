@@ -21,7 +21,7 @@ agent-chip: a display-only chip after agents/ links that reads agent-note frontm
 
 ## Dependencies
 
-- **Blocks:** [beads-2.10](beads-2.10.md) ◐ · ⧖ 2026-12-14
+- **Blocks:** [beads-2.10](beads-2.10.md) ✓ · ⧖ 2026-12-14
 - **Depends on:** [beads-2.4](beads-2.4.md) ✓ · ⧖ 2026-12-14
 
 ## Agents

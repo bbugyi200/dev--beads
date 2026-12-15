@@ -21,7 +21,7 @@ extref-guard: in sase's bug_links.normalize_external_ref, only http(s) URLs reac
 
 ## Dependencies
 
-- **Blocks:** [beads-2.10](beads-2.10.md) ◐ · ⧖ 2026-12-14
+- **Blocks:** [beads-2.10](beads-2.10.md) ✓ · ⧖ 2026-12-14
 
 ## Agents
 
