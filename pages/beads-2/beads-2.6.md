@@ -19,7 +19,7 @@ bridge-skeleton: create the repo through a gate and scaffold the bob_sase plugin
 
 ## Dependencies
 
-- **Blocks:** [beads-2.7](beads-2.7.md) ◐ · ⧖ 2026-12-14
+- **Blocks:** [beads-2.7](beads-2.7.md) ✓ · ⧖ 2026-12-14
 
 ## Agents
 

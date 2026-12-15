@@ -29,7 +29,7 @@ agent-bind: bob agents bind performs one guarded task transaction (note, line-bo
 
 - **Depends on:** [beads-2.3](beads-2.3.md) ✓ · ⧖ 2026-12-14
 - **Depends on:** [beads-2.4](beads-2.4.md) ✓ · ⧖ 2026-12-14
-- **Blocks:** [beads-2.7](beads-2.7.md) ◐ · ⧖ 2026-12-14
+- **Blocks:** [beads-2.7](beads-2.7.md) ✓ · ⧖ 2026-12-14
 
 ## Agents
 
@@ -44,13 +44,15 @@ agent-bind: bob agents bind performs one guarded task transaction (note, line-bo
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:beads-2.3][1] | Coordinate the requests digest/locator contract the bind phase consumes | 1 |
-| read-by | [agent:research.9e.cld][2] | Check phase progress and PROPOSED FOLLOW-UP notes to audit readiness for epic 2 | 1 |
-| read-by | [agent:research.9e.gem][3] | Audit phase 5 of beads-2 for handoff readiness to Epic 2 | 1 |
-| read-by | [agent:research.9e.mus][4] | Research post-beads-2 epics: need phase scope to find gaps | 1 |
+| read-by | [agent:beads-2.5][2] | Need the phase scope and design file | 1 |
+| read-by | [agent:research.9e.cld][3] | Check phase progress and PROPOSED FOLLOW-UP notes to audit readiness for epic 2 | 1 |
+| read-by | [agent:research.9e.gem][4] | Audit phase 5 of beads-2 for handoff readiness to Epic 2 | 1 |
+| read-by | [agent:research.9e.mus][5] | Research post-beads-2 epics: need phase scope to find gaps | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.beads-2.3/README.md
-[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.cld/README.md
-[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.gem/README.md
-[4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.mus/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.beads-2.5/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.cld/README.md
+[4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.gem/README.md
+[5]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.mus/README.md
 
 <!-- sase:referenced-by:end -->

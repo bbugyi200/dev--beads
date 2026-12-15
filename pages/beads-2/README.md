@@ -38,7 +38,7 @@ Every agent Bryan delegates a Bob task to (a TUI launch, a `sase run`, or a rese
 | [beads-2.4](beads-2.4.md) | Agent note species and bob agents update/list/show (bob-cli) | ✓ closed | medium | 2026-12-14 | 1 | 0 |
 | [beads-2.5](beads-2.5.md) | Line-borne agent link writer (bob-cli) | ✓ closed | medium | 2026-12-14 | 1 | 0 |
 | [beads-2.6](beads-2.6.md) | Create bobs-org/bob-sase and its bob client (new repo) | ✓ closed | medium | 2026-12-14 | 1 | 0 |
-| [beads-2.7](beads-2.7.md) | The #bob(\<locator\>) macro (bob-sase) | ◐ in_progress | medium | 2026-12-14 | 1 | 0 |
+| [beads-2.7](beads-2.7.md) | The #bob(\<locator\>) macro (bob-sase) | ✓ closed | medium | 2026-12-14 | 1 | 0 |
 | [beads-2.8](beads-2.8.md) | sase bob bind, refresh, and scan --dry-run (bob-sase) | ◐ in_progress | medium | 2026-12-14 | 1 | 0 |
 | [beads-2.9](beads-2.9.md) | Agent chip and glyph in Obsidian (bob-plugins) | ✓ closed | medium | 2026-12-14 | 1 | 0 |
 
@@ -54,7 +54,7 @@ flowchart TD
     n5["beads-2.4: Agent note species and bob agents update/list/show (bob-cli) [closed]"]
     n6["beads-2.5: Line-borne agent link writer (bob-cli) [closed]"]
     n7["beads-2.6: Create bobs-org/bob-sase and its bob client (new repo) [closed]"]
-    n8["beads-2.7: The #bob(&lt;locator&gt;) macro (bob-sase) [in_progress]"]
+    n8["beads-2.7: The #bob(&lt;locator&gt;) macro (bob-sase) [closed]"]
     n9["beads-2.8: sase bob bind, refresh, and scan --dry-run (bob-sase) [in_progress]"]
     n10["beads-2.9: Agent chip and glyph in Obsidian (bob-plugins) [closed]"]
     n0 --> n1

@@ -14,7 +14,7 @@ bridge-commands: after-the-fact sase bob bind, manual refresh of stale agent not
 ## Dependencies
 
 - **Blocks:** [beads-2.10](beads-2.10.md) ◐ · ⧖ 2026-12-14
-- **Depends on:** [beads-2.7](beads-2.7.md) ◐ · ⧖ 2026-12-14
+- **Depends on:** [beads-2.7](beads-2.7.md) ✓ · ⧖ 2026-12-14
 
 ## Agents
 
