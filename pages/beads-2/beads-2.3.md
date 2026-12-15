@@ -13,7 +13,7 @@ agents-requests: add the bob agents noun with a versioned, read-only requests JS
 
 ## Dependencies
 
-- **Depends on:** [beads-2.2](beads-2.2.md) ◐ · ⧖ 2026-12-14
+- **Depends on:** [beads-2.2](beads-2.2.md) ✓ · ⧖ 2026-12-14
 - **Blocks:** [beads-2.5](beads-2.5.md) ◐ · ⧖ 2026-12-14
 
 ## Agents

@@ -17,7 +17,7 @@ Every agent Bryan delegates a Bob task to (a TUI launch, a `sase run`, or a rese
 |---|---|---|---|---|---:|---:|
 | [beads-2.1](beads-2.1.md) | Scheme guard for bug external refs (sase) | ✓ closed | small | 2026-12-14 | 1 | 0 |
 | [beads-2.10](beads-2.10.md) | Install, document, and smoke-test the loop (chezmoi + dev) | ◐ in_progress | small | 2026-12-14 | 1 | 0 |
-| [beads-2.2](beads-2.2.md) | Reserve the | ◐ in_progress | medium | 2026-12-14 | 1 | 0 |
+| [beads-2.2](beads-2.2.md) | Reserve the | ✓ closed | medium | 2026-12-14 | 1 | 0 |
 | [beads-2.3](beads-2.3.md) | Read-only bob agents requests contract (bob-cli) | ◐ in_progress | medium | 2026-12-14 | 1 | 0 |
 | [beads-2.4](beads-2.4.md) | Agent note species and bob agents update/list/show (bob-cli) | ✓ closed | medium | 2026-12-14 | 1 | 0 |
 | [beads-2.5](beads-2.5.md) | Line-borne agent link writer (bob-cli) | ◐ in_progress | medium | 2026-12-14 | 1 | 0 |
@@ -33,7 +33,7 @@ flowchart TD
     n0["beads-2: Bob → SASE agent loop, epic 1: named agents on Bob tasks [in_progress]"]
     n1["beads-2.1: Scheme guard for bug external refs (sase) [closed]"]
     n2["beads-2.10: Install, document, and smoke-test the loop (chezmoi + dev) [in_progress]"]
-    n3["beads-2.2: Reserve the [in_progress]"]
+    n3["beads-2.2: Reserve the [closed]"]
     n4["beads-2.3: Read-only bob agents requests contract (bob-cli) [in_progress]"]
     n5["beads-2.4: Agent note species and bob agents update/list/show (bob-cli) [closed]"]
     n6["beads-2.5: Line-borne agent link writer (bob-cli) [in_progress]"]
