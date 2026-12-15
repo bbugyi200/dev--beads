@@ -13,7 +13,7 @@ agent-bind: bob agents bind performs one guarded task transaction (note, line-bo
 
 ## Dependencies
 
-- **Depends on:** [beads-2.3](beads-2.3.md) ◐ · ⧖ 2026-12-14
+- **Depends on:** [beads-2.3](beads-2.3.md) ✓ · ⧖ 2026-12-14
 - **Depends on:** [beads-2.4](beads-2.4.md) ✓ · ⧖ 2026-12-14
 - **Blocks:** [beads-2.7](beads-2.7.md) ◐ · ⧖ 2026-12-14
 

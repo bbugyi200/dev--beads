@@ -25,7 +25,7 @@ agent-tags: reserve the exact #agent, #agent_plan, and #agent_research tags at t
 
 ## Dependencies
 
-- **Blocks:** [beads-2.3](beads-2.3.md) ◐ · ⧖ 2026-12-14
+- **Blocks:** [beads-2.3](beads-2.3.md) ✓ · ⧖ 2026-12-14
 
 ## Agents
 
