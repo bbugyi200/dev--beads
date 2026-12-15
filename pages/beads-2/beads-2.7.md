@@ -13,7 +13,7 @@ bind-macro: a sase_macros workflow whose pre-step binds the launching agent (fan
 
 ## Dependencies
 
-- **Depends on:** [beads-2.5](beads-2.5.md) ◐ · ⧖ 2026-12-14
+- **Depends on:** [beads-2.5](beads-2.5.md) ✓ · ⧖ 2026-12-14
 - **Depends on:** [beads-2.6](beads-2.6.md) ✓ · ⧖ 2026-12-14
 - **Blocks:** [beads-2.8](beads-2.8.md) ◐ · ⧖ 2026-12-14
 

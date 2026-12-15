@@ -25,7 +25,7 @@ agent-note: add the agents/<YYYY>/<stem>.md species with v1 frontmatter, a bob-m
 
 ## Dependencies
 
-- **Blocks:** [beads-2.5](beads-2.5.md) ◐ · ⧖ 2026-12-14
+- **Blocks:** [beads-2.5](beads-2.5.md) ✓ · ⧖ 2026-12-14
 - **Blocks:** [beads-2.9](beads-2.9.md) ✓ · ⧖ 2026-12-14
 
 ## Agents
