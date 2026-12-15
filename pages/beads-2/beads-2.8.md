@@ -21,3 +21,21 @@ bridge-commands: after-the-fact sase bob bind, manual refresh of stale agent not
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.beads-2.8](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.beads-2.8/README.md) | [beads-2.8](beads-2.8.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.9e.cdx][1] | Check current bridge and rollout handoff evidence | 1 |
+| read-by | [agent:research.9e.cld][2] | Check phase progress and PROPOSED FOLLOW-UP notes to audit readiness for epic 2 | 1 |
+| read-by | [agent:research.9e.gem][3] | Audit phase 8 of beads-2 for handoff readiness to Epic 2 | 1 |
+| read-by | [agent:research.9e.mus][4] | Research post-beads-2 epics: need phase scope to find gaps | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.cdx/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.cld/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.gem/README.md
+[4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.mus/README.md
+
+<!-- sase:referenced-by:end -->

@@ -21,3 +21,19 @@ agents-requests: add the bob agents noun with a versioned, read-only requests JS
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.beads-2.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.beads-2.3/README.md) | [beads-2.3](beads-2.3.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.9e.cld][1] | Check phase progress and PROPOSED FOLLOW-UP notes to audit readiness for epic 2 | 1 |
+| read-by | [agent:research.9e.gem][2] | Audit phase 3 of beads-2 for handoff readiness to Epic 2 | 1 |
+| read-by | [agent:research.9e.mus][3] | Research post-beads-2 epics: need phase scope to find gaps | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.cld/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.gem/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.mus/README.md
+
+<!-- sase:referenced-by:end -->
