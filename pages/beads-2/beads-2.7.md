@@ -41,16 +41,18 @@ bind-macro: a sase_macros workflow whose pre-step binds the launching agent (fan
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:beads-2.7][1] | Need the phase scope and design file | 1 |
-| read-by | [agent:beads-2.8][2] | Need sibling bind-macro phase notes for bob-sase context | 1 |
-| read-by | [agent:research.9e.cld][3] | Check phase progress and PROPOSED FOLLOW-UP notes to audit readiness for epic 2 | 1 |
-| read-by | [agent:research.9e.gem][4] | Audit phase 7 of beads-2 for handoff readiness to Epic 2 | 1 |
-| read-by | [agent:research.9e.mus][5] | Research post-beads-2 epics: need phase scope to find gaps | 1 |
+| read-by | [agent:beads-2.10][1] | Need sibling phase notes (repo state, follow-ups) to plan rollout | 1 |
+| read-by | [agent:beads-2.7][2] | Need the phase scope and design file | 1 |
+| read-by | [agent:beads-2.8][3] | Need sibling bind-macro phase notes for bob-sase context | 1 |
+| read-by | [agent:research.9e.cld][4] | Check phase progress and PROPOSED FOLLOW-UP notes to audit readiness for epic 2 | 1 |
+| read-by | [agent:research.9e.gem][5] | Audit phase 7 of beads-2 for handoff readiness to Epic 2 | 1 |
+| read-by | [agent:research.9e.mus][6] | Research post-beads-2 epics: need phase scope to find gaps | 1 |
 
-[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.beads-2.7/README.md
-[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.beads-2.8/README.md
-[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.cld/README.md
-[4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.gem/README.md
-[5]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.mus/README.md
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.beads-2.10.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.beads-2.7/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.beads-2.8/README.md
+[4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.cld/README.md
+[5]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.gem/README.md
+[6]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.mus/README.md
 
 <!-- sase:referenced-by:end -->

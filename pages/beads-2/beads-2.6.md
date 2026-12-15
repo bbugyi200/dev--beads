@@ -33,20 +33,22 @@ bridge-skeleton: create the repo through a gate and scaffold the bob_sase plugin
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:beads-2.6--1][1] | Confirm the recorded PROPOSED FOLLOW-UP before closing the phase | 1 |
-| read-by | [agent:beads-2.7][2] | Need sibling phase notes for bob-sase context and coordination | 1 |
-| read-by | [agent:research.9e.cdx][3] | Check current bridge and rollout handoff evidence | 1 |
-| read-by | [agent:research.9e.cld][4] | Check phase progress and PROPOSED FOLLOW-UP notes to audit readiness for epic 2 | 1 |
-| read-by | [agent:research.9e.gem][5] | Audit phase 6 of beads-2 for handoff readiness to Epic 2 | 1 |
-| read-by | [agent:research.9e.grk][6] | Need proposed follow-ups that epic 2 may inherit from the bob-sase scaffold | 1 |
-| read-by | [agent:research.9e.mus][7] | Research post-beads-2 epics: need phase scope to find gaps | 1 |
+| read-by | [agent:beads-2.10][1] | Need sibling phase notes (repo state, follow-ups) to plan rollout | 1 |
+| read-by | [agent:beads-2.6--1][2] | Confirm the recorded PROPOSED FOLLOW-UP before closing the phase | 1 |
+| read-by | [agent:beads-2.7][3] | Need sibling phase notes for bob-sase context and coordination | 1 |
+| read-by | [agent:research.9e.cdx][4] | Check current bridge and rollout handoff evidence | 1 |
+| read-by | [agent:research.9e.cld][5] | Check phase progress and PROPOSED FOLLOW-UP notes to audit readiness for epic 2 | 1 |
+| read-by | [agent:research.9e.gem][6] | Audit phase 6 of beads-2 for handoff readiness to Epic 2 | 1 |
+| read-by | [agent:research.9e.grk][7] | Need proposed follow-ups that epic 2 may inherit from the bob-sase scaffold | 1 |
+| read-by | [agent:research.9e.mus][8] | Research post-beads-2 epics: need phase scope to find gaps | 1 |
 
-[1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.beads-2.6.md
-[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.beads-2.7/README.md
-[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.cdx/README.md
-[4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.cld/README.md
-[5]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.gem/README.md
-[6]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.grk/README.md
-[7]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.mus/README.md
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.beads-2.10.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.beads-2.6.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.beads-2.7/README.md
+[4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.cdx/README.md
+[5]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.cld/README.md
+[6]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.gem/README.md
+[7]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.grk/README.md
+[8]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.mus/README.md
 
 <!-- sase:referenced-by:end -->
