@@ -7,6 +7,22 @@
 **Created:** 2026-12-14 22:21:04 EST
 **Plan:** [202612/bob\_sase\_agent\_identity.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/bob_sase_agent_identity.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/bob_sase_agent_identity.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:beads-3][2] | beads-2's in-flight bob-cli phases (2.3, 2.5) run just docs-check and will hit this pre-existing glossary drift until it is fixed |
+
+_Plus 7 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/bob_sase_agent_identity.md
+[2]: https://github.com/bbugyi200/dev--beads/blob/main/pages/beads-3/README.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Every agent Bryan delegates a Bob task to (a TUI launch, a `sase run`, or a research swarm) is named on that task's own line by a link to a Bob-owned agent note. A chip shows the agent's live state and its return, and the `#agent` request family is reserved and classified by a dry run, ready for the dispatch epic.
@@ -24,7 +40,7 @@ Every agent Bryan delegates a Bob task to (a TUI launch, a `sase run`, or a rese
 | [beads-2.6](beads-2.6.md) | Create bobs-org/bob-sase and its bob client (new repo) | ✓ closed | medium | 2026-12-14 | 1 | 0 |
 | [beads-2.7](beads-2.7.md) | The #bob(\<locator\>) macro (bob-sase) | ◐ in_progress | medium | 2026-12-14 | 1 | 0 |
 | [beads-2.8](beads-2.8.md) | sase bob bind, refresh, and scan --dry-run (bob-sase) | ◐ in_progress | medium | 2026-12-14 | 1 | 0 |
-| [beads-2.9](beads-2.9.md) | Agent chip and glyph in Obsidian (bob-plugins) | ◐ in_progress | medium | 2026-12-14 | 1 | 0 |
+| [beads-2.9](beads-2.9.md) | Agent chip and glyph in Obsidian (bob-plugins) | ✓ closed | medium | 2026-12-14 | 1 | 0 |
 
 ## Lineage
 
@@ -40,7 +56,7 @@ flowchart TD
     n7["beads-2.6: Create bobs-org/bob-sase and its bob client (new repo) [closed]"]
     n8["beads-2.7: The #bob(&lt;locator&gt;) macro (bob-sase) [in_progress]"]
     n9["beads-2.8: sase bob bind, refresh, and scan --dry-run (bob-sase) [in_progress]"]
-    n10["beads-2.9: Agent chip and glyph in Obsidian (bob-plugins) [in_progress]"]
+    n10["beads-2.9: Agent chip and glyph in Obsidian (bob-plugins) [closed]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -85,18 +101,20 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:research.9e.cdx][1] | Identify the current epic and its successor roadmap | 2 |
-| read-by | [agent:research.9e.cld][2] | Understand beads-2 epic to research follow-on epics | 1 |
-| read-by | [agent:research.9e.final][3] | Consolidated research: fresh status snapshot of epic 1 phases | 1 |
-| read-by | [agent:research.9e.gem][4] | Understand epic 1 (beads-2) and the roadmap of planned epics after it | 1 |
-| read-by | [agent:research.9e.grk][5] | Need full epic bead state, children, notes, and land assignment for readiness | 1 |
-| read-by | [agent:research.9e.mus][6] | Research post-beads-2 epics: need epic scope and phases | 1 |
+| read-by | [agent:beads-2.4][1] | Check sibling phase statuses for coordination on bob agents noun | 1 |
+| read-by | [agent:research.9e.cdx][2] | Identify the current epic and its successor roadmap | 2 |
+| read-by | [agent:research.9e.cld][3] | Understand beads-2 epic to research follow-on epics | 1 |
+| read-by | [agent:research.9e.final][4] | Consolidated research: fresh status snapshot of epic 1 phases | 1 |
+| read-by | [agent:research.9e.gem][5] | Understand epic 1 (beads-2) and the roadmap of planned epics after it | 1 |
+| read-by | [agent:research.9e.grk][6] | Need full epic bead state, children, notes, and land assignment for readiness | 1 |
+| read-by | [agent:research.9e.mus][7] | Research post-beads-2 epics: need epic scope and phases | 1 |
 
-[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.cdx/README.md
-[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.cld/README.md
-[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.final/README.md
-[4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.gem/README.md
-[5]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.grk/README.md
-[6]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.mus/README.md
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.beads-2.4/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.cdx/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.cld/README.md
+[4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.final/README.md
+[5]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.gem/README.md
+[6]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.grk/README.md
+[7]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.mus/README.md
 
 <!-- sase:referenced-by:end -->

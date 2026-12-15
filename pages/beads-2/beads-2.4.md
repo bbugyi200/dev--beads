@@ -26,7 +26,7 @@ agent-note: add the agents/<YYYY>/<stem>.md species with v1 frontmatter, a bob-m
 ## Dependencies
 
 - **Blocks:** [beads-2.5](beads-2.5.md) ◐ · ⧖ 2026-12-14
-- **Blocks:** [beads-2.9](beads-2.9.md) ◐ · ⧖ 2026-12-14
+- **Blocks:** [beads-2.9](beads-2.9.md) ✓ · ⧖ 2026-12-14
 
 ## Agents
 
@@ -40,12 +40,14 @@ agent-note: add the agents/<YYYY>/<stem>.md species with v1 frontmatter, a bob-m
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:research.9e.cld][1] | Check phase progress and PROPOSED FOLLOW-UP notes to audit readiness for epic 2 | 1 |
-| read-by | [agent:research.9e.gem][2] | Audit phase 4 of beads-2 for handoff readiness to Epic 2 | 1 |
-| read-by | [agent:research.9e.mus][3] | Research post-beads-2 epics: need phase scope to find gaps | 1 |
+| read-by | [agent:beads-2.4][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:research.9e.cld][2] | Check phase progress and PROPOSED FOLLOW-UP notes to audit readiness for epic 2 | 1 |
+| read-by | [agent:research.9e.gem][3] | Audit phase 4 of beads-2 for handoff readiness to Epic 2 | 1 |
+| read-by | [agent:research.9e.mus][4] | Research post-beads-2 epics: need phase scope to find gaps | 1 |
 
-[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.cld/README.md
-[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.gem/README.md
-[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.mus/README.md
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.beads-2.4/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.cld/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.gem/README.md
+[4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.mus/README.md
 
 <!-- sase:referenced-by:end -->
