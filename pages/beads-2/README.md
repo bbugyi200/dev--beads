@@ -1,0 +1,80 @@
+# Bead: beads-2 — Bob → SASE agent loop, epic 1: named agents on Bob tasks
+
+[Bead Pages](../README.md) / beads-2
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Created by:** [bbugyi200.athena.research.6t.plan](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.research.6t.plan.md) · **Assignee:** `beads-2.land`
+**Created:** 2026-12-14 22:21:04 EST
+**Plan:** [202612/bob\_sase\_agent\_identity.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/bob_sase_agent_identity.md)
+
+## Description
+
+Every agent Bryan delegates a Bob task to (a TUI launch, a `sase run`, or a research swarm) is named on that task's own line by a link to a Bob-owned agent note. A chip shows the agent's live state and its return, and the `#agent` request family is reserved and classified by a dry run, ready for the dispatch epic.
+
+## Phases
+
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [beads-2.1](beads-2.1.md) | Scheme guard for bug external refs (sase) | ✓ closed | small | 2026-12-14 | 1 | 0 |
+| [beads-2.10](beads-2.10.md) | Install, document, and smoke-test the loop (chezmoi + dev) | ◐ in_progress | small | 2026-12-14 | 1 | 0 |
+| [beads-2.2](beads-2.2.md) | Reserve the | ◐ in_progress | medium | 2026-12-14 | 1 | 0 |
+| [beads-2.3](beads-2.3.md) | Read-only bob agents requests contract (bob-cli) | ◐ in_progress | medium | 2026-12-14 | 1 | 0 |
+| [beads-2.4](beads-2.4.md) | Agent note species and bob agents update/list/show (bob-cli) | ◐ in_progress | medium | 2026-12-14 | 1 | 0 |
+| [beads-2.5](beads-2.5.md) | Line-borne agent link writer (bob-cli) | ◐ in_progress | medium | 2026-12-14 | 1 | 0 |
+| [beads-2.6](beads-2.6.md) | Create bobs-org/bob-sase and its bob client (new repo) | ◐ in_progress | medium | 2026-12-14 | 1 | 0 |
+| [beads-2.7](beads-2.7.md) | The #bob(\<locator\>) macro (bob-sase) | ◐ in_progress | medium | 2026-12-14 | 1 | 0 |
+| [beads-2.8](beads-2.8.md) | sase bob bind, refresh, and scan --dry-run (bob-sase) | ◐ in_progress | medium | 2026-12-14 | 1 | 0 |
+| [beads-2.9](beads-2.9.md) | Agent chip and glyph in Obsidian (bob-plugins) | ◐ in_progress | medium | 2026-12-14 | 1 | 0 |
+
+## Lineage
+
+```mermaid
+flowchart TD
+    n0["beads-2: Bob → SASE agent loop, epic 1: named agents on Bob tasks [in_progress]"]
+    n1["beads-2.1: Scheme guard for bug external refs (sase) [closed]"]
+    n2["beads-2.10: Install, document, and smoke-test the loop (chezmoi + dev) [in_progress]"]
+    n3["beads-2.2: Reserve the [in_progress]"]
+    n4["beads-2.3: Read-only bob agents requests contract (bob-cli) [in_progress]"]
+    n5["beads-2.4: Agent note species and bob agents update/list/show (bob-cli) [in_progress]"]
+    n6["beads-2.5: Line-borne agent link writer (bob-cli) [in_progress]"]
+    n7["beads-2.6: Create bobs-org/bob-sase and its bob client (new repo) [in_progress]"]
+    n8["beads-2.7: The #bob(&lt;locator&gt;) macro (bob-sase) [in_progress]"]
+    n9["beads-2.8: sase bob bind, refresh, and scan --dry-run (bob-sase) [in_progress]"]
+    n10["beads-2.9: Agent chip and glyph in Obsidian (bob-plugins) [in_progress]"]
+    n0 --> n1
+    n0 --> n2
+    n0 --> n3
+    n0 --> n4
+    n0 --> n5
+    n0 --> n6
+    n0 --> n7
+    n0 --> n8
+    n0 --> n9
+    n0 --> n10
+    n1 -.-> n2
+    n3 -.-> n4
+    n4 -.-> n6
+    n5 -.-> n6
+    n5 -.-> n10
+    n6 -.-> n8
+    n7 -.-> n8
+    n8 -.-> n9
+    n9 -.-> n2
+    n10 -.-> n2
+```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.beads-2.1](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.beads-2.1/README.md) | [beads-2.1](beads-2.1.md) | 0 |
+| [bbugyi200.athena.beads-2.10](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.beads-2.10/README.md) | [beads-2.10](beads-2.10.md) | 0 |
+| [bbugyi200.athena.beads-2.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.beads-2.2/README.md) | [beads-2.2](beads-2.2.md) | 0 |
+| [bbugyi200.athena.beads-2.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.beads-2.3/README.md) | [beads-2.3](beads-2.3.md) | 0 |
+| [bbugyi200.athena.beads-2.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.beads-2.4/README.md) | [beads-2.4](beads-2.4.md) | 0 |
+| [bbugyi200.athena.beads-2.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.beads-2.5/README.md) | [beads-2.5](beads-2.5.md) | 0 |
+| [bbugyi200.athena.beads-2.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.beads-2.6/README.md) | [beads-2.6](beads-2.6.md) | 0 |
+| [bbugyi200.athena.beads-2.7](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.beads-2.7/README.md) | [beads-2.7](beads-2.7.md) | 0 |
+| [bbugyi200.athena.beads-2.8](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.beads-2.8/README.md) | [beads-2.8](beads-2.8.md) | 0 |
+| [bbugyi200.athena.beads-2.9](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.beads-2.9/README.md) | [beads-2.9](beads-2.9.md) | 0 |
+| [bbugyi200.athena.beads-2.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.beads-2.land/README.md) | [beads-2](README.md) | 0 |
