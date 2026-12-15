@@ -27,7 +27,7 @@
 | related | [bead:beads-f][12] | Proposed as a PROPOSED FOLLOW-UP by a beads-2 phase and triaged by its land agent |
 | related | [bead:beads-g][13] | Epic whose agent-link contract these leaks violate; its landing fixes (A2/B) covered the other title and copy surfaces |
 
-_Plus 11 automatic references — see [Referenced By](#referenced-by)._
+_Plus 13 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/bob_sase_agent_identity.md
 [2]: https://github.com/bbugyi200/dev--beads/blob/main/pages/beads-3/README.md
@@ -206,28 +206,32 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:beads-2.10][1] | Need sibling phase notes (repo state, follow-ups) to plan rollout | 1 |
-| read-by | [agent:beads-2.3][2] | Check epic notes for agents-requests coordination | 1 |
-| read-by | [agent:beads-2.4][3] | Check sibling phase statuses for coordination on bob agents noun | 1 |
-| read-by | [agent:beads-2.7][4] | Check later phases that the macro docs refer to (sase bob bind/refresh) | 1 |
-| read-by | [agent:beads-2.9][5] | Check sibling phase status and notes for context on agent-chip | 1 |
-| read-by | [agent:research.9e.cdx][6] | Identify the current epic and its successor roadmap | 2 |
-| read-by | [agent:research.9e.cld][7] | Understand beads-2 epic to research follow-on epics | 1 |
-| read-by | [agent:research.9e.final][8] | Consolidated research: fresh status snapshot of epic 1 phases | 1 |
-| read-by | [agent:research.9e.gem][9] | Understand epic 1 (beads-2) and the roadmap of planned epics after it | 1 |
-| read-by | [agent:research.9e.grk][10] | Need full epic bead state, children, notes, and land assignment for readiness | 1 |
-| read-by | [agent:research.9e.mus][11] | Research post-beads-2 epics: need epic scope and phases | 1 |
+| read-by | [agent:1n0--code][1] | subtask-1 rename precondition | 1 |
+| read-by | [agent:beads-2.10][2] | Need sibling phase notes (repo state, follow-ups) to plan rollout | 1 |
+| read-by | [agent:beads-2.3][3] | Check epic notes for agents-requests coordination | 1 |
+| read-by | [agent:beads-2.4][4] | Check sibling phase statuses for coordination on bob agents noun | 1 |
+| read-by | [agent:beads-2.7][5] | Check later phases that the macro docs refer to (sase bob bind/refresh) | 1 |
+| read-by | [agent:beads-2.9][6] | Check sibling phase status and notes for context on agent-chip | 1 |
+| read-by | [agent:j1][7] | Confirm when Epic 1 of the Bob-SASE loop closed | 1 |
+| read-by | [agent:research.9e.cdx][8] | Identify the current epic and its successor roadmap | 2 |
+| read-by | [agent:research.9e.cld][9] | Understand beads-2 epic to research follow-on epics | 1 |
+| read-by | [agent:research.9e.final][10] | Consolidated research: fresh status snapshot of epic 1 phases | 1 |
+| read-by | [agent:research.9e.gem][11] | Understand epic 1 (beads-2) and the roadmap of planned epics after it | 1 |
+| read-by | [agent:research.9e.grk][12] | Need full epic bead state, children, notes, and land assignment for readiness | 1 |
+| read-by | [agent:research.9e.mus][13] | Research post-beads-2 epics: need epic scope and phases | 1 |
 
-[1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.beads-2.10.md
-[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.beads-2.3/README.md
-[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.beads-2.4/README.md
-[4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.beads-2.7/README.md
-[5]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.beads-2.9/README.md
-[6]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.cdx/README.md
-[7]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.cld/README.md
-[8]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.final/README.md
-[9]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.gem/README.md
-[10]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.grk/README.md
-[11]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.mus/README.md
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.1n0.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.beads-2.10.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.beads-2.3/README.md
+[4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.beads-2.4/README.md
+[5]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.beads-2.7/README.md
+[6]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.beads-2.9/README.md
+[7]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.j1/README.md
+[8]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.cdx/README.md
+[9]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.cld/README.md
+[10]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.final/README.md
+[11]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.gem/README.md
+[12]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.grk/README.md
+[13]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.9e.mus/README.md
 
 <!-- sase:referenced-by:end -->
