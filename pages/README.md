@@ -5,7 +5,7 @@ Generated pages for every bead lineage in this project.
 | Bead | Title | Type | Task Type | Flag | Tier | Status | Created | +1 | ↺ | Phases | Agents | Commits |
 | --- | --- | --- | --- | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | [dev-1](dev-1/README.md) | Purge Spotify data, then make bbugyi200/dev and its sidecars public | ▸ plan | — | — | epic | in_progress | 2026-12-14 | 0 | 0 | 3 | 4 | 0 |
-| [dev-2](dev-2/README.md) | Bob → SASE agent loop, epic 1: named agents on Bob tasks | ▸ plan | — | — | epic | closed | 2026-12-14 | 0 | 0 | 10 | 11 | 3 |
+| [dev-2](dev-2/README.md) | Bob → SASE agent loop, epic 1: named agents on Bob tasks | ▸ plan | — | — | epic | closed | 2026-12-14 | 0 | 0 | 10 | 11 | 0 |
 | [dev-3](dev-3/README.md) | bob-cli: regenerate stale docs/reference/glossary.md so just docs-check passes | ◆ task | ⚙ ci | — | — | ready | 2026-12-15 | 0 | 0 | 0 | 0 | 0 |
 | [dev-4](dev-4/README.md) | bob-cli: swap\_replaces\_local\_svg\_image\_and\_keeps\_caption\_width flakes under parallel just check | ◆ task | ≈ flake | — | — | ready | 2026-12-15 | 1 | 0 | 0 | 0 | 0 |
 | [dev-5](dev-5/README.md) | bob-cli: prose\_rules proptest an\_accepted\_write\_breaks\_nothing finds a real HostInvalid counterexample | ◆ task | ⚙ ci | — | — | ready | 2026-12-15 | 0 | 0 | 0 | 0 | 0 |

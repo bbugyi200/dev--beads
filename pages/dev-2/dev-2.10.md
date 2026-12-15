@@ -47,9 +47,9 @@ Prior close: 2026-12-15T08:39:25Z · done.
 
 [2026-12-15T14:01:39Z · dev-2.10] INSTALL RESULT (gate custom-949f1d43): Bryan accepted register+athena+apollo+mac at 08:24. register: ok (+bob-sase registered on athena, workspace ~/projects/github/bobs-org/bob-sase, launchable; `sase project show bob-sase` confirms). athena: installed (full install-dev, scheduler restarted). apollo: installed (08:37, full install-dev). mac: the gate command got SIGTERM (exit -15) at 08:52:41, about 15 min into the option and before the script's own 1800s timeout. It came about 70s after the 08:51:30 TUI kill of the dev-2.10--plan row (run 20261215075108), whose session owns this gate turn. The gate is now accepted_failed with a dead owner, and none of its failed/stopped follow-ups fired (proc settlement followup=null). The remote install-dev kept running after its ssh client died. The Mac log ~/.sase/logs/install/install-20261215T133755Z-36205.log shows the uv swap (exit 0) and the core rebuild (exit 0), and the code-swap lock released at 08:54:44, but there is no SUCCESS line, so the verify and scheduler-restart steps never ran. Verified now on all three hosts: `sase bob status` loads bob-sase 0.1.0 at 97180b4 (editable, from bobs-org/bob-sase via the sase-org/bob-sase sibling link), with config public_ok: 5 projects and routes: 1 override, and `sase bob doctor` shows 0 errors and 1 expected warning (bob 0.9.1 < 0.10.0). On the Mac, sase doctor reports runtime.core 6/6 probes, runtime.environment consistent, and plugins.commands mounts `sase bob`, so its install is functionally complete.
 
-[2026-12-15T14:01:50Z · dev-2.10] PROPOSED FOLLOW-UP: finish the Mac install-dev tail and restart its scheduler. bob-sase loads on the Mac, but install-dev was cut off after the core rebuild, so its verify step and scheduler restart never ran. The Mac scheduler has been exited since 2026-12-12 11:42 (this predates the rollout). sase doctor on the Mac also shows pre-existing ERRORs: config.sdd sdd-record-regressed ("run sase repo init") and a config.init service-unit blocker. Bryan:
+[2026-12-15T14:01:50Z · dev-2.10] PROPOSED FOLLOW-UP: finish the Mac install-dev tail and restart its scheduler. bob-sase loads on the Mac, but install-dev was cut off after the core rebuild, so its verify step and scheduler restart never ran. The Mac scheduler has been exited since 2026-12-12 11:42 (this predates the rollout). sase doctor on the Mac also shows pre-existing ERRORs: config.sdd sdd-record-regressed ("run sase repo init") and a config.init service-unit blocker. Bryan: run `acei` / `just install-d
 
-… and 1599 more characters
+… and 1563 more characters
 
 ## Attachments
 
@@ -66,14 +66,7 @@ Prior close: 2026-12-15T08:39:25Z · done.
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.dev-2.10](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2.10/README.md) | [dev-2.10](dev-2.10.md) | 2 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| dev | [`6e70640`](https://github.com/bbugyi200/dev/commit/6e706407f86704a595969cc6e2b468c9d0a20287) | docs(readme): bind dev.md tasks to agents with the #bob macro | [dev-2.10](dev-2.10.md) | 2026-12-15 03:40:31 EST |
-| chezmoi | [`chezmoi@28fb931`](https://github.com/bbugyi200/dotfiles/commit/28fb931d8c7a2fff51d97f039e7b66ba40c6247c) | feat(sase): seed bob\_sase config and link bob-sase as a plugin sibling | [dev-2.10](dev-2.10.md) | 2026-12-15 03:40:51 EST |
+| [bbugyi200.athena.dev-2.10](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-2.10.md) | [dev-2.10](dev-2.10.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
