@@ -14,7 +14,7 @@ rollout: install bob-sase on every host through chezmoi, seed personal config, u
 ## Dependencies
 
 - **Depends on:** [beads-2.1](beads-2.1.md) ✓ · ⧖ 2026-12-14
-- **Depends on:** [beads-2.8](beads-2.8.md) ◐ · ⧖ 2026-12-14
+- **Depends on:** [beads-2.8](beads-2.8.md) ✓ · ⧖ 2026-12-14
 - **Depends on:** [beads-2.9](beads-2.9.md) ✓ · ⧖ 2026-12-14
 
 ## Agents
