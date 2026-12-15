@@ -190,7 +190,7 @@ flowchart TD
 | [bbugyi200.athena.beads-2.7](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.beads-2.7/README.md) | [beads-2.7](beads-2.7.md) | 0 |
 | [bbugyi200.athena.beads-2.8](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.beads-2.8/README.md) | [beads-2.8](beads-2.8.md) | 0 |
 | [bbugyi200.athena.beads-2.9](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.beads-2.9/README.md) | [beads-2.9](beads-2.9.md) | 0 |
-| [bbugyi200.athena.beads-2.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.beads-2.land.md) | [beads-2](README.md) | 0 |
+| [bbugyi200.athena.beads-2.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.beads-2.land.md) | [beads-2](README.md) | 1 |
 
 ## Commits
 
@@ -198,6 +198,7 @@ flowchart TD
 |---|---|---|---|---|
 | dev | [`6e70640`](https://github.com/bbugyi200/dev/commit/6e706407f86704a595969cc6e2b468c9d0a20287) | docs(readme): bind dev.md tasks to agents with the #bob macro | [beads-2.10](beads-2.10.md) | 2026-12-15 03:40:31 EST |
 | chezmoi | [`chezmoi@28fb931`](https://github.com/bbugyi200/dotfiles/commit/28fb931d8c7a2fff51d97f039e7b66ba40c6247c) | feat(sase): seed bob\_sase config and link bob-sase as a plugin sibling | [beads-2.10](beads-2.10.md) | 2026-12-15 03:40:51 EST |
+| dev--plans | [`dev--plans@8bbc686`](https://github.com/bbugyi200/dev--plans/commit/8bbc68608911bbe468bd3b08a15988c3fbf45bab) | chore(plans): mark bob\_sase\_agent\_identity done after landing beads-2 | [beads-2](README.md) | 2026-12-15 10:35:35 EST |
 
 <!-- sase:referenced-by:start -->
 
