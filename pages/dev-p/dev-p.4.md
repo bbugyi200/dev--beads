@@ -15,3 +15,9 @@ cli-binary: build the 15-verb snipstop CLI, terminal styling, smoke tests, and l
 
 - **Depends on:** [dev-p.3](dev-p.3.md) ◐ · ⧖ 2026-12-18
 - **Blocks:** [dev-p.5](dev-p.5.md) ◐ · ⧖ 2026-12-18
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-p.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-p.4/README.md) | [dev-p.4](dev-p.4.md) | 0 |

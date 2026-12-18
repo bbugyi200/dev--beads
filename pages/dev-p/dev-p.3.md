@@ -13,5 +13,11 @@ config-io-export: add YAML 1.2 config, atomic keep-sorted editor, JSON/VSCode/Ma
 
 ## Dependencies
 
-- **Depends on:** [dev-p.2](dev-p.2.md) ◐ · ⧖ 2026-12-18
+- **Depends on:** [dev-p.2](dev-p.2.md) ✓ · ⧖ 2026-12-18
 - **Blocks:** [dev-p.4](dev-p.4.md) ◐ · ⧖ 2026-12-18
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-p.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-p.3/README.md) | [dev-p.3](dev-p.3.md) | 0 |

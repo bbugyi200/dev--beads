@@ -2,16 +2,26 @@
 
 [Bead Pages](../README.md) / [dev-p](README.md) / dev-p.2
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.75.plan](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.research.75.plan.md) · **Assignee:** `dev-p.2` · **Size:** medium
-**Created:** 2026-12-18 08:23:59 EST
+**Created:** 2026-12-18 08:23:59 EST · **Closed:** 2026-12-18 09:04:43 EST
 **Plan:** [202612/snipstop\_v0\_1\_0.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/snipstop_v0_1_0.md)
 
 ## Description
 
 core-engine: extract and extend snipstop-core catalog, variables, session, lookup, and golden_vectors.json.
 
+## Notes
+
+[2026-12-18T14:04:43Z · dev-p.2] Implemented the standalone core engine, scoped catalog and transitive variable diagnostics, UTF-8/UTF-16/scalar rich expansion planning with default placeholders and coalesced exits, nested selection sessions, bounded trigger lookup, and golden vectors. Verified with just check; no epic symbols remain.
+
 ## Dependencies
 
-- **Depends on:** [dev-p.1](dev-p.1.md) ◐ · ⧖ 2026-12-18
+- **Depends on:** [dev-p.1](dev-p.1.md) ✓ · ⧖ 2026-12-18
 - **Blocks:** [dev-p.3](dev-p.3.md) ◐ · ⧖ 2026-12-18
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-p.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-p.2/README.md) | [dev-p.2](dev-p.2.md) | 0 |

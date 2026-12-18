@@ -14,3 +14,9 @@ docs-ci-release: add README, Diátaxis docs, generated CLI reference, cross-plat
 ## Dependencies
 
 - **Depends on:** [dev-p.4](dev-p.4.md) ◐ · ⧖ 2026-12-18
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-p.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-p.5/README.md) | [dev-p.5](dev-p.5.md) | 0 |
