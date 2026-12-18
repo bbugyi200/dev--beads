@@ -63,7 +63,7 @@ flowchart TD
     n13["dev-q.4.1.2: Pure-Swift CaptureSnippetSession, golden-vector replay, prose-safe guard, and moved CaptureSnippetResolver [closed]"]
     n14["dev-q.4.1.3: Background SnipstopCatalogStore, Settings section, AppKit Tab/Shift-Tab key chain, Undo, Escape retention, and 1/N footer capsule [closed]"]
     n15["dev-q.4.1.4: Ctrl-G S and Edit -&gt; Insert Snippet 5-row searchable auxiliary card [closed]"]
-    n16["dev-q.4.1.5: Signposts, Capture docs updates, and precommit macos-26 CI verification [in_progress]"]
+    n16["dev-q.4.1.5: Signposts, Capture docs updates, and precommit macos-26 CI verification [closed]"]
     n17["dev-q.5: Epic 3 · upgrade VS Code export and prepare Neovim LuaSnip cutover [closed]"]
     n18["dev-q.5.1: Upgrade Snipstop VS Code Export and Prepare Neovim LuaSnip Cutover [closed]"]
     n19["dev-q.5.1.1: Upgrade snipstop VS Code exporter and atomic --output [closed]"]
@@ -144,7 +144,7 @@ flowchart TD
 | [bbugyi200.athena.dev-q.4.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.4.1.3/README.md) | [dev-q.4.1.3](dev-q.4.1.3.md) | 0 |
 | [bbugyi200.athena.dev-q.4.1.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.4.1.4/README.md) | [dev-q.4.1.4](dev-q.4.1.4.md) | 0 |
 | [bbugyi200.athena.dev-q.4.1.5](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.4.1.5.md) | [dev-q.4.1.5](dev-q.4.1.5.md) | 0 |
-| [bbugyi200.athena.dev-q.4.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.4.1.land/README.md) | [dev-q.4.1](dev-q.4.1.md) | 0 |
+| [bbugyi200.athena.dev-q.4.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.4.1.land.md) | [dev-q.4.1](dev-q.4.1.md) | 0 |
 | [bbugyi200.athena.dev-q.5](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.5.md) | [dev-q.5](dev-q.5.md) | 0 |
 | [bbugyi200.athena.dev-q.5.1.1](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.5.1.1/README.md) | [dev-q.5.1.1](dev-q.5.1.1.md) | 0 |
 | [bbugyi200.athena.dev-q.5.1.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.5.1.2/README.md) | [dev-q.5.1.2](dev-q.5.1.2.md) | 0 |
