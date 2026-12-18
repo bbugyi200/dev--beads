@@ -18,10 +18,22 @@ core-engine: extract and extend snipstop-core catalog, variables, session, looku
 ## Dependencies
 
 - **Depends on:** [dev-p.1](dev-p.1.md) ✓ · ⧖ 2026-12-18
-- **Blocks:** [dev-p.3](dev-p.3.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [dev-p.3](dev-p.3.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-p.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-p.2/README.md) | [dev-p.2](dev-p.2.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-p.2][1] | Need the phase scope, design file, and prior notes before implementation | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-p.2/README.md
+
+<!-- sase:referenced-by:end -->

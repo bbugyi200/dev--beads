@@ -13,7 +13,7 @@ cli-binary: build the 15-verb snipstop CLI, terminal styling, smoke tests, and l
 
 ## Dependencies
 
-- **Depends on:** [dev-p.3](dev-p.3.md) ◐ · ⧖ 2026-12-18
+- **Depends on:** [dev-p.3](dev-p.3.md) ✓ · ⧖ 2026-12-18
 - **Blocks:** [dev-p.5](dev-p.5.md) ◐ · ⧖ 2026-12-18
 
 ## Agents
