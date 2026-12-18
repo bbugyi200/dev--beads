@@ -39,7 +39,13 @@ bbugyi200/snipstop exports scoped, suffix-safe, single-visit VS Code snippets at
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.dev-q.5.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.5.1.land.md) | [dev-q.5.1](dev-q.5.1.md) | 0 |
+| [bbugyi200.athena.dev-q.5.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.5.1.land.md) | [dev-q.5.1](dev-q.5.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| dev--plans | [`dev--plans@9566715`](https://github.com/bbugyi200/dev--plans/commit/956671564eb371b86514a8aaf5bfc50129dc94f8) | chore(plans): mark neovim\_cutover plan done | [dev-q.5.1](dev-q.5.1.md) | 2026-12-18 13:27:06 EST |
 
 <!-- sase:referenced-by:start -->
 
