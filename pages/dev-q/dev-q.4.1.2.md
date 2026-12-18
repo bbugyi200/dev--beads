@@ -32,3 +32,15 @@ Verified:
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-q.4.1.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.4.1.2/README.md) | [dev-q.4.1.2](dev-q.4.1.2.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-q.4.1.2][1] | Need full phase fields, notes, and design refs | 3 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.4.1.2/README.md
+
+<!-- sase:referenced-by:end -->

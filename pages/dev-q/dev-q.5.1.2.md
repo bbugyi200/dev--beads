@@ -30,7 +30,7 @@ chezmoi-cutover: verify and export the chezmoi LuaSnip cutover and 5-shim deleti
 ## Dependencies
 
 - **Depends on:** [dev-q.5.1.1](dev-q.5.1.1.md) ✓ · ⧖ 2026-12-18
-- **Blocks:** [dev-q.5.1.3](dev-q.5.1.3.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [dev-q.5.1.3](dev-q.5.1.3.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 

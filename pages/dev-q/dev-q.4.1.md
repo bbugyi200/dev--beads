@@ -16,3 +16,15 @@ Integrate Snipstop UTF-16 JSON exports, pure-Swift CaptureCore tabstop sessions 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-q.4.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.4.1.land/README.md) | [dev-q.4.1](dev-q.4.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-q.4.1.2][1] | Need epic DECISIONS rendered as agents see them | 3 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.4.1.2/README.md
+
+<!-- sase:referenced-by:end -->
