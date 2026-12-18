@@ -61,7 +61,7 @@ flowchart TD
     n11["dev-q.4.1: Integrate Snipstop into Bob Mac Capture [in_progress]"]
     n12["dev-q.4.1.1: Pure-Swift CaptureCore Snipstop wire models, resolver, process client, ranker, and vendored golden vectors [closed]"]
     n13["dev-q.4.1.2: Pure-Swift CaptureSnippetSession, golden-vector replay, prose-safe guard, and moved CaptureSnippetResolver [closed]"]
-    n14["dev-q.4.1.3: Background SnipstopCatalogStore, Settings section, AppKit Tab/Shift-Tab key chain, Undo, Escape retention, and 1/N footer capsule [in_progress]"]
+    n14["dev-q.4.1.3: Background SnipstopCatalogStore, Settings section, AppKit Tab/Shift-Tab key chain, Undo, Escape retention, and 1/N footer capsule [closed]"]
     n15["dev-q.4.1.4: Ctrl-G S and Edit -&gt; Insert Snippet 5-row searchable auxiliary card [in_progress]"]
     n16["dev-q.4.1.5: Signposts, Capture docs updates, and precommit macos-26 CI verification [in_progress]"]
     n17["dev-q.5: Epic 3 · upgrade VS Code export and prepare Neovim LuaSnip cutover [closed]"]
@@ -149,18 +149,12 @@ flowchart TD
 | [bbugyi200.athena.dev-q.5.1.1](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.5.1.1/README.md) | [dev-q.5.1.1](dev-q.5.1.1.md) | 0 |
 | [bbugyi200.athena.dev-q.5.1.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.5.1.2/README.md) | [dev-q.5.1.2](dev-q.5.1.2.md) | 0 |
 | [bbugyi200.athena.dev-q.5.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.5.1.3/README.md) | [dev-q.5.1.3](dev-q.5.1.3.md) | 0 |
-| [bbugyi200.athena.dev-q.5.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.5.1.land.md) | [dev-q.5.1](dev-q.5.1.md) | 1 |
+| [bbugyi200.athena.dev-q.5.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.5.1.land.md) | [dev-q.5.1](dev-q.5.1.md) | 0 |
 | [bbugyi200.athena.dev-q.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.6/README.md) | [dev-q.6](dev-q.6.md) | 0 |
 | [bbugyi200.athena.dev-q.7](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.7/README.md) | [dev-q.7](dev-q.7.md) | 0 |
 | [bbugyi200.athena.dev-q.8](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.8/README.md) | [dev-q.8](dev-q.8.md) | 0 |
 | [bbugyi200.athena.dev-q.9](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.9/README.md) | [dev-q.9](dev-q.9.md) | 0 |
 | [bbugyi200.athena.dev-q.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.land/README.md) | [dev-q](README.md) | 0 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| dev--plans | [`dev--plans@9566715`](https://github.com/bbugyi200/dev--plans/commit/956671564eb371b86514a8aaf5bfc50129dc94f8) | chore(plans): mark neovim\_cutover plan done | [dev-q.5.1](dev-q.5.1.md) | 2026-12-18 13:27:06 EST |
 
 <!-- sase:referenced-by:start -->
 

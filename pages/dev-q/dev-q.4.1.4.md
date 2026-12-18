@@ -13,7 +13,7 @@ snippet-picker-card: add Ctrl-G S leader binding, Edit -> Insert Snippet menu it
 
 ## Dependencies
 
-- **Depends on:** [dev-q.4.1.3](dev-q.4.1.3.md) ◐ · ⧖ 2026-12-18
+- **Depends on:** [dev-q.4.1.3](dev-q.4.1.3.md) ✓ · ⧖ 2026-12-18
 - **Blocks:** [dev-q.4.1.5](dev-q.4.1.5.md) ◐ · ⧖ 2026-12-18
 
 ## Agents
