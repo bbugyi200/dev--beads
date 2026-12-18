@@ -1,0 +1,19 @@
+# Bead: dev-q.6 — Public links · publish synthetic public research edition and reciprocal links
+
+[Bead Pages](../README.md) / [dev-q](README.md) / dev-q.6
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.79.plan](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.research.79.plan.md) · **Assignee:** `dev-q.6` · **Size:** medium
+**Created:** 2026-12-18 09:48:43 EST
+**Plan:** [202612/snipstop\_migration\_umbrella.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/snipstop_migration_umbrella.md)
+
+## Description
+
+public-links: author a sanitized synthetic public research edition in dev--research, register bbugyi200/snipstop in 202612/public_repositories.md, add reciprocal links in snipstop README/docs and dev README, and pass all four public_research_links.md checks.
+
+## Dependencies
+
+- **Depends on:** [dev-q.3](dev-q.3.md) ◐ · ⧖ 2026-12-18
+- **Depends on:** [dev-q.4](dev-q.4.md) ◐ · ⧖ 2026-12-18
+- **Depends on:** [dev-q.5](dev-q.5.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [dev-q.9](dev-q.9.md) ◐ · ⧖ 2026-12-18

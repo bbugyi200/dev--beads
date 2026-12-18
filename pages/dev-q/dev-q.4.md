@@ -1,0 +1,18 @@
+# Bead: dev-q.4 — Epic 2 · integrate snipstop into bob-mac-capture (Swift and AppKit)
+
+[Bead Pages](../README.md) / [dev-q](README.md) / dev-q.4
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.79.plan](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.research.79.plan.md) · **Assignee:** `dev-q.4` · **Size:** xlarge
+**Created:** 2026-12-18 09:48:42 EST
+**Plan:** [202612/snipstop\_migration\_umbrella.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/snipstop_migration_umbrella.md)
+
+## Description
+
+capture-integration: plan and land a child epic in bob-mac-capture only; build pure-Swift CaptureCore resolver, background UTF-16 snapshot store, and CaptureSnippetSession replaying golden_vectors.json, wire prose-safe Tab/Shift-Tab with bob capture-parse veto, single-step Undo, 1/N footer pill, Ctrl-G S card, signposts, docs, green macos-26 CI, and emit ROLLOUT MANIFEST.
+
+## Dependencies
+
+- **Depends on:** [dev-q.1](dev-q.1.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [dev-q.6](dev-q.6.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [dev-q.8](dev-q.8.md) ◐ · ⧖ 2026-12-18
