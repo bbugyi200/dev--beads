@@ -13,9 +13,12 @@
 
 | Relation | Artifact | Why |
 | --- | --- | --- |
+| implemented-by | [plan:202612/neovim_cutover.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | file:explicit:d14b6ea794ba2ce8bdaa8e55 | attached via sase artifact create --bead |
 
 _Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/neovim_cutover.md
 
 <!-- sase:links:end -->
 

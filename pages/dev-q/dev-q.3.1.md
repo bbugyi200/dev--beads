@@ -7,6 +7,20 @@
 **Created:** 2026-12-18 11:39:39 EST
 **Plan:** [202612/sase\_cutover.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/sase_cutover.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/sase_cutover.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/sase_cutover.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Embed snipstop-core at the frozen CONTRACT MANIFEST revision in sase-core, replace all legacy Rust/LSP/Python snippet engines and parsers with exclusive ~/.config/snipstop/snippets.yml authority, ship the TUI Scope toggle, Capture-eligibility badges, stale-digest conflict recovery, and sase doctor retired-config check, update docs and sase-nvim smoke fixtures, and publish ROLLOUT MANIFEST · sase-cutover on dev-q.3.
