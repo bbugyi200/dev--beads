@@ -27,3 +27,15 @@ snippet-picker-card: add Ctrl-G S leader binding, Edit -> Insert Snippet menu it
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-q.4.1.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.4.1.4/README.md) | [dev-q.4.1.4](dev-q.4.1.4.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-q.4.1.4][1] | Need the phase scope and design file | 3 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.4.1.4/README.md
+
+<!-- sase:referenced-by:end -->

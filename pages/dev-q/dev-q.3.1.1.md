@@ -17,7 +17,7 @@ core-engine: add snipstop-core at the frozen CONTRACT MANIFEST git revision in s
 
 ## Dependencies
 
-- **Blocks:** [dev-q.3.1.2](dev-q.3.1.2.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [dev-q.3.1.2](dev-q.3.1.2.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 

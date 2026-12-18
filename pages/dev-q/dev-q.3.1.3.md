@@ -13,7 +13,7 @@ sase-catalog-cli-doctor: ratchet sase-core-revision.txt, update validate_sase_co
 
 ## Dependencies
 
-- **Depends on:** [dev-q.3.1.2](dev-q.3.1.2.md) ◐ · ⧖ 2026-12-18
+- **Depends on:** [dev-q.3.1.2](dev-q.3.1.2.md) ✓ · ⧖ 2026-12-18
 - **Blocks:** [dev-q.3.1.4](dev-q.3.1.4.md) ◐ · ⧖ 2026-12-18
 
 ## Agents

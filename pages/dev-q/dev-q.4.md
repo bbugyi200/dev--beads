@@ -31,8 +31,10 @@ capture-integration: plan and land a child epic in bob-mac-capture only; build p
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-q.4.1.2][1] | Need parent phase DECISIONS for snipstop integration | 1 |
 | read-by | [agent:dev-q.4.1.3][2] | Need inherited epic decisions and phase dependencies before implementation | 1 |
+| read-by | [agent:dev-q.4.1.4][3] | Check inherited DECISIONS from parent phase/epic | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.4.1.2/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.4.1.3/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.4.1.4/README.md
 
 <!-- sase:referenced-by:end -->

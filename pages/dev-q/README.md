@@ -53,7 +53,7 @@ flowchart TD
     n3["dev-q.3: Epic 1 · cut over sase-core, sase, and sase-nvim onto snipstop-core [in_progress]"]
     n4["dev-q.3.1: Cut over sase-core, sase, and sase-nvim onto snipstop-core [in_progress]"]
     n5["dev-q.3.1.1: Embed snipstop-core and replace sase-core snippet engine [closed]"]
-    n6["dev-q.3.1.2: Cut over Rust loaders and sase-macro-lsp onto snipstop-core [in_progress]"]
+    n6["dev-q.3.1.2: Cut over Rust loaders and sase-macro-lsp onto snipstop-core [closed]"]
     n7["dev-q.3.1.3: Cut over sase Python catalog, session, CLI, and sase doctor [in_progress]"]
     n8["dev-q.3.1.4: Add TUI Scope toggle, capability badges, and conflict/retry UX [in_progress]"]
     n9["dev-q.3.1.5: Update sase docs, cut over sase-nvim smoke tests, and prove parity [in_progress]"]
@@ -133,7 +133,7 @@ flowchart TD
 | [bbugyi200.athena.dev-q.2](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.2.md) | [dev-q.2](dev-q.2.md) | 0 |
 | [bbugyi200.athena.dev-q.3](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.3.md) | [dev-q.3](dev-q.3.md) | 0 |
 | [bbugyi200.athena.dev-q.3.1.1](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.3.1.1/README.md) | [dev-q.3.1.1](dev-q.3.1.1.md) | 0 |
-| [bbugyi200.athena.dev-q.3.1.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.3.1.2/README.md) | [dev-q.3.1.2](dev-q.3.1.2.md) | 0 |
+| [bbugyi200.athena.dev-q.3.1.2](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.3.1.2.md) | [dev-q.3.1.2](dev-q.3.1.2.md) | 0 |
 | [bbugyi200.athena.dev-q.3.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.3.1.3/README.md) | [dev-q.3.1.3](dev-q.3.1.3.md) | 0 |
 | [bbugyi200.athena.dev-q.3.1.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.3.1.4/README.md) | [dev-q.3.1.4](dev-q.3.1.4.md) | 0 |
 | [bbugyi200.athena.dev-q.3.1.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.3.1.5/README.md) | [dev-q.3.1.5](dev-q.3.1.5.md) | 0 |
@@ -149,18 +149,12 @@ flowchart TD
 | [bbugyi200.athena.dev-q.5.1.1](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.5.1.1/README.md) | [dev-q.5.1.1](dev-q.5.1.1.md) | 0 |
 | [bbugyi200.athena.dev-q.5.1.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.5.1.2/README.md) | [dev-q.5.1.2](dev-q.5.1.2.md) | 0 |
 | [bbugyi200.athena.dev-q.5.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.5.1.3/README.md) | [dev-q.5.1.3](dev-q.5.1.3.md) | 0 |
-| [bbugyi200.athena.dev-q.5.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.5.1.land.md) | [dev-q.5.1](dev-q.5.1.md) | 1 |
+| [bbugyi200.athena.dev-q.5.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.5.1.land.md) | [dev-q.5.1](dev-q.5.1.md) | 0 |
 | [bbugyi200.athena.dev-q.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.6/README.md) | [dev-q.6](dev-q.6.md) | 0 |
 | [bbugyi200.athena.dev-q.7](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.7/README.md) | [dev-q.7](dev-q.7.md) | 0 |
 | [bbugyi200.athena.dev-q.8](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.8/README.md) | [dev-q.8](dev-q.8.md) | 0 |
 | [bbugyi200.athena.dev-q.9](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.9/README.md) | [dev-q.9](dev-q.9.md) | 0 |
 | [bbugyi200.athena.dev-q.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.land/README.md) | [dev-q](README.md) | 0 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| dev--plans | [`dev--plans@9566715`](https://github.com/bbugyi200/dev--plans/commit/956671564eb371b86514a8aaf5bfc50129dc94f8) | chore(plans): mark neovim\_cutover plan done | [dev-q.5.1](dev-q.5.1.md) | 2026-12-18 13:27:06 EST |
 
 <!-- sase:referenced-by:start -->
 
