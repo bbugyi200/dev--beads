@@ -32,7 +32,9 @@ vscode-exporter: extend VsCodeSnippet, VsCodeExportOptions, to_vscode_snippet_bo
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-q.5.1.1][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:dev-q.5.1.land--code][2] | Recheck closed child 1 | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.5.1.1/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.5.1.land.md
 
 <!-- sase:referenced-by:end -->

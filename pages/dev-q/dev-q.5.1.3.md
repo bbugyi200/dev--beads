@@ -26,3 +26,15 @@ headless-proof: verification-only phase (no repo commit) that applies the regist
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-q.5.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.5.1.3/README.md) | [dev-q.5.1.3](dev-q.5.1.3.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-q.5.1.land--code][1] | Recheck closed child 3 | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.5.1.land.md
+
+<!-- sase:referenced-by:end -->

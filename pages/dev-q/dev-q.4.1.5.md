@@ -13,7 +13,7 @@ signposts-docs-ci: add metadata-only snippet os_signpost intervals and capture-p
 
 ## Dependencies
 
-- **Depends on:** [dev-q.4.1.4](dev-q.4.1.4.md) ◐ · ⧖ 2026-12-18
+- **Depends on:** [dev-q.4.1.4](dev-q.4.1.4.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 

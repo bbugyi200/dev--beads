@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | related | file:explicit:d14b6ea794ba2ce8bdaa8e55 | attached via sase artifact create --bead |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -39,7 +39,13 @@ bbugyi200/snipstop exports scoped, suffix-safe, single-visit VS Code snippets at
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.dev-q.5.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.5.1.land.md) | [dev-q.5.1](dev-q.5.1.md) | 0 |
+| [bbugyi200.athena.dev-q.5.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.5.1.land.md) | [dev-q.5.1](dev-q.5.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| dev--plans | [`dev--plans@9566715`](https://github.com/bbugyi200/dev--plans/commit/956671564eb371b86514a8aaf5bfc50129dc94f8) | chore(plans): mark neovim\_cutover plan done | [dev-q.5.1](dev-q.5.1.md) | 2026-12-18 13:27:06 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -48,7 +54,9 @@ bbugyi200/snipstop exports scoped, suffix-safe, single-visit VS Code snippets at
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-q.5.1.1][1] | Need parent epic DECISIONS and phase list | 2 |
+| read-by | [agent:dev-q.5.1.land--code][2] | Review landing evidence | 2 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.5.1.1/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.5.1.land.md
 
 <!-- sase:referenced-by:end -->

@@ -28,7 +28,9 @@ Embed snipstop-core at the frozen CONTRACT MANIFEST revision in sase-core, repla
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-q.3.1.1][1] | Need epic decisions and any prior phase notes before planning | 1 |
+| read-by | [agent:dev-q.5.1.land--code][2] | Verify LSP pin note | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.3.1.1/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.5.1.land.md
 
 <!-- sase:referenced-by:end -->

@@ -18,10 +18,22 @@ store-and-session: add main-actor SnipstopCatalogStore with parent-dir watcher, 
 ## Dependencies
 
 - **Depends on:** [dev-q.4.1.2](dev-q.4.1.2.md) ✓ · ⧖ 2026-12-18
-- **Blocks:** [dev-q.4.1.4](dev-q.4.1.4.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [dev-q.4.1.4](dev-q.4.1.4.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-q.4.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.4.1.3/README.md) | [dev-q.4.1.3](dev-q.4.1.3.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-q.4.1.3][1] | Need the phase scope, design file, notes, and epic decisions before starting work | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.4.1.3/README.md
+
+<!-- sase:referenced-by:end -->

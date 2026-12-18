@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | related | file:explicit:13527bd5a12da2e624e20801 | attached via sase artifact create --bead |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 <!-- sase:links:end -->
 
 ## Description
@@ -37,3 +39,15 @@ chezmoi-cutover: verify and export the chezmoi LuaSnip cutover and 5-shim deleti
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-q.5.1.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.5.1.2/README.md) | [dev-q.5.1.2](dev-q.5.1.2.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-q.5.1.land--code][1] | Recheck closed child 2 | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.5.1.land.md
+
+<!-- sase:referenced-by:end -->
