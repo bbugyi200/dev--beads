@@ -16,3 +16,9 @@ rollout-capture: cumulative Mac-only gate (parallel-safe with rollout-sase) pref
 - **Depends on:** [dev-q.2](dev-q.2.md) ◐ · ⧖ 2026-12-18
 - **Depends on:** [dev-q.4](dev-q.4.md) ◐ · ⧖ 2026-12-18
 - **Blocks:** [dev-q.9](dev-q.9.md) ◐ · ⧖ 2026-12-18
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-q.8](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.8/README.md) | [dev-q.8](dev-q.8.md) | 0 |

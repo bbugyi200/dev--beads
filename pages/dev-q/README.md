@@ -15,15 +15,15 @@ One shared ~/.config/snipstop/snippets.yml catalog powers SASE, Bob Mac Capture,
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [dev-q.1](dev-q.1.md) | Contract · wait for dev-p, harden snipstop-core, and freeze contract manifest | ◐ in_progress | medium | 2026-12-18 | 0 | 0 |
-| [dev-q.2](dev-q.2.md) | Go live 1 · install snipstop and seed additive snippets.yml | ◐ in_progress | small | 2026-12-18 | 0 | 0 |
-| [dev-q.3](dev-q.3.md) | Epic 1 · cut over sase-core, sase, and sase-nvim onto snipstop-core | ◐ in_progress | xlarge | 2026-12-18 | 0 | 0 |
-| [dev-q.4](dev-q.4.md) | Epic 2 · integrate snipstop into bob-mac-capture (Swift and AppKit) | ◐ in_progress | xlarge | 2026-12-18 | 0 | 0 |
-| [dev-q.5](dev-q.5.md) | Epic 3 · upgrade VS Code export and prepare Neovim LuaSnip cutover | ◐ in_progress | xlarge | 2026-12-18 | 0 | 0 |
-| [dev-q.6](dev-q.6.md) | Public links · publish synthetic public research edition and reciprocal links | ◐ in_progress | medium | 2026-12-18 | 0 | 0 |
-| [dev-q.7](dev-q.7.md) | Go live 2 · upgrade SASE onto snipstop and retire ace.snippets | ◐ in_progress | medium | 2026-12-18 | 0 | 0 |
-| [dev-q.8](dev-q.8.md) | Go live 3 · sign and install Bob Mac Capture with snipstop on Mac | ◐ in_progress | small | 2026-12-18 | 0 | 0 |
-| [dev-q.9](dev-q.9.md) | Go live 4 · activate Neovim export, remove 5 shims, and run end-to-end proof | ◐ in_progress | medium | 2026-12-18 | 0 | 0 |
+| [dev-q.1](dev-q.1.md) | Contract · wait for dev-p, harden snipstop-core, and freeze contract manifest | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
+| [dev-q.2](dev-q.2.md) | Go live 1 · install snipstop and seed additive snippets.yml | ◐ in_progress | small | 2026-12-18 | 1 | 0 |
+| [dev-q.3](dev-q.3.md) | Epic 1 · cut over sase-core, sase, and sase-nvim onto snipstop-core | ◐ in_progress | xlarge | 2026-12-18 | 1 | 0 |
+| [dev-q.4](dev-q.4.md) | Epic 2 · integrate snipstop into bob-mac-capture (Swift and AppKit) | ◐ in_progress | xlarge | 2026-12-18 | 1 | 0 |
+| [dev-q.5](dev-q.5.md) | Epic 3 · upgrade VS Code export and prepare Neovim LuaSnip cutover | ◐ in_progress | xlarge | 2026-12-18 | 1 | 0 |
+| [dev-q.6](dev-q.6.md) | Public links · publish synthetic public research edition and reciprocal links | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
+| [dev-q.7](dev-q.7.md) | Go live 2 · upgrade SASE onto snipstop and retire ace.snippets | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
+| [dev-q.8](dev-q.8.md) | Go live 3 · sign and install Bob Mac Capture with snipstop on Mac | ◐ in_progress | small | 2026-12-18 | 1 | 0 |
+| [dev-q.9](dev-q.9.md) | Go live 4 · activate Neovim export, remove 5 shims, and run end-to-end proof | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
 
 ## Lineage
 
@@ -64,3 +64,18 @@ flowchart TD
     n7 -.-> n9
     n8 -.-> n9
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-q.1](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.1.md) | [dev-q.1](dev-q.1.md) | 0 |
+| [bbugyi200.athena.dev-q.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.2/README.md) | [dev-q.2](dev-q.2.md) | 0 |
+| [bbugyi200.athena.dev-q.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.3/README.md) | [dev-q.3](dev-q.3.md) | 0 |
+| [bbugyi200.athena.dev-q.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.4/README.md) | [dev-q.4](dev-q.4.md) | 0 |
+| [bbugyi200.athena.dev-q.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.5/README.md) | [dev-q.5](dev-q.5.md) | 0 |
+| [bbugyi200.athena.dev-q.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.6/README.md) | [dev-q.6](dev-q.6.md) | 0 |
+| [bbugyi200.athena.dev-q.7](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.7/README.md) | [dev-q.7](dev-q.7.md) | 0 |
+| [bbugyi200.athena.dev-q.8](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.8/README.md) | [dev-q.8](dev-q.8.md) | 0 |
+| [bbugyi200.athena.dev-q.9](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.9/README.md) | [dev-q.9](dev-q.9.md) | 0 |
+| [bbugyi200.athena.dev-q.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.land/README.md) | [dev-q](README.md) | 0 |

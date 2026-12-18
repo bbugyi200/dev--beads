@@ -16,3 +16,9 @@ rollout-sase: cumulative gate reconciling any post-seed sase.yml edits into snip
 - **Depends on:** [dev-q.2](dev-q.2.md) ◐ · ⧖ 2026-12-18
 - **Depends on:** [dev-q.3](dev-q.3.md) ◐ · ⧖ 2026-12-18
 - **Blocks:** [dev-q.9](dev-q.9.md) ◐ · ⧖ 2026-12-18
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-q.7](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.7/README.md) | [dev-q.7](dev-q.7.md) | 0 |
