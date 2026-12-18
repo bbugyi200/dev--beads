@@ -53,7 +53,7 @@ flowchart TD
     n9["dev-q.3.1.5: Update sase docs, cut over sase-nvim smoke tests, and prove parity [in_progress]"]
     n10["dev-q.4: Epic 2 · integrate snipstop into bob-mac-capture (Swift and AppKit) [in_progress]"]
     n11["dev-q.4.1: Integrate Snipstop into Bob Mac Capture [in_progress]"]
-    n12["dev-q.4.1.1: Pure-Swift CaptureCore Snipstop wire models, resolver, process client, ranker, and vendored golden vectors [in_progress]"]
+    n12["dev-q.4.1.1: Pure-Swift CaptureCore Snipstop wire models, resolver, process client, ranker, and vendored golden vectors [closed]"]
     n13["dev-q.4.1.2: Pure-Swift CaptureSnippetSession, golden-vector replay, prose-safe guard, and moved CaptureSnippetResolver [in_progress]"]
     n14["dev-q.4.1.3: Background SnipstopCatalogStore, Settings section, AppKit Tab/Shift-Tab key chain, Undo, Escape retention, and 1/N footer capsule [in_progress]"]
     n15["dev-q.4.1.4: Ctrl-G S and Edit -&gt; Insert Snippet 5-row searchable auxiliary card [in_progress]"]
