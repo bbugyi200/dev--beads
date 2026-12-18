@@ -31,10 +31,12 @@ docs-ci-release: add README, Diátaxis docs, generated CLI reference, cross-plat
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:research.79.gem][1] | Check live status and notes on dev-p phases | 1 |
-| read-by | [agent:research.79.grk][2] | Need phase status and scope of the in-flight v0.1.0 epic | 1 |
+| read-by | [agent:dev-p.5][1] | Need the phase scope and design file | 4 |
+| read-by | [agent:research.79.gem][2] | Check live status and notes on dev-p phases | 1 |
+| read-by | [agent:research.79.grk][3] | Need phase status and scope of the in-flight v0.1.0 epic | 1 |
 
-[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.79.gem/README.md
-[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.79.grk/README.md
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-p.5/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.79.gem/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.79.grk/README.md
 
 <!-- sase:referenced-by:end -->
