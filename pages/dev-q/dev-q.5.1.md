@@ -10,3 +10,9 @@
 ## Description
 
 bbugyi200/snipstop exports scoped, suffix-safe, single-visit VS Code snippets atomically, and an immutable git format-patch artifact proven in headless Neovim cuts LuaSnip over to snippets.yml, retires the 5 legacy chezmoi SASE mirror shims, and hands ROLLOUT MANIFEST · neovim-cutover to dev-q.9 without mutating live chezmoi or host installs.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-q.5.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.5.1.land/README.md) | [dev-q.5.1](dev-q.5.1.md) | 0 |

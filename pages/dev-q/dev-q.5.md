@@ -13,7 +13,7 @@ neovim-cutover: plan and land a child epic upgrading snipstop export --format vs
 
 ## Dependencies
 
-- **Depends on:** [dev-q.1](dev-q.1.md) ◐ · ⧖ 2026-12-18
+- **Depends on:** [dev-q.1](dev-q.1.md) ✓ · ⧖ 2026-12-18
 - **Blocks:** [dev-q.6](dev-q.6.md) ◐ · ⧖ 2026-12-18
 - **Blocks:** [dev-q.9](dev-q.9.md) ◐ · ⧖ 2026-12-18
 
@@ -21,4 +21,4 @@ neovim-cutover: plan and land a child epic upgrading snipstop export --format vs
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.dev-q.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.5/README.md) | [dev-q.5](dev-q.5.md) | 0 |
+| [bbugyi200.athena.dev-q.5](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.5.md) | [dev-q.5](dev-q.5.md) | 0 |

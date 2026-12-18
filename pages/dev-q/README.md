@@ -7,6 +7,18 @@
 **Created:** 2026-12-18 09:48:42 EST
 **Plan:** [202612/snipstop\_migration\_umbrella.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/snipstop_migration_umbrella.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/snipstop_migration_umbrella.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/snipstop_migration_umbrella.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 One shared ~/.config/snipstop/snippets.yml catalog powers SASE, Bob Mac Capture, and Neovim LuaSnip with zero snippet downtime; three parallel xlarge child epics land tested, inert code unattended and four cumulative rollout gates own every host install and live chezmoi cutover
@@ -15,7 +27,7 @@ One shared ~/.config/snipstop/snippets.yml catalog powers SASE, Bob Mac Capture,
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [dev-q.1](dev-q.1.md) | Contract · wait for dev-p, harden snipstop-core, and freeze contract manifest | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
+| [dev-q.1](dev-q.1.md) | Contract · wait for dev-p, harden snipstop-core, and freeze contract manifest | ✓ closed | medium | 2026-12-18 | 1 | 0 |
 | [dev-q.2](dev-q.2.md) | Go live 1 · install snipstop and seed additive snippets.yml | ◐ in_progress | small | 2026-12-18 | 1 | 0 |
 | [dev-q.3](dev-q.3.md) | Epic 1 · cut over sase-core, sase, and sase-nvim onto snipstop-core | ◐ in_progress | xlarge | 2026-12-18 | 1 | 0 |
 | [dev-q.4](dev-q.4.md) | Epic 2 · integrate snipstop into bob-mac-capture (Swift and AppKit) | ◐ in_progress | xlarge | 2026-12-18 | 1 | 0 |
@@ -30,39 +42,81 @@ One shared ~/.config/snipstop/snippets.yml catalog powers SASE, Bob Mac Capture,
 ```mermaid
 flowchart TD
     n0["dev-q: Complete the Snipstop migration across SASE, Bob Mac Capture, and Neovim [in_progress]"]
-    n1["dev-q.1: Contract · wait for dev-p, harden snipstop-core, and freeze contract manifest [in_progress]"]
+    n1["dev-q.1: Contract · wait for dev-p, harden snipstop-core, and freeze contract manifest [closed]"]
     n2["dev-q.2: Go live 1 · install snipstop and seed additive snippets.yml [in_progress]"]
     n3["dev-q.3: Epic 1 · cut over sase-core, sase, and sase-nvim onto snipstop-core [in_progress]"]
-    n4["dev-q.4: Epic 2 · integrate snipstop into bob-mac-capture (Swift and AppKit) [in_progress]"]
-    n5["dev-q.5: Epic 3 · upgrade VS Code export and prepare Neovim LuaSnip cutover [in_progress]"]
-    n6["dev-q.6: Public links · publish synthetic public research edition and reciprocal links [in_progress]"]
-    n7["dev-q.7: Go live 2 · upgrade SASE onto snipstop and retire ace.snippets [in_progress]"]
-    n8["dev-q.8: Go live 3 · sign and install Bob Mac Capture with snipstop on Mac [in_progress]"]
-    n9["dev-q.9: Go live 4 · activate Neovim export, remove 5 shims, and run end-to-end proof [in_progress]"]
+    n4["dev-q.3.1: Cut over sase-core, sase, and sase-nvim onto snipstop-core [in_progress]"]
+    n5["dev-q.3.1.1: Embed snipstop-core and replace sase-core snippet engine [in_progress]"]
+    n6["dev-q.3.1.2: Cut over Rust loaders and sase-macro-lsp onto snipstop-core [in_progress]"]
+    n7["dev-q.3.1.3: Cut over sase Python catalog, session, CLI, and sase doctor [in_progress]"]
+    n8["dev-q.3.1.4: Add TUI Scope toggle, capability badges, and conflict/retry UX [in_progress]"]
+    n9["dev-q.3.1.5: Update sase docs, cut over sase-nvim smoke tests, and prove parity [in_progress]"]
+    n10["dev-q.4: Epic 2 · integrate snipstop into bob-mac-capture (Swift and AppKit) [in_progress]"]
+    n11["dev-q.4.1: Integrate Snipstop into Bob Mac Capture [in_progress]"]
+    n12["dev-q.4.1.1: Pure-Swift CaptureCore Snipstop wire models, resolver, process client, ranker, and vendored golden vectors [in_progress]"]
+    n13["dev-q.4.1.2: Pure-Swift CaptureSnippetSession, golden-vector replay, prose-safe guard, and moved CaptureSnippetResolver [in_progress]"]
+    n14["dev-q.4.1.3: Background SnipstopCatalogStore, Settings section, AppKit Tab/Shift-Tab key chain, Undo, Escape retention, and 1/N footer capsule [in_progress]"]
+    n15["dev-q.4.1.4: Ctrl-G S and Edit -&gt; Insert Snippet 5-row searchable auxiliary card [in_progress]"]
+    n16["dev-q.4.1.5: Signposts, Capture docs updates, and precommit macos-26 CI verification [in_progress]"]
+    n17["dev-q.5: Epic 3 · upgrade VS Code export and prepare Neovim LuaSnip cutover [in_progress]"]
+    n18["dev-q.5.1: Upgrade Snipstop VS Code Export and Prepare Neovim LuaSnip Cutover [in_progress]"]
+    n19["dev-q.5.1.1: Upgrade snipstop VS Code exporter and atomic --output [closed]"]
+    n20["dev-q.5.1.2: Prepare scratch chezmoi LuaSnip cutover and 5-shim cleanup patch [in_progress]"]
+    n21["dev-q.5.1.3: Run headless Neovim + sase-macro-lsp proof and finalize patch [in_progress]"]
+    n22["dev-q.6: Public links · publish synthetic public research edition and reciprocal links [in_progress]"]
+    n23["dev-q.7: Go live 2 · upgrade SASE onto snipstop and retire ace.snippets [in_progress]"]
+    n24["dev-q.8: Go live 3 · sign and install Bob Mac Capture with snipstop on Mac [in_progress]"]
+    n25["dev-q.9: Go live 4 · activate Neovim export, remove 5 shims, and run end-to-end proof [in_progress]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
-    n0 --> n4
-    n0 --> n5
-    n0 --> n6
-    n0 --> n7
-    n0 --> n8
-    n0 --> n9
+    n3 --> n4
+    n4 --> n5
+    n4 --> n6
+    n4 --> n7
+    n4 --> n8
+    n4 --> n9
+    n0 --> n10
+    n10 --> n11
+    n11 --> n12
+    n11 --> n13
+    n11 --> n14
+    n11 --> n15
+    n11 --> n16
+    n0 --> n17
+    n17 --> n18
+    n18 --> n19
+    n18 --> n20
+    n18 --> n21
+    n0 --> n22
+    n0 --> n23
+    n0 --> n24
+    n0 --> n25
     n1 -.-> n2
     n1 -.-> n3
-    n1 -.-> n4
-    n1 -.-> n5
-    n2 -.-> n7
-    n2 -.-> n8
-    n3 -.-> n6
-    n3 -.-> n7
-    n4 -.-> n6
-    n4 -.-> n8
+    n1 -.-> n10
+    n1 -.-> n17
+    n2 -.-> n23
+    n2 -.-> n24
+    n3 -.-> n22
+    n3 -.-> n23
     n5 -.-> n6
-    n5 -.-> n9
-    n6 -.-> n9
-    n7 -.-> n9
+    n6 -.-> n7
+    n7 -.-> n8
     n8 -.-> n9
+    n10 -.-> n22
+    n10 -.-> n24
+    n12 -.-> n13
+    n13 -.-> n14
+    n14 -.-> n15
+    n15 -.-> n16
+    n17 -.-> n22
+    n17 -.-> n25
+    n19 -.-> n20
+    n20 -.-> n21
+    n22 -.-> n25
+    n23 -.-> n25
+    n24 -.-> n25
 ```
 
 ## Agents
@@ -70,10 +124,26 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-q.1](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.1.md) | [dev-q.1](dev-q.1.md) | 0 |
-| [bbugyi200.athena.dev-q.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.2/README.md) | [dev-q.2](dev-q.2.md) | 0 |
-| [bbugyi200.athena.dev-q.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.3/README.md) | [dev-q.3](dev-q.3.md) | 0 |
-| [bbugyi200.athena.dev-q.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.4/README.md) | [dev-q.4](dev-q.4.md) | 0 |
-| [bbugyi200.athena.dev-q.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.5/README.md) | [dev-q.5](dev-q.5.md) | 0 |
+| [bbugyi200.athena.dev-q.2](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.2.md) | [dev-q.2](dev-q.2.md) | 0 |
+| [bbugyi200.athena.dev-q.3](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.3.md) | [dev-q.3](dev-q.3.md) | 0 |
+| [bbugyi200.athena.dev-q.3.1.1](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.3.1.1/README.md) | [dev-q.3.1.1](dev-q.3.1.1.md) | 0 |
+| [bbugyi200.athena.dev-q.3.1.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.3.1.2/README.md) | [dev-q.3.1.2](dev-q.3.1.2.md) | 0 |
+| [bbugyi200.athena.dev-q.3.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.3.1.3/README.md) | [dev-q.3.1.3](dev-q.3.1.3.md) | 0 |
+| [bbugyi200.athena.dev-q.3.1.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.3.1.4/README.md) | [dev-q.3.1.4](dev-q.3.1.4.md) | 0 |
+| [bbugyi200.athena.dev-q.3.1.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.3.1.5/README.md) | [dev-q.3.1.5](dev-q.3.1.5.md) | 0 |
+| [bbugyi200.athena.dev-q.3.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.3.1.land/README.md) | [dev-q.3.1](dev-q.3.1.md) | 0 |
+| [bbugyi200.athena.dev-q.4](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.4.md) | [dev-q.4](dev-q.4.md) | 0 |
+| [bbugyi200.athena.dev-q.4.1.1](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.4.1.1/README.md) | [dev-q.4.1.1](dev-q.4.1.1.md) | 0 |
+| [bbugyi200.athena.dev-q.4.1.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.4.1.2/README.md) | [dev-q.4.1.2](dev-q.4.1.2.md) | 0 |
+| [bbugyi200.athena.dev-q.4.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.4.1.3/README.md) | [dev-q.4.1.3](dev-q.4.1.3.md) | 0 |
+| [bbugyi200.athena.dev-q.4.1.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.4.1.4/README.md) | [dev-q.4.1.4](dev-q.4.1.4.md) | 0 |
+| [bbugyi200.athena.dev-q.4.1.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.4.1.5/README.md) | [dev-q.4.1.5](dev-q.4.1.5.md) | 0 |
+| [bbugyi200.athena.dev-q.4.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.4.1.land/README.md) | [dev-q.4.1](dev-q.4.1.md) | 0 |
+| [bbugyi200.athena.dev-q.5](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.5.md) | [dev-q.5](dev-q.5.md) | 0 |
+| [bbugyi200.athena.dev-q.5.1.1](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.5.1.1/README.md) | [dev-q.5.1.1](dev-q.5.1.1.md) | 0 |
+| [bbugyi200.athena.dev-q.5.1.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.5.1.2/README.md) | [dev-q.5.1.2](dev-q.5.1.2.md) | 0 |
+| [bbugyi200.athena.dev-q.5.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.5.1.3/README.md) | [dev-q.5.1.3](dev-q.5.1.3.md) | 0 |
+| [bbugyi200.athena.dev-q.5.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.5.1.land/README.md) | [dev-q.5.1](dev-q.5.1.md) | 0 |
 | [bbugyi200.athena.dev-q.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.6/README.md) | [dev-q.6](dev-q.6.md) | 0 |
 | [bbugyi200.athena.dev-q.7](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.7/README.md) | [dev-q.7](dev-q.7.md) | 0 |
 | [bbugyi200.athena.dev-q.8](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.8/README.md) | [dev-q.8](dev-q.8.md) | 0 |

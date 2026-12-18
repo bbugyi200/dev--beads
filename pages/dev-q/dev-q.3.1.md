@@ -10,3 +10,9 @@
 ## Description
 
 Embed snipstop-core at the frozen CONTRACT MANIFEST revision in sase-core, replace all legacy Rust/LSP/Python snippet engines and parsers with exclusive ~/.config/snipstop/snippets.yml authority, ship the TUI Scope toggle, Capture-eligibility badges, stale-digest conflict recovery, and sase doctor retired-config check, update docs and sase-nvim smoke fixtures, and publish ROLLOUT MANIFEST · sase-cutover on dev-q.3.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-q.3.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.3.1.land/README.md) | [dev-q.3.1](dev-q.3.1.md) | 0 |

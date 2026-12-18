@@ -14,3 +14,9 @@ docs-nvim-parity: update all sase snippet docs and regenerate generated CLI/conf
 ## Dependencies
 
 - **Depends on:** [dev-q.3.1.4](dev-q.3.1.4.md) ◐ · ⧖ 2026-12-18
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-q.3.1.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.3.1.5/README.md) | [dev-q.3.1.5](dev-q.3.1.5.md) | 0 |

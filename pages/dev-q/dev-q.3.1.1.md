@@ -14,3 +14,9 @@ core-engine: add snipstop-core at the frozen CONTRACT MANIFEST git revision in s
 ## Dependencies
 
 - **Blocks:** [dev-q.3.1.2](dev-q.3.1.2.md) ◐ · ⧖ 2026-12-18
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-q.3.1.1](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.3.1.1/README.md) | [dev-q.3.1.1](dev-q.3.1.1.md) | 0 |

@@ -13,5 +13,11 @@ chezmoi-cutover: verify and export the chezmoi LuaSnip cutover and 5-shim deleti
 
 ## Dependencies
 
-- **Depends on:** [dev-q.5.1.1](dev-q.5.1.1.md) ◐ · ⧖ 2026-12-18
+- **Depends on:** [dev-q.5.1.1](dev-q.5.1.1.md) ✓ · ⧖ 2026-12-18
 - **Blocks:** [dev-q.5.1.3](dev-q.5.1.3.md) ◐ · ⧖ 2026-12-18
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-q.5.1.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.5.1.2/README.md) | [dev-q.5.1.2](dev-q.5.1.2.md) | 0 |

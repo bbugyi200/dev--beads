@@ -10,3 +10,9 @@
 ## Description
 
 Integrate Snipstop UTF-16 JSON exports, pure-Swift CaptureCore tabstop sessions and prose-safe direct-Tab guard, background snapshot store and watcher, AppKit key chain, single-step Undo, 1/N footer capsule, Ctrl-G S searchable card, signposts, docs, and verified macos-26 CI into bobs-org/bob-mac-capture.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-q.4.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.4.1.land/README.md) | [dev-q.4.1](dev-q.4.1.md) | 0 |
