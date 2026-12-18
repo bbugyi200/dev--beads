@@ -25,6 +25,10 @@ _Plus 1 automatic references — see [Referenced By](#referenced-by)._
 
 One shared ~/.config/snipstop/snippets.yml catalog powers SASE, Bob Mac Capture, and Neovim LuaSnip with zero snippet downtime; three parallel xlarge child epics land tested, inert code unattended and four cumulative rollout gates own every host install and live chezmoi cutover
 
+## Notes
+
+[2026-12-18T18:05:48Z · dev-q.5.1.land] DISCOVERED ISSUE: dev-q.5.1.2 #1 proposed reviewing six historical Lua/SASE differences as dev-q.9 activates file:explicit:13527bd5a12da2e624e20801. At chezmoi 5281141a, comparing the 30 removed LuaSnip text and insert node sequences with both the dev-q.2 seed and the composed export confirms one default becomes bare, one layout drops two defaults and other stops, and four other prose bodies differ. Removing the Lua copies makes the shared versions authoritative in Neovim. Carry this content choice in the rollout review and closing report. No independent task or change to the seed. Any deliberate reconciliation should preserve a single catalog and private content hygiene.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -33,7 +37,7 @@ One shared ~/.config/snipstop/snippets.yml catalog powers SASE, Bob Mac Capture,
 | [dev-q.2](dev-q.2.md) | Go live 1 · install snipstop and seed additive snippets.yml | ✓ closed | small | 2026-12-18 | 1 | 0 |
 | [dev-q.3](dev-q.3.md) | Epic 1 · cut over sase-core, sase, and sase-nvim onto snipstop-core | ◐ in_progress | xlarge | 2026-12-18 | 1 | 0 |
 | [dev-q.4](dev-q.4.md) | Epic 2 · integrate snipstop into bob-mac-capture (Swift and AppKit) | ◐ in_progress | xlarge | 2026-12-18 | 1 | 0 |
-| [dev-q.5](dev-q.5.md) | Epic 3 · upgrade VS Code export and prepare Neovim LuaSnip cutover | ◐ in_progress | xlarge | 2026-12-18 | 1 | 0 |
+| [dev-q.5](dev-q.5.md) | Epic 3 · upgrade VS Code export and prepare Neovim LuaSnip cutover | ✓ closed | xlarge | 2026-12-18 | 1 | 0 |
 | [dev-q.6](dev-q.6.md) | Public links · publish synthetic public research edition and reciprocal links | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
 | [dev-q.7](dev-q.7.md) | Go live 2 · upgrade SASE onto snipstop and retire ace.snippets | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
 | [dev-q.8](dev-q.8.md) | Go live 3 · sign and install Bob Mac Capture with snipstop on Mac | ◐ in_progress | small | 2026-12-18 | 1 | 0 |
@@ -60,8 +64,8 @@ flowchart TD
     n14["dev-q.4.1.3: Background SnipstopCatalogStore, Settings section, AppKit Tab/Shift-Tab key chain, Undo, Escape retention, and 1/N footer capsule [in_progress]"]
     n15["dev-q.4.1.4: Ctrl-G S and Edit -&gt; Insert Snippet 5-row searchable auxiliary card [in_progress]"]
     n16["dev-q.4.1.5: Signposts, Capture docs updates, and precommit macos-26 CI verification [in_progress]"]
-    n17["dev-q.5: Epic 3 · upgrade VS Code export and prepare Neovim LuaSnip cutover [in_progress]"]
-    n18["dev-q.5.1: Upgrade Snipstop VS Code Export and Prepare Neovim LuaSnip Cutover [in_progress]"]
+    n17["dev-q.5: Epic 3 · upgrade VS Code export and prepare Neovim LuaSnip cutover [closed]"]
+    n18["dev-q.5.1: Upgrade Snipstop VS Code Export and Prepare Neovim LuaSnip Cutover [closed]"]
     n19["dev-q.5.1.1: Upgrade snipstop VS Code exporter and atomic --output [closed]"]
     n20["dev-q.5.1.2: Prepare scratch chezmoi LuaSnip cutover and 5-shim cleanup patch [closed]"]
     n21["dev-q.5.1.3: Run headless Neovim + sase-macro-lsp proof and finalize patch [closed]"]
@@ -145,7 +149,7 @@ flowchart TD
 | [bbugyi200.athena.dev-q.5.1.1](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.5.1.1/README.md) | [dev-q.5.1.1](dev-q.5.1.1.md) | 0 |
 | [bbugyi200.athena.dev-q.5.1.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.5.1.2/README.md) | [dev-q.5.1.2](dev-q.5.1.2.md) | 0 |
 | [bbugyi200.athena.dev-q.5.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.5.1.3/README.md) | [dev-q.5.1.3](dev-q.5.1.3.md) | 0 |
-| [bbugyi200.athena.dev-q.5.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.5.1.land/README.md) | [dev-q.5.1](dev-q.5.1.md) | 0 |
+| [bbugyi200.athena.dev-q.5.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.5.1.land.md) | [dev-q.5.1](dev-q.5.1.md) | 0 |
 | [bbugyi200.athena.dev-q.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.6/README.md) | [dev-q.6](dev-q.6.md) | 0 |
 | [bbugyi200.athena.dev-q.7](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.7/README.md) | [dev-q.7](dev-q.7.md) | 0 |
 | [bbugyi200.athena.dev-q.8](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.8/README.md) | [dev-q.8](dev-q.8.md) | 0 |

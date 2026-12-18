@@ -11,8 +11,24 @@
 
 Embed snipstop-core at the frozen CONTRACT MANIFEST revision in sase-core, replace all legacy Rust/LSP/Python snippet engines and parsers with exclusive ~/.config/snipstop/snippets.yml authority, ship the TUI Scope toggle, Capture-eligibility badges, stale-digest conflict recovery, and sase doctor retired-config check, update docs and sase-nvim smoke fixtures, and publish ROLLOUT MANIFEST · sase-cutover on dev-q.3.
 
+## Notes
+
+[2026-12-18T18:05:53Z · dev-q.5.1.land] Integration evidence from dev-q.5.1 for dev-q.3.1.2: sase-core 1a74b02c pins the mandated 021c9fcc contract revision. Its to_vscode_snippet_body still emits linked mirrors for repeated defaults. The Neovim CLI at 6b92c818 normalizes repeats but currently absorbs numeric literals into a preceding bare tabstop. The dev-q.5.1 repair tale owns that CLI fix. Please check LSP single-visit parity against the rich planner at your pinned revision, including ${1:first} / ${1:second} / $1 and $1${1:2} $2!, since prompt completion prefers LSP. No pin change made by dev-q.5.1.
+
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-q.3.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.3.1.land/README.md) | [dev-q.3.1](dev-q.3.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-q.3.1.1][1] | Need epic decisions and any prior phase notes before planning | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.3.1.1/README.md
+
+<!-- sase:referenced-by:end -->
