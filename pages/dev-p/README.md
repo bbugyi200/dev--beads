@@ -23,7 +23,7 @@ Extract sase-core's pure-Rust snippet engine into the standalone public reposito
 | [dev-p.2](dev-p.2.md) | Extract and extend snipstop-core engine and golden vectors | ✓ closed | medium | 2026-12-18 | 1 | 0 |
 | [dev-p.3](dev-p.3.md) | Implement config, atomic editor, exporters, migration, and schema | ✓ closed | medium | 2026-12-18 | 1 | 0 |
 | [dev-p.4](dev-p.4.md) | Build standalone snipstop CLI and acceptance tests | ✓ closed | medium | 2026-12-18 | 1 | 0 |
-| [dev-p.5](dev-p.5.md) | Add Diátaxis docs, generated CLI reference, CI, and release automation | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
+| [dev-p.5](dev-p.5.md) | Add Diátaxis docs, generated CLI reference, CI, and release automation | ✓ closed | medium | 2026-12-18 | 1 | 0 |
 
 ## Lineage
 
@@ -34,7 +34,7 @@ flowchart TD
     n2["dev-p.2: Extract and extend snipstop-core engine and golden vectors [closed]"]
     n3["dev-p.3: Implement config, atomic editor, exporters, migration, and schema [closed]"]
     n4["dev-p.4: Build standalone snipstop CLI and acceptance tests [closed]"]
-    n5["dev-p.5: Add Diátaxis docs, generated CLI reference, CI, and release automation [in_progress]"]
+    n5["dev-p.5: Add Diátaxis docs, generated CLI reference, CI, and release automation [closed]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -63,14 +63,16 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:research.79.cdx][1] | Map completed snipstop work and migration boundaries | 1 |
-| read-by | [agent:research.79.final][2] | Recheck live dev-p phase completion status before finalizing synthesis | 2 |
-| read-by | [agent:research.79.gem][3] | Read dev-p epic bead for snipstop migration context | 1 |
-| read-by | [agent:research.79.grk][4] | Need the snipstop migration epic context | 2 |
+| read-by | [agent:dev-p.4][1] | Need parent epic design file and phase details for cli-binary | 1 |
+| read-by | [agent:research.79.cdx][2] | Map completed snipstop work and migration boundaries | 1 |
+| read-by | [agent:research.79.final][3] | Recheck live dev-p phase completion status before finalizing synthesis | 2 |
+| read-by | [agent:research.79.gem][4] | Read dev-p epic bead for snipstop migration context | 1 |
+| read-by | [agent:research.79.grk][5] | Need the snipstop migration epic context | 2 |
 
-[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.79.cdx/README.md
-[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.79.final/README.md
-[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.79.gem/README.md
-[4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.79.grk/README.md
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-p.4/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.79.cdx/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.79.final/README.md
+[4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.79.gem/README.md
+[5]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.79.grk/README.md
 
 <!-- sase:referenced-by:end -->
