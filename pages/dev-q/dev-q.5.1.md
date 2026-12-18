@@ -16,3 +16,15 @@ bbugyi200/snipstop exports scoped, suffix-safe, single-visit VS Code snippets at
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-q.5.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.5.1.land/README.md) | [dev-q.5.1](dev-q.5.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-q.5.1.1][1] | Need parent epic DECISIONS and phase list | 2 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.5.1.1/README.md
+
+<!-- sase:referenced-by:end -->

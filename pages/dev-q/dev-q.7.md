@@ -13,7 +13,7 @@ rollout-sase: cumulative gate reconciling any post-seed sase.yml edits into snip
 
 ## Dependencies
 
-- **Depends on:** [dev-q.2](dev-q.2.md) ◐ · ⧖ 2026-12-18
+- **Depends on:** [dev-q.2](dev-q.2.md) ✓ · ⧖ 2026-12-18
 - **Depends on:** [dev-q.3](dev-q.3.md) ◐ · ⧖ 2026-12-18
 - **Blocks:** [dev-q.9](dev-q.9.md) ◐ · ⧖ 2026-12-18
 

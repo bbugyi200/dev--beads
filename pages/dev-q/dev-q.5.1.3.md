@@ -13,7 +13,7 @@ headless-proof: verification-only phase (no repo commit) that applies the regist
 
 ## Dependencies
 
-- **Depends on:** [dev-q.5.1.2](dev-q.5.1.2.md) ◐ · ⧖ 2026-12-18
+- **Depends on:** [dev-q.5.1.2](dev-q.5.1.2.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 

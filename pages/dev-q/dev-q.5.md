@@ -22,3 +22,15 @@ neovim-cutover: plan and land a child epic upgrading snipstop export --format vs
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-q.5](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.5.md) | [dev-q.5](dev-q.5.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-q.5.1.1][1] | Need parent phase DECISIONS for neovim-cutover | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.5.1.1/README.md
+
+<!-- sase:referenced-by:end -->

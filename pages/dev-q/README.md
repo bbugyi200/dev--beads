@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/snipstop_migration_umbrella.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/snipstop_migration_umbrella.md
 
 <!-- sase:links:end -->
@@ -28,7 +30,7 @@ One shared ~/.config/snipstop/snippets.yml catalog powers SASE, Bob Mac Capture,
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [dev-q.1](dev-q.1.md) | Contract · wait for dev-p, harden snipstop-core, and freeze contract manifest | ✓ closed | medium | 2026-12-18 | 1 | 0 |
-| [dev-q.2](dev-q.2.md) | Go live 1 · install snipstop and seed additive snippets.yml | ◐ in_progress | small | 2026-12-18 | 1 | 0 |
+| [dev-q.2](dev-q.2.md) | Go live 1 · install snipstop and seed additive snippets.yml | ✓ closed | small | 2026-12-18 | 1 | 0 |
 | [dev-q.3](dev-q.3.md) | Epic 1 · cut over sase-core, sase, and sase-nvim onto snipstop-core | ◐ in_progress | xlarge | 2026-12-18 | 1 | 0 |
 | [dev-q.4](dev-q.4.md) | Epic 2 · integrate snipstop into bob-mac-capture (Swift and AppKit) | ◐ in_progress | xlarge | 2026-12-18 | 1 | 0 |
 | [dev-q.5](dev-q.5.md) | Epic 3 · upgrade VS Code export and prepare Neovim LuaSnip cutover | ◐ in_progress | xlarge | 2026-12-18 | 1 | 0 |
@@ -43,7 +45,7 @@ One shared ~/.config/snipstop/snippets.yml catalog powers SASE, Bob Mac Capture,
 flowchart TD
     n0["dev-q: Complete the Snipstop migration across SASE, Bob Mac Capture, and Neovim [in_progress]"]
     n1["dev-q.1: Contract · wait for dev-p, harden snipstop-core, and freeze contract manifest [closed]"]
-    n2["dev-q.2: Go live 1 · install snipstop and seed additive snippets.yml [in_progress]"]
+    n2["dev-q.2: Go live 1 · install snipstop and seed additive snippets.yml [closed]"]
     n3["dev-q.3: Epic 1 · cut over sase-core, sase, and sase-nvim onto snipstop-core [in_progress]"]
     n4["dev-q.3.1: Cut over sase-core, sase, and sase-nvim onto snipstop-core [in_progress]"]
     n5["dev-q.3.1.1: Embed snipstop-core and replace sase-core snippet engine [in_progress]"]
@@ -54,14 +56,14 @@ flowchart TD
     n10["dev-q.4: Epic 2 · integrate snipstop into bob-mac-capture (Swift and AppKit) [in_progress]"]
     n11["dev-q.4.1: Integrate Snipstop into Bob Mac Capture [in_progress]"]
     n12["dev-q.4.1.1: Pure-Swift CaptureCore Snipstop wire models, resolver, process client, ranker, and vendored golden vectors [closed]"]
-    n13["dev-q.4.1.2: Pure-Swift CaptureSnippetSession, golden-vector replay, prose-safe guard, and moved CaptureSnippetResolver [in_progress]"]
+    n13["dev-q.4.1.2: Pure-Swift CaptureSnippetSession, golden-vector replay, prose-safe guard, and moved CaptureSnippetResolver [closed]"]
     n14["dev-q.4.1.3: Background SnipstopCatalogStore, Settings section, AppKit Tab/Shift-Tab key chain, Undo, Escape retention, and 1/N footer capsule [in_progress]"]
     n15["dev-q.4.1.4: Ctrl-G S and Edit -&gt; Insert Snippet 5-row searchable auxiliary card [in_progress]"]
     n16["dev-q.4.1.5: Signposts, Capture docs updates, and precommit macos-26 CI verification [in_progress]"]
     n17["dev-q.5: Epic 3 · upgrade VS Code export and prepare Neovim LuaSnip cutover [in_progress]"]
     n18["dev-q.5.1: Upgrade Snipstop VS Code Export and Prepare Neovim LuaSnip Cutover [in_progress]"]
     n19["dev-q.5.1.1: Upgrade snipstop VS Code exporter and atomic --output [closed]"]
-    n20["dev-q.5.1.2: Prepare scratch chezmoi LuaSnip cutover and 5-shim cleanup patch [in_progress]"]
+    n20["dev-q.5.1.2: Prepare scratch chezmoi LuaSnip cutover and 5-shim cleanup patch [closed]"]
     n21["dev-q.5.1.3: Run headless Neovim + sase-macro-lsp proof and finalize patch [in_progress]"]
     n22["dev-q.6: Public links · publish synthetic public research edition and reciprocal links [in_progress]"]
     n23["dev-q.7: Go live 2 · upgrade SASE onto snipstop and retire ace.snippets [in_progress]"]
@@ -149,3 +151,15 @@ flowchart TD
 | [bbugyi200.athena.dev-q.8](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.8/README.md) | [dev-q.8](dev-q.8.md) | 0 |
 | [bbugyi200.athena.dev-q.9](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.9/README.md) | [dev-q.9](dev-q.9.md) | 0 |
 | [bbugyi200.athena.dev-q.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.land/README.md) | [dev-q](README.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-q.5.1.1][1] | Need umbrella DECISIONS that child phases must honor | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.5.1.1/README.md
+
+<!-- sase:referenced-by:end -->

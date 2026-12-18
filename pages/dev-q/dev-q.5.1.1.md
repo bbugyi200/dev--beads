@@ -17,10 +17,22 @@ vscode-exporter: extend VsCodeSnippet, VsCodeExportOptions, to_vscode_snippet_bo
 
 ## Dependencies
 
-- **Blocks:** [dev-q.5.1.2](dev-q.5.1.2.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [dev-q.5.1.2](dev-q.5.1.2.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-q.5.1.1](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.5.1.1/README.md) | [dev-q.5.1.1](dev-q.5.1.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-q.5.1.1][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.5.1.1/README.md
+
+<!-- sase:referenced-by:end -->

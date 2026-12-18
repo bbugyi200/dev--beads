@@ -13,7 +13,7 @@ store-and-session: add main-actor SnipstopCatalogStore with parent-dir watcher, 
 
 ## Dependencies
 
-- **Depends on:** [dev-q.4.1.2](dev-q.4.1.2.md) ◐ · ⧖ 2026-12-18
+- **Depends on:** [dev-q.4.1.2](dev-q.4.1.2.md) ✓ · ⧖ 2026-12-18
 - **Blocks:** [dev-q.4.1.4](dev-q.4.1.4.md) ◐ · ⧖ 2026-12-18
 
 ## Agents
