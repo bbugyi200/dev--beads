@@ -13,10 +13,24 @@ docs-ci-release: add README, Diátaxis docs, generated CLI reference, cross-plat
 
 ## Dependencies
 
-- **Depends on:** [dev-p.4](dev-p.4.md) ◐ · ⧖ 2026-12-18
+- **Depends on:** [dev-p.4](dev-p.4.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-p.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-p.5/README.md) | [dev-p.5](dev-p.5.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.79.gem][1] | Check live status and notes on dev-p phases | 1 |
+| read-by | [agent:research.79.grk][2] | Need phase status and scope of the in-flight v0.1.0 epic | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.79.gem/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.79.grk/README.md
+
+<!-- sase:referenced-by:end -->

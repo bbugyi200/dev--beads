@@ -18,10 +18,28 @@ config-io-export: add YAML 1.2 config, atomic keep-sorted editor, JSON/VSCode/Ma
 ## Dependencies
 
 - **Depends on:** [dev-p.2](dev-p.2.md) ✓ · ⧖ 2026-12-18
-- **Blocks:** [dev-p.4](dev-p.4.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [dev-p.4](dev-p.4.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-p.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-p.3/README.md) | [dev-p.3](dev-p.3.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-p.3][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:research.79.final][2] | Inspect landed dev-p.3 details and sase-1yx nested xlarge phase mechanics | 1 |
+| read-by | [agent:research.79.gem][3] | Check live status and notes on dev-p phases | 1 |
+| read-by | [agent:research.79.grk][4] | Need phase status and scope of the in-flight v0.1.0 epic | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-p.3/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.79.final/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.79.gem/README.md
+[4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.79.grk/README.md
+
+<!-- sase:referenced-by:end -->

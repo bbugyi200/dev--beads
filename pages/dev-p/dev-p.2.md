@@ -33,7 +33,13 @@ core-engine: extract and extend snipstop-core catalog, variables, session, looku
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-p.2][1] | Need the phase scope, design file, and prior notes before implementation | 1 |
+| read-by | [agent:research.79.cdx][2] | Confirm delivered golden fixture contract after ongoing bootstrap | 1 |
+| read-by | [agent:research.79.gem][3] | Check live status and notes on dev-p phases | 1 |
+| read-by | [agent:research.79.grk][4] | Need phase status and scope of the in-flight v0.1.0 epic | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-p.2/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.79.cdx/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.79.gem/README.md
+[4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.79.grk/README.md
 
 <!-- sase:referenced-by:end -->

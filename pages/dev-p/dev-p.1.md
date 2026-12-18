@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | related | file:explicit:c2b6ef4e8c8c9d38d7002a3c | attached via sase artifact create --bead |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -48,7 +48,13 @@ repo-bootstrap: gate public repo creation via sase project create and commit the
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-p.1--1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:research.79.cdx][2] | Verify Snipstop bootstrap handoff prerequisites | 1 |
+| read-by | [agent:research.79.gem][3] | Check live status and notes on dev-p phases | 1 |
+| read-by | [agent:research.79.grk][4] | Need phase status and scope of the in-flight v0.1.0 epic | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-p.1.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.79.cdx/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.79.gem/README.md
+[4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.79.grk/README.md
 
 <!-- sase:referenced-by:end -->
