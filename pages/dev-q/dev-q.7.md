@@ -28,3 +28,15 @@ rollout-sase: cumulative gate reconciling any post-seed sase.yml edits into snip
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-q.7](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.7/README.md) | [dev-q.7](dev-q.7.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-q.3.1.6.land--code][1] | Verify rollout carries the completed snippet save repair | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.3.1.6.land.md
+
+<!-- sase:referenced-by:end -->

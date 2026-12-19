@@ -32,7 +32,9 @@ core-engine: add snipstop-core at the frozen CONTRACT MANIFEST git revision in s
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-q.3.1.1][1] | Need epic decisions and any prior phase notes before planning | 2 |
+| read-by | [agent:dev-q.3.1.6.land--code][2] | Recheck the landed parent descendants, notes, resolutions, and post-child drift before completing dev-q.3.1 | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.3.1.1/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.3.1.6.land.md
 
 <!-- sase:referenced-by:end -->

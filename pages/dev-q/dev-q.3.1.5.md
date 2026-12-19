@@ -28,3 +28,15 @@ docs-nvim-parity: update all sase snippet docs and regenerate generated CLI/conf
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-q.3.1.5](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.3.1.5.md) | [dev-q.3.1.5](dev-q.3.1.5.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-q.3.1.6.land--code][1] | Recheck the landed parent descendants, notes, resolutions, and post-child drift before completing dev-q.3.1 | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.3.1.6.land.md
+
+<!-- sase:referenced-by:end -->

@@ -33,7 +33,9 @@ core-fixes: fix snipstop_bridge.rs composed capture_field_count and SNIPSTOP_WIR
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-q.3.1.6.1][1] | Need the phase scope, notes, and design file | 1 |
 | read-by | [agent:dev-q.3.1.6.1--esc_27dae182][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:dev-q.3.1.6.land--code][2] | Recheck the approved snippet save recovery landing, phase evidence, and rollup dependencies before closeout | 2 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.3.1.6.1.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.3.1.6.land.md
 
 <!-- sase:referenced-by:end -->

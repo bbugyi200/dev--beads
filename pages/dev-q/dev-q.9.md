@@ -14,7 +14,7 @@ rollout-finish: cumulative final gate refreshing installed snipstop to the neovi
 ## Dependencies
 
 - **Depends on:** [dev-q.5](dev-q.5.md) ✓ · ⧖ 2026-12-18
-- **Depends on:** [dev-q.6](dev-q.6.md) ◐ · ⧖ 2026-12-18
+- **Depends on:** [dev-q.6](dev-q.6.md) ✓ · ⧖ 2026-12-18
 - **Depends on:** [dev-q.7](dev-q.7.md) ◐ · ⧖ 2026-12-18
 - **Depends on:** [dev-q.8](dev-q.8.md) ✓ · ⧖ 2026-12-18
 

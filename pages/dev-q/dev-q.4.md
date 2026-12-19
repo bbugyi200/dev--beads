@@ -18,7 +18,7 @@ capture-integration: plan and land a child epic in bob-mac-capture only; build p
 ## Dependencies
 
 - **Depends on:** [dev-q.1](dev-q.1.md) ✓ · ⧖ 2026-12-18
-- **Blocks:** [dev-q.6](dev-q.6.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [dev-q.6](dev-q.6.md) ✓ · ⧖ 2026-12-18
 - **Blocks:** [dev-q.8](dev-q.8.md) ✓ · ⧖ 2026-12-18
 
 ## Agents

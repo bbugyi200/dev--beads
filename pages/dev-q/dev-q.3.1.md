@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/sase_cutover.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/sase_cutover.md
 
@@ -70,10 +70,12 @@ The exact ROLLOUT MANIFEST · sase-cutover is posted on dev-q.3, with a separate
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-q.3.1.1][1] | Need epic decisions and any prior phase notes before planning | 1 |
 | read-by | [agent:dev-q.3.1.4][2] | Need parent epic DECISIONS that this phase must honor | 2 |
-| read-by | [agent:dev-q.5.1.land--code][3] | Verify LSP pin note | 1 |
+| read-by | [agent:dev-q.3.1.6.land--code][3] | Verify parent closure prerequisites after implementing approved snippet save recovery | 4 |
+| read-by | [agent:dev-q.5.1.land--code][4] | Verify LSP pin note | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.3.1.1/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.3.1.4/README.md
-[3]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.5.1.land.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.3.1.6.land.md
+[4]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.5.1.land.md
 
 <!-- sase:referenced-by:end -->

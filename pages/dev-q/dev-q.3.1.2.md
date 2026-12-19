@@ -27,3 +27,15 @@ core-loaders-lsp: rewire macro_catalog::loader_sources::load_user_snippets and l
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-q.3.1.2](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.3.1.2.md) | [dev-q.3.1.2](dev-q.3.1.2.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-q.3.1.6.land--code][1] | Recheck the landed parent descendants, notes, resolutions, and post-child drift before completing dev-q.3.1 | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.3.1.6.land.md
+
+<!-- sase:referenced-by:end -->

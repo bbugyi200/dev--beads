@@ -109,8 +109,10 @@ Local commands in /home/bryan
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-q.3.1.3--1][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:dev-q.3.1.4][2] | Need phase 3 landed notes so TUI work builds on the catalog cutover rather than redoing it | 1 |
+| read-by | [agent:dev-q.3.1.6.land--code][3] | Recheck the landed parent descendants, notes, resolutions, and post-child drift before completing dev-q.3.1 | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.3.1.3.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.3.1.4/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.3.1.6.land.md
 
 <!-- sase:referenced-by:end -->

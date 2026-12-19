@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | related | [bead:dev-r][1] | Phase 2 reported different projection sources for the same macro during parity verification |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-r/README.md
 
@@ -48,7 +48,9 @@ sase-fixes-parity: ratchet sase-core-revision.txt to Phase 1 landed sase-core SH
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-q.3.1.6.2][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:dev-q.3.1.6.land--code][2] | Need the second completed repair phase evidence before rolling up the tale | 2 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.3.1.6.2/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.3.1.6.land.md
 
 <!-- sase:referenced-by:end -->

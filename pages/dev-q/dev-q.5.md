@@ -32,7 +32,7 @@ rollback:           git revert the single chezmoi commit and run `chezmoi update
 ## Dependencies
 
 - **Depends on:** [dev-q.1](dev-q.1.md) ✓ · ⧖ 2026-12-18
-- **Blocks:** [dev-q.6](dev-q.6.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [dev-q.6](dev-q.6.md) ✓ · ⧖ 2026-12-18
 - **Blocks:** [dev-q.9](dev-q.9.md) ◐ · ⧖ 2026-12-18
 
 ## Agents

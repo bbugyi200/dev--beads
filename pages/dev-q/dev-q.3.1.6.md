@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/sase_cutover_land_fixes.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/sase_cutover_land_fixes.md
 
@@ -43,13 +43,7 @@ Rechecked dev-q.3.1.6.1 and .2 resolutions and notes. Both are closed done. The 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.dev-q.3.1.6.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.3.1.6.land.md) | [dev-q.3.1.6](dev-q.3.1.6.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| dev--plans | [`dev--plans@71c84d4`](https://github.com/bbugyi200/dev--plans/commit/71c84d40b2eca12e87529dc3ffd2a75697f80bf8) | docs(plans): complete snippet recovery and cutover plans | [dev-q.3.1.6](dev-q.3.1.6.md) | 2026-12-19 04:39:40 EST |
+| [bbugyi200.athena.dev-q.3.1.6.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.3.1.6.land.md) | [dev-q.3.1.6](dev-q.3.1.6.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
@@ -58,7 +52,9 @@ Rechecked dev-q.3.1.6.1 and .2 resolutions and notes. Both are closed done. The 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-q.3.1.6.2][1] | Need epic DECISIONS and scope | 1 |
+| read-by | [agent:dev-q.3.1.6.land--code][2] | Recheck the approved snippet save recovery landing, phase evidence, and rollup dependencies before closeout | 3 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.3.1.6.2/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.3.1.6.land.md
 
 <!-- sase:referenced-by:end -->
