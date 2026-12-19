@@ -45,7 +45,7 @@ flowchart TD
     n16["dev-z.2.1.10: Plan capture writes and return the original target for editing [in_progress]"]
     n17["dev-z.2.1.11: Publish capture grammar 52 and test the client contract [in_progress]"]
     n18["dev-z.2.1.12: Coordinate Bob CLI memory publication and verify the result [in_progress]"]
-    n19["dev-z.2.1.2: Give task readers the same view of literal content [in_progress]"]
+    n19["dev-z.2.1.2: Give task readers the same view of literal content [closed]"]
     n20["dev-z.2.1.3: Protect task recipes during signed Markdown writes [in_progress]"]
     n21["dev-z.2.1.4: Version agent requests and bind claims to the exact recipe [in_progress]"]
     n22["dev-z.2.1.5: Register the SASE block as a single child in the third writer zone [in_progress]"]

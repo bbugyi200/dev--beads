@@ -26,3 +26,15 @@ dispatch-schema: Validate task_dispatch against macro inputs, expose its schema 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-z.1.1.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.2/README.md) | [dev-z.1.1.2](dev-z.1.1.2.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-z.1.1.2][1] | Need the phase scope and design file | 3 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.2/README.md
+
+<!-- sase:referenced-by:end -->

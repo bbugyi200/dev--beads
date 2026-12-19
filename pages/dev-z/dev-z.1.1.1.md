@@ -26,3 +26,15 @@ bead-scope: Implement RunNeedsBead and SaseBlock in sase-core, including complet
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-z.1.1.1](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.1.1.1.md) | [dev-z.1.1.1](dev-z.1.1.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-z.1.1.1--esc_425f59da][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.1.1.1.md
+
+<!-- sase:referenced-by:end -->

@@ -17,7 +17,7 @@ fences: Replace the shared marker loop with container-aware ranges, compatible m
 
 ## Dependencies
 
-- **Blocks:** [dev-z.2.1.2](dev-z.2.1.2.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [dev-z.2.1.2](dev-z.2.1.2.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 
