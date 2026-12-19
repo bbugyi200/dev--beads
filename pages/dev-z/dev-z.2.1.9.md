@@ -14,7 +14,7 @@ capture-syntax: Carry one typed set or clear intent per eligible item through sh
 ## Dependencies
 
 - **Blocks:** [dev-z.2.1.10](dev-z.2.1.10.md) ◐ · ⧖ 2026-12-19
-- **Depends on:** [dev-z.2.1.5](dev-z.2.1.5.md) ◐ · ⧖ 2026-12-19
+- **Depends on:** [dev-z.2.1.5](dev-z.2.1.5.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 

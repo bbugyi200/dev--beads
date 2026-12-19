@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/sase_macro_code_blocks.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/sase_macro_code_blocks.md
 
@@ -62,7 +62,7 @@ flowchart TD
     n19["dev-z.2.1.2: Give task readers the same view of literal content [closed]"]
     n20["dev-z.2.1.3: Protect task recipes during signed Markdown writes [closed]"]
     n21["dev-z.2.1.4: Version agent requests and bind claims to the exact recipe [closed]"]
-    n22["dev-z.2.1.5: Register the SASE block as a single child in the third writer zone [in_progress]"]
+    n22["dev-z.2.1.5: Register the SASE block as a single child in the third writer zone [closed]"]
     n23["dev-z.2.1.6: Write bare fences and normalize them safely in tidy [in_progress]"]
     n24["dev-z.2.1.7: Keep recipes on the right task during move, archive and split [in_progress]"]
     n25["dev-z.2.1.8: Resolve recipe ownership before copying merge payloads [in_progress]"]
@@ -176,9 +176,11 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-z.1.1.3][1] | Need legend DECISIONS that bind this child epic | 1 |
-| read-by | [agent:dev-z.2.1.3][2] | Check ancestor epic DECISIONS | 1 |
+| read-by | [agent:dev-z.1.1.4][2] | Need ancestor DECISIONS that constrain block-api | 2 |
+| read-by | [agent:dev-z.2.1.3][3] | Check ancestor epic DECISIONS | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.3/README.md
-[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.3/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.4/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.3/README.md
 
 <!-- sase:referenced-by:end -->

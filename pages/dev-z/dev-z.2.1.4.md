@@ -20,7 +20,7 @@ requests: Ship only agents requests at schema 2, including targeted, image and e
 ## Dependencies
 
 - **Depends on:** [dev-z.2.1.2](dev-z.2.1.2.md) ✓ · ⧖ 2026-12-19
-- **Blocks:** [dev-z.2.1.5](dev-z.2.1.5.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [dev-z.2.1.5](dev-z.2.1.5.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 
