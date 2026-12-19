@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/bob_mac_capture_snipstop.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/bob_mac_capture_snipstop.md
 
@@ -71,10 +71,12 @@ Unresolved defects caused by dev-q.4.1 (planned in repair tale):
 | read-by | [agent:dev-q.4.1.3][2] | Need inherited epic decisions and phase dependencies before implementation | 1 |
 | read-by | [agent:dev-q.4.1.4][3] | Need parent epic decisions and overall context | 1 |
 | read-by | [agent:dev-q.4.1.5--1][4] | Need epic DECISIONS before repairing CI test failures | 2 |
+| read-by | [agent:dev-q.4.1.land--2][5] | Verify dev-q.4.1 closed done | 2 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.4.1.2/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.4.1.3/README.md
 [3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.4.1.4/README.md
 [4]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.4.1.5.md
+[5]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.4.1.land.md
 
 <!-- sase:referenced-by:end -->

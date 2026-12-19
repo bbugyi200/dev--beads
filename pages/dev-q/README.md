@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/snipstop_migration_umbrella.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/snipstop_migration_umbrella.md
 
@@ -40,7 +40,7 @@ One shared ~/.config/snipstop/snippets.yml catalog powers SASE, Bob Mac Capture,
 | [dev-q.5](dev-q.5.md) | Epic 3 · upgrade VS Code export and prepare Neovim LuaSnip cutover | ✓ closed | xlarge | 2026-12-18 | 1 | 0 |
 | [dev-q.6](dev-q.6.md) | Public links · publish synthetic public research edition and reciprocal links | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
 | [dev-q.7](dev-q.7.md) | Go live 2 · upgrade SASE onto snipstop and retire ace.snippets | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
-| [dev-q.8](dev-q.8.md) | Go live 3 · sign and install Bob Mac Capture with snipstop on Mac | ◐ in_progress | small | 2026-12-18 | 1 | 0 |
+| [dev-q.8](dev-q.8.md) | Go live 3 · sign and install Bob Mac Capture with snipstop on Mac | ✓ closed | small | 2026-12-18 | 1 | 0 |
 | [dev-q.9](dev-q.9.md) | Go live 4 · activate Neovim export, remove 5 shims, and run end-to-end proof | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
 
 ## Lineage
@@ -71,7 +71,7 @@ flowchart TD
     n21["dev-q.5.1.3: Run headless Neovim + sase-macro-lsp proof and finalize patch [closed]"]
     n22["dev-q.6: Public links · publish synthetic public research edition and reciprocal links [in_progress]"]
     n23["dev-q.7: Go live 2 · upgrade SASE onto snipstop and retire ace.snippets [in_progress]"]
-    n24["dev-q.8: Go live 3 · sign and install Bob Mac Capture with snipstop on Mac [in_progress]"]
+    n24["dev-q.8: Go live 3 · sign and install Bob Mac Capture with snipstop on Mac [closed]"]
     n25["dev-q.9: Go live 4 · activate Neovim export, remove 5 shims, and run end-to-end proof [in_progress]"]
     n0 --> n1
     n0 --> n2
@@ -134,7 +134,7 @@ flowchart TD
 | [bbugyi200.athena.dev-q.3](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.3.md) | [dev-q.3](dev-q.3.md) | 0 |
 | [bbugyi200.athena.dev-q.3.1.1](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.3.1.1/README.md) | [dev-q.3.1.1](dev-q.3.1.1.md) | 0 |
 | [bbugyi200.athena.dev-q.3.1.2](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.3.1.2.md) | [dev-q.3.1.2](dev-q.3.1.2.md) | 0 |
-| [bbugyi200.athena.dev-q.3.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.3.1.3/README.md) | [dev-q.3.1.3](dev-q.3.1.3.md) | 0 |
+| [bbugyi200.athena.dev-q.3.1.3](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.3.1.3.md) | [dev-q.3.1.3](dev-q.3.1.3.md) | 0 |
 | [bbugyi200.athena.dev-q.3.1.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.3.1.4/README.md) | [dev-q.3.1.4](dev-q.3.1.4.md) | 0 |
 | [bbugyi200.athena.dev-q.3.1.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.3.1.5/README.md) | [dev-q.3.1.5](dev-q.3.1.5.md) | 0 |
 | [bbugyi200.athena.dev-q.3.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.3.1.land/README.md) | [dev-q.3.1](dev-q.3.1.md) | 0 |
@@ -152,7 +152,7 @@ flowchart TD
 | [bbugyi200.athena.dev-q.5.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.5.1.land.md) | [dev-q.5.1](dev-q.5.1.md) | 1 |
 | [bbugyi200.athena.dev-q.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.6/README.md) | [dev-q.6](dev-q.6.md) | 0 |
 | [bbugyi200.athena.dev-q.7](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.7/README.md) | [dev-q.7](dev-q.7.md) | 0 |
-| [bbugyi200.athena.dev-q.8](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.8/README.md) | [dev-q.8](dev-q.8.md) | 0 |
+| [bbugyi200.athena.dev-q.8](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.8.md) | [dev-q.8](dev-q.8.md) | 0 |
 | [bbugyi200.athena.dev-q.9](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.9/README.md) | [dev-q.9](dev-q.9.md) | 0 |
 | [bbugyi200.athena.dev-q.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.land/README.md) | [dev-q](README.md) | 0 |
 
@@ -169,10 +169,12 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:dev-q.5.1.1][1] | Need umbrella DECISIONS that child phases must honor | 1 |
-| read-by | [agent:dev-q.5.1.land--code][2] | Check DISCOVERED ISSUE note and follow-up triage status | 2 |
+| read-by | [agent:dev-q.4.1.land--2][1] | Confirm parent epic stays open | 1 |
+| read-by | [agent:dev-q.5.1.1][2] | Need umbrella DECISIONS that child phases must honor | 1 |
+| read-by | [agent:dev-q.5.1.land--code][3] | Check DISCOVERED ISSUE note and follow-up triage status | 2 |
 
-[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.5.1.1/README.md
-[2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.5.1.land.md
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.4.1.land.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.5.1.1/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.5.1.land.md
 
 <!-- sase:referenced-by:end -->

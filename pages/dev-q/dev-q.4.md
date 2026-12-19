@@ -19,7 +19,7 @@ capture-integration: plan and land a child epic in bob-mac-capture only; build p
 
 - **Depends on:** [dev-q.1](dev-q.1.md) ✓ · ⧖ 2026-12-18
 - **Blocks:** [dev-q.6](dev-q.6.md) ◐ · ⧖ 2026-12-18
-- **Blocks:** [dev-q.8](dev-q.8.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [dev-q.8](dev-q.8.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 
@@ -36,9 +36,11 @@ capture-integration: plan and land a child epic in bob-mac-capture only; build p
 | read-by | [agent:dev-q.4.1.2][1] | Need parent phase DECISIONS for snipstop integration | 1 |
 | read-by | [agent:dev-q.4.1.3][2] | Need inherited epic decisions and phase dependencies before implementation | 1 |
 | read-by | [agent:dev-q.4.1.4][3] | Check inherited DECISIONS from parent phase/epic | 1 |
+| read-by | [agent:dev-q.4.1.land--2][4] | Verify dev-q.4 state after child close | 2 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.4.1.2/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.4.1.3/README.md
 [3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.4.1.4/README.md
+[4]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.4.1.land.md
 
 <!-- sase:referenced-by:end -->
