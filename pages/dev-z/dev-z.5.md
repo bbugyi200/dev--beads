@@ -15,3 +15,9 @@ mac-capture-sase: Deliver Phase 4b in bob-mac-capture — gate capture grammar r
 
 - **Depends on:** [dev-z.3](dev-z.3.md) ◐ · ⧖ 2026-12-19
 - **Blocks:** [dev-z.6](dev-z.6.md) ◐ · ⧖ 2026-12-19
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-z.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.5/README.md) | [dev-z.5](dev-z.5.md) | 0 |

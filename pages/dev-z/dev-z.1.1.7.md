@@ -14,6 +14,12 @@ host-contract: Ratchet sase to the landed core, propagate task_dispatch through 
 ## Dependencies
 
 - **Depends on:** [dev-z.1.1.5](dev-z.1.1.5.md) ◐ · ⧖ 2026-12-19
-- **Depends on:** [dev-z.1.1.6](dev-z.1.1.6.md) ◐ · ⧖ 2026-12-19
+- **Depends on:** [dev-z.1.1.6](dev-z.1.1.6.md) ✓ · ⧖ 2026-12-19
 - **Blocks:** [dev-z.1.1.8](dev-z.1.1.8.md) ◐ · ⧖ 2026-12-19
 - **Blocks:** [dev-z.1.1.9](dev-z.1.1.9.md) ◐ · ⧖ 2026-12-19
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-z.1.1.7](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.7/README.md) | [dev-z.1.1.7](dev-z.1.1.7.md) | 0 |

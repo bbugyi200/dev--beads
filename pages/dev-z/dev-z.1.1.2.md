@@ -14,3 +14,9 @@ dispatch-schema: Validate task_dispatch against macro inputs, expose its schema 
 ## Dependencies
 
 - **Blocks:** [dev-z.1.1.3](dev-z.1.1.3.md) ◐ · ⧖ 2026-12-19
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-z.1.1.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.2/README.md) | [dev-z.1.1.2](dev-z.1.1.2.md) | 0 |

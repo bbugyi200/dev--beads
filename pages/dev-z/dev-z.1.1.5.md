@@ -16,3 +16,9 @@ virtual-documents: Thread URI and leading project context through sase_macro_lsp
 - **Depends on:** [dev-z.1.1.1](dev-z.1.1.1.md) ◐ · ⧖ 2026-12-19
 - **Depends on:** [dev-z.1.1.4](dev-z.1.1.4.md) ◐ · ⧖ 2026-12-19
 - **Blocks:** [dev-z.1.1.7](dev-z.1.1.7.md) ◐ · ⧖ 2026-12-19
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-z.1.1.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.5/README.md) | [dev-z.1.1.5](dev-z.1.1.5.md) | 0 |

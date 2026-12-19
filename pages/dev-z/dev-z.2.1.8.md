@@ -15,3 +15,9 @@ merge: Reuse the protected transfer ranges. Keep, adopt or coalesce a single rec
 
 - **Blocks:** [dev-z.2.1.10](dev-z.2.1.10.md) ◐ · ⧖ 2026-12-19
 - **Depends on:** [dev-z.2.1.7](dev-z.2.1.7.md) ◐ · ⧖ 2026-12-19
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-z.2.1.8](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.8/README.md) | [dev-z.2.1.8](dev-z.2.1.8.md) | 0 |

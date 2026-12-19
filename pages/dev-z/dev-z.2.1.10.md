@@ -17,3 +17,9 @@ capture-edits: Connect new tasks and explicit @route+id edits to Zone 3 and the 
 - **Depends on:** [dev-z.2.1.6](dev-z.2.1.6.md) ◐ · ⧖ 2026-12-19
 - **Depends on:** [dev-z.2.1.8](dev-z.2.1.8.md) ◐ · ⧖ 2026-12-19
 - **Depends on:** [dev-z.2.1.9](dev-z.2.1.9.md) ◐ · ⧖ 2026-12-19
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-z.2.1.10](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.10/README.md) | [dev-z.2.1.10](dev-z.2.1.10.md) | 0 |

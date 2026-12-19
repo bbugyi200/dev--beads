@@ -15,3 +15,9 @@ obsidian-surfaces: Deliver Phase 4a across bob-plugins and chezmoi — build the
 
 - **Depends on:** [dev-z.3](dev-z.3.md) ◐ · ⧖ 2026-12-19
 - **Blocks:** [dev-z.6](dev-z.6.md) ◐ · ⧖ 2026-12-19
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-z.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.4/README.md) | [dev-z.4](dev-z.4.md) | 0 |

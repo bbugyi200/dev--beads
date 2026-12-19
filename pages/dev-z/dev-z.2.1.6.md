@@ -16,3 +16,9 @@ zone-writers: Provide one lossless Zone 3 set, replace and clear operation for l
 - **Blocks:** [dev-z.2.1.10](dev-z.2.1.10.md) ◐ · ⧖ 2026-12-19
 - **Depends on:** [dev-z.2.1.5](dev-z.2.1.5.md) ◐ · ⧖ 2026-12-19
 - **Blocks:** [dev-z.2.1.7](dev-z.2.1.7.md) ◐ · ⧖ 2026-12-19
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-z.2.1.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.6/README.md) | [dev-z.2.1.6](dev-z.2.1.6.md) | 0 |

@@ -15,3 +15,9 @@ migrate-and-retire: Deliver Phase 5 across the vault, bob-cli, chezmoi, bob-plug
 
 - **Depends on:** [dev-z.4](dev-z.4.md) ◐ · ⧖ 2026-12-19
 - **Depends on:** [dev-z.5](dev-z.5.md) ◐ · ⧖ 2026-12-19
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-z.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6/README.md) | [dev-z.6](dev-z.6.md) | 0 |

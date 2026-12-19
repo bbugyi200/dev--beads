@@ -14,3 +14,9 @@ records: Obtain a Bob CLI project plan for the commissioned glossary:sase-block 
 ## Dependencies
 
 - **Depends on:** [dev-z.2.1.11](dev-z.2.1.11.md) ◐ · ⧖ 2026-12-19
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-z.2.1.12](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.12/README.md) | [dev-z.2.1.12](dev-z.2.1.12.md) | 0 |

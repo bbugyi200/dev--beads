@@ -14,3 +14,9 @@ sase-core-dispatch: Deliver Phase 1 across sase-core, sase, and sase-research-ar
 ## Dependencies
 
 - **Blocks:** [dev-z.3](dev-z.3.md) ◐ · ⧖ 2026-12-19
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-z.1](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.1.md) | [dev-z.1](dev-z.1.md) | 0 |

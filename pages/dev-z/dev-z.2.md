@@ -11,6 +11,16 @@
 
 bob-cli-foundation: Deliver Phase 2 in bob-cli — replace markdown.rs fenced_lines with a container-aware scanner, add SaseBlock as Zone 3 across anatomy/layout/tidy/move/split/merge with shared fixtures, bump agents requests to emit sase_block + exact digests, extend refuse_added_for_agent, add capture rev 52 (%sase:, child fence, %sase!, @route+id), and author the glossary:sase-block strand.
 
+## Notes
+
+[2026-12-19T21:02:46Z · dev-z.2] PROPOSED FOLLOW-UP: Support repository-scoped plan memory grants and distinct strands in the same web — dev validation rejects bob-cli glossary:sase-block as unknown and glossary/sase-block.md as non-flat. In the opened bob-cli checkout, separate grants for decisions:task-block-anatomy and decisions:capture-tags-existing-tasks collide with decision-memory-overlap because _plan_decisions_shared.resolve_memory_records adds the common web identity to both.
+
 ## Dependencies
 
 - **Blocks:** [dev-z.3](dev-z.3.md) ◐ · ⧖ 2026-12-19
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-z.2](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.2.md) | [dev-z.2](dev-z.2.md) | 0 |

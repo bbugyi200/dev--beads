@@ -16,3 +16,9 @@ masked-readers: Share the raw-line index across note tasks, IDs, requirements, d
 - **Depends on:** [dev-z.2.1.1](dev-z.2.1.1.md) ◐ · ⧖ 2026-12-19
 - **Blocks:** [dev-z.2.1.3](dev-z.2.1.3.md) ◐ · ⧖ 2026-12-19
 - **Blocks:** [dev-z.2.1.4](dev-z.2.1.4.md) ◐ · ⧖ 2026-12-19
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-z.2.1.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.2/README.md) | [dev-z.2.1.2](dev-z.2.1.2.md) | 0 |

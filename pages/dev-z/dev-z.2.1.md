@@ -10,3 +10,9 @@
 ## Description
 
 Bob CLI recognizes and preserves one opaque Zone 3 recipe per task, refuses unsafe changes, exports exact requests v2, and supports new and existing tasks in capture grammar 52. The bridge and desktop teams can consume tested contracts without guessing at Markdown or capture syntax.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-z.2.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.land/README.md) | [dev-z.2.1](dev-z.2.1.md) | 0 |
