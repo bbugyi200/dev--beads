@@ -22,7 +22,7 @@ rollout-seed: generate and verify home/dot_config/snipstop/snippets.yml in a scr
 ## Dependencies
 
 - **Depends on:** [dev-q.1](dev-q.1.md) ✓ · ⧖ 2026-12-18
-- **Blocks:** [dev-q.7](dev-q.7.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [dev-q.7](dev-q.7.md) ✓ · ⧖ 2026-12-18
 - **Blocks:** [dev-q.8](dev-q.8.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
@@ -38,7 +38,9 @@ rollout-seed: generate and verify home/dot_config/snipstop/snippets.yml in a scr
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-q.2--1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:dev-q.7--2][2] | Need Go live 1 ROLLOUT MANIFEST pattern and close notes | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.2.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.7.md
 
 <!-- sase:referenced-by:end -->

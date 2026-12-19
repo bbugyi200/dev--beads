@@ -28,7 +28,7 @@ rollout-capture: cumulative Mac-only gate (parallel-safe with rollout-sase) pref
 
 - **Depends on:** [dev-q.2](dev-q.2.md) ✓ · ⧖ 2026-12-18
 - **Depends on:** [dev-q.4](dev-q.4.md) ✓ · ⧖ 2026-12-18
-- **Blocks:** [dev-q.9](dev-q.9.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [dev-q.9](dev-q.9.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 

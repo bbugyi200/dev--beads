@@ -33,7 +33,7 @@ rollback:           git revert the single chezmoi commit and run `chezmoi update
 
 - **Depends on:** [dev-q.1](dev-q.1.md) ✓ · ⧖ 2026-12-18
 - **Blocks:** [dev-q.6](dev-q.6.md) ✓ · ⧖ 2026-12-18
-- **Blocks:** [dev-q.9](dev-q.9.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [dev-q.9](dev-q.9.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 
@@ -49,8 +49,10 @@ rollback:           git revert the single chezmoi commit and run `chezmoi update
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-q.5.1.1][1] | Need parent phase DECISIONS for neovim-cutover | 1 |
 | read-by | [agent:dev-q.5.1.land--code][2] | Verify the parent phase and manifest | 2 |
+| read-by | [agent:dev-q.6][3] | Need ROLLOUT MANIFEST for updated snipstop SHA and VS Code export details | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.5.1.1/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.5.1.land.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.6/README.md
 
 <!-- sase:referenced-by:end -->

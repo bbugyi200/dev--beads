@@ -47,7 +47,9 @@ hosts_reachable:    athena=ok, apollo=ok, mac=ok
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-q.1--1][1] | Confirm assigned phase remains in progress before posting verified contract results | 2 |
+| read-by | [agent:dev-q.6][2] | Need CONTRACT MANIFEST for snipstop SHA | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.1.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.6/README.md
 
 <!-- sase:referenced-by:end -->

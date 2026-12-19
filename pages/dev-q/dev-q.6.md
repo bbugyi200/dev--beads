@@ -20,17 +20,28 @@ public-links: author a sanitized synthetic public research edition in dev--resea
 - **Depends on:** [dev-q.3](dev-q.3.md) ✓ · ⧖ 2026-12-18
 - **Depends on:** [dev-q.4](dev-q.4.md) ✓ · ⧖ 2026-12-18
 - **Depends on:** [dev-q.5](dev-q.5.md) ✓ · ⧖ 2026-12-18
-- **Blocks:** [dev-q.9](dev-q.9.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [dev-q.9](dev-q.9.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.dev-q.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.6/README.md) | [dev-q.6](dev-q.6.md) | 2 |
+| [bbugyi200.athena.dev-q.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.6/README.md) | [dev-q.6](dev-q.6.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | dev | [`838d824`](https://github.com/bbugyi200/dev/commit/838d824abaf7f52cbbd9534881a859cfe5a73959) | docs(readme): add bbugyi200/snipstop to public repository research | [dev-q.6](dev-q.6.md) | 2026-12-19 04:43:57 EST |
-| dev--research | [`dev--research@466538c`](https://github.com/bbugyi200/dev--research/commit/466538cdd6648b8d91784eb823b777b2e4f07e46) | docs(research): add snipstop synthetic public edition and index entry | [dev-q.6](dev-q.6.md) | 2026-12-19 04:44:31 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-q.6][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.6/README.md
+
+<!-- sase:referenced-by:end -->

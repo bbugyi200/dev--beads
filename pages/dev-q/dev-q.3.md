@@ -46,7 +46,7 @@ The SASE SHA above is the landed base. Additional verified snippet-save recovery
 
 - **Depends on:** [dev-q.1](dev-q.1.md) ✓ · ⧖ 2026-12-18
 - **Blocks:** [dev-q.6](dev-q.6.md) ✓ · ⧖ 2026-12-18
-- **Blocks:** [dev-q.7](dev-q.7.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [dev-q.7](dev-q.7.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 
@@ -61,7 +61,9 @@ The SASE SHA above is the landed base. Additional verified snippet-save recovery
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-q.3.1.6.land--code][1] | Need parent epic state and exact rollout manifest note context | 3 |
+| read-by | [agent:dev-q.6][2] | Check landed sase-cutover notes for snipstop-core integration details | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.3.1.6.land.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.6/README.md
 
 <!-- sase:referenced-by:end -->

@@ -43,7 +43,13 @@ Rechecked dev-q.3.1.6.1 and .2 resolutions and notes. Both are closed done. The 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.dev-q.3.1.6.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.3.1.6.land.md) | [dev-q.3.1.6](dev-q.3.1.6.md) | 0 |
+| [bbugyi200.athena.dev-q.3.1.6.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.3.1.6.land.md) | [dev-q.3.1.6](dev-q.3.1.6.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| dev--plans | [`dev--plans@71c84d4`](https://github.com/bbugyi200/dev--plans/commit/71c84d40b2eca12e87529dc3ffd2a75697f80bf8) | docs(plans): complete snippet recovery and cutover plans | [dev-q.3.1.6](dev-q.3.1.6.md) | 2026-12-19 04:39:40 EST |
 
 <!-- sase:referenced-by:start -->
 
