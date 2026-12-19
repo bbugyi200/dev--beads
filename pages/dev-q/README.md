@@ -146,7 +146,7 @@ flowchart TD
 | [bbugyi200.athena.dev-q.3.1.5](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.3.1.5.md) | [dev-q.3.1.5](dev-q.3.1.5.md) | 0 |
 | [bbugyi200.athena.dev-q.3.1.6.1](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.3.1.6.1.md) | [dev-q.3.1.6.1](dev-q.3.1.6.1.md) | 0 |
 | [bbugyi200.athena.dev-q.3.1.6.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.3.1.6.2/README.md) | [dev-q.3.1.6.2](dev-q.3.1.6.2.md) | 0 |
-| [bbugyi200.athena.dev-q.3.1.6.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.3.1.6.land.md) | [dev-q.3.1.6](dev-q.3.1.6.md) | 0 |
+| [bbugyi200.athena.dev-q.3.1.6.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.3.1.6.land.md) | [dev-q.3.1.6](dev-q.3.1.6.md) | 1 |
 | [bbugyi200.athena.dev-q.3.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.3.1.land.md) | [dev-q.3.1](dev-q.3.1.md) | 0 |
 | [bbugyi200.athena.dev-q.4](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.4.md) | [dev-q.4](dev-q.4.md) | 0 |
 | [bbugyi200.athena.dev-q.4.1.1](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.4.1.1/README.md) | [dev-q.4.1.1](dev-q.4.1.1.md) | 0 |
@@ -172,6 +172,7 @@ flowchart TD
 |---|---|---|---|---|
 | dev--plans | [`dev--plans@9566715`](https://github.com/bbugyi200/dev--plans/commit/956671564eb371b86514a8aaf5bfc50129dc94f8) | chore(plans): mark neovim\_cutover plan done | [dev-q.5.1](dev-q.5.1.md) | 2026-12-18 13:27:06 EST |
 | dev--plans | [`dev--plans@67f0a28`](https://github.com/bbugyi200/dev--plans/commit/67f0a28ecf301d67dd2a2c3101044f1fb7a3906c) | docs(plans): mark bob\_mac\_capture\_snipstop status done | [dev-q.4.1](dev-q.4.1.md) | 2026-12-18 19:50:09 EST |
+| dev--plans | [`dev--plans@71c84d4`](https://github.com/bbugyi200/dev--plans/commit/71c84d40b2eca12e87529dc3ffd2a75697f80bf8) | docs(plans): complete snippet recovery and cutover plans | [dev-q.3.1.6](dev-q.3.1.6.md) | 2026-12-19 04:39:40 EST |
 
 <!-- sase:referenced-by:start -->
 
