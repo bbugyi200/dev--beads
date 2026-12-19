@@ -26,10 +26,11 @@ public-links: author a sanitized synthetic public research edition in dev--resea
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.dev-q.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.6/README.md) | [dev-q.6](dev-q.6.md) | 1 |
+| [bbugyi200.athena.dev-q.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.6/README.md) | [dev-q.6](dev-q.6.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | dev | [`838d824`](https://github.com/bbugyi200/dev/commit/838d824abaf7f52cbbd9534881a859cfe5a73959) | docs(readme): add bbugyi200/snipstop to public repository research | [dev-q.6](dev-q.6.md) | 2026-12-19 04:43:57 EST |
+| dev--research | [`dev--research@466538c`](https://github.com/bbugyi200/dev--research/commit/466538cdd6648b8d91784eb823b777b2e4f07e46) | docs(research): add snipstop synthetic public edition and index entry | [dev-q.6](dev-q.6.md) | 2026-12-19 04:44:31 EST |

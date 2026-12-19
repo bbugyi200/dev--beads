@@ -38,7 +38,7 @@ One shared ~/.config/snipstop/snippets.yml catalog powers SASE, Bob Mac Capture,
 | [dev-q.3](dev-q.3.md) | Epic 1 · cut over sase-core, sase, and sase-nvim onto snipstop-core | ✓ closed | xlarge | 2026-12-18 | 1 | 0 |
 | [dev-q.4](dev-q.4.md) | Epic 2 · integrate snipstop into bob-mac-capture (Swift and AppKit) | ✓ closed | xlarge | 2026-12-18 | 1 | 0 |
 | [dev-q.5](dev-q.5.md) | Epic 3 · upgrade VS Code export and prepare Neovim LuaSnip cutover | ✓ closed | xlarge | 2026-12-18 | 1 | 0 |
-| [dev-q.6](dev-q.6.md) | Public links · publish synthetic public research edition and reciprocal links | ✓ closed | medium | 2026-12-18 | 1 | 1 |
+| [dev-q.6](dev-q.6.md) | Public links · publish synthetic public research edition and reciprocal links | ✓ closed | medium | 2026-12-18 | 1 | 2 |
 | [dev-q.7](dev-q.7.md) | Go live 2 · upgrade SASE onto snipstop and retire ace.snippets | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
 | [dev-q.8](dev-q.8.md) | Go live 3 · sign and install Bob Mac Capture with snipstop on Mac | ✓ closed | small | 2026-12-18 | 1 | 0 |
 | [dev-q.9](dev-q.9.md) | Go live 4 · activate Neovim export, remove 5 shims, and run end-to-end proof | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
@@ -160,7 +160,7 @@ flowchart TD
 | [bbugyi200.athena.dev-q.5.1.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.5.1.2/README.md) | [dev-q.5.1.2](dev-q.5.1.2.md) | 0 |
 | [bbugyi200.athena.dev-q.5.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.5.1.3/README.md) | [dev-q.5.1.3](dev-q.5.1.3.md) | 0 |
 | [bbugyi200.athena.dev-q.5.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.5.1.land.md) | [dev-q.5.1](dev-q.5.1.md) | 1 |
-| [bbugyi200.athena.dev-q.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.6/README.md) | [dev-q.6](dev-q.6.md) | 1 |
+| [bbugyi200.athena.dev-q.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.6/README.md) | [dev-q.6](dev-q.6.md) | 2 |
 | [bbugyi200.athena.dev-q.7](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.7/README.md) | [dev-q.7](dev-q.7.md) | 0 |
 | [bbugyi200.athena.dev-q.8](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.8.md) | [dev-q.8](dev-q.8.md) | 0 |
 | [bbugyi200.athena.dev-q.9](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.9/README.md) | [dev-q.9](dev-q.9.md) | 0 |
@@ -173,6 +173,7 @@ flowchart TD
 | dev--plans | [`dev--plans@9566715`](https://github.com/bbugyi200/dev--plans/commit/956671564eb371b86514a8aaf5bfc50129dc94f8) | chore(plans): mark neovim\_cutover plan done | [dev-q.5.1](dev-q.5.1.md) | 2026-12-18 13:27:06 EST |
 | dev--plans | [`dev--plans@67f0a28`](https://github.com/bbugyi200/dev--plans/commit/67f0a28ecf301d67dd2a2c3101044f1fb7a3906c) | docs(plans): mark bob\_mac\_capture\_snipstop status done | [dev-q.4.1](dev-q.4.1.md) | 2026-12-18 19:50:09 EST |
 | dev | [`838d824`](https://github.com/bbugyi200/dev/commit/838d824abaf7f52cbbd9534881a859cfe5a73959) | docs(readme): add bbugyi200/snipstop to public repository research | [dev-q.6](dev-q.6.md) | 2026-12-19 04:43:57 EST |
+| dev--research | [`dev--research@466538c`](https://github.com/bbugyi200/dev--research/commit/466538cdd6648b8d91784eb823b777b2e4f07e46) | docs(research): add snipstop synthetic public edition and index entry | [dev-q.6](dev-q.6.md) | 2026-12-19 04:44:31 EST |
 
 <!-- sase:referenced-by:start -->
 
