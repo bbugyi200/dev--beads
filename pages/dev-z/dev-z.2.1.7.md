@@ -1,0 +1,17 @@
+# Bead: dev-z.2.1.7 — Keep recipes on the right task during move, archive and split
+
+[Bead Pages](../README.md) / [dev-z.2.1](dev-z.2.1.md) / dev-z.2.1.7
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.dev-z.2](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.2.md) · **Assignee:** `dev-z.2.1.7` · **Size:** medium
+**Created:** 2026-12-19 16:09:24 EST
+**Plan:** [202612/bob\_cli\_sase\_blocks.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/bob_cli_sase_blocks.md)
+
+## Description
+
+transfers: Protect fence bytes from fragment reindentation, link and ID repairs, archive transforms and split candidate selection. Verify real transfers, nested owners, dry-run parity and signed moves.
+
+## Dependencies
+
+- **Depends on:** [dev-z.2.1.6](dev-z.2.1.6.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [dev-z.2.1.8](dev-z.2.1.8.md) ◐ · ⧖ 2026-12-19

@@ -1,0 +1,17 @@
+# Bead: dev-z.2.1.4 — Version agent requests and bind claims to the exact recipe
+
+[Bead Pages](../README.md) / [dev-z.2.1](dev-z.2.1.md) / dev-z.2.1.4
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.dev-z.2](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.2.md) · **Assignee:** `dev-z.2.1.4` · **Size:** medium
+**Created:** 2026-12-19 16:09:24 EST
+**Plan:** [202612/bob\_cli\_sase\_blocks.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/bob_cli_sase_blocks.md)
+
+## Description
+
+requests: Ship only agents requests at schema 2, including targeted, image and error paths. Emit structured state, protect both digests, isolate snapshots, preserve bind and refusal behavior, and commit the breaking change with !.
+
+## Dependencies
+
+- **Depends on:** [dev-z.2.1.2](dev-z.2.1.2.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [dev-z.2.1.5](dev-z.2.1.5.md) ◐ · ⧖ 2026-12-19

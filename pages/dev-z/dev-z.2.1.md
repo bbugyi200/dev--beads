@@ -1,0 +1,12 @@
+# Bead: dev-z.2.1 — Give Bob tasks one reusable SASE block and protect it across reads and writes
+
+[Bead Pages](../README.md) / [dev-z.2](dev-z.2.md) / dev-z.2.1
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.dev-z.2](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.2.md) · **Assignee:** `dev-z.2.1.land`
+**Created:** 2026-12-19 16:09:24 EST
+**Plan:** [202612/bob\_cli\_sase\_blocks.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/bob_cli_sase_blocks.md)
+
+## Description
+
+Bob CLI recognizes and preserves one opaque Zone 3 recipe per task, refuses unsafe changes, exports exact requests v2, and supports new and existing tasks in capture grammar 52. The bridge and desktop teams can consume tested contracts without guessing at Markdown or capture syntax.
