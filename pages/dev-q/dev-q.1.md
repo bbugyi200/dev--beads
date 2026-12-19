@@ -31,7 +31,7 @@ hosts_reachable:    athena=ok, apollo=ok, mac=ok
 - **Depends on:** [dev-p](../dev-p/README.md) ✓ · ⧖ 2026-12-18
 - **Blocks:** [dev-q.2](dev-q.2.md) ✓ · ⧖ 2026-12-18
 - **Blocks:** [dev-q.3](dev-q.3.md) ◐ · ⧖ 2026-12-18
-- **Blocks:** [dev-q.4](dev-q.4.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [dev-q.4](dev-q.4.md) ✓ · ⧖ 2026-12-18
 - **Blocks:** [dev-q.5](dev-q.5.md) ✓ · ⧖ 2026-12-18
 
 ## Agents

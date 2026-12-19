@@ -13,7 +13,7 @@ sase-tui-ux: upgrade gt, gT, and gX modals with a focusable Scope toggle, smart 
 
 ## Dependencies
 
-- **Depends on:** [dev-q.3.1.3](dev-q.3.1.3.md) ◐ · ⧖ 2026-12-18
+- **Depends on:** [dev-q.3.1.3](dev-q.3.1.3.md) ✓ · ⧖ 2026-12-18
 - **Blocks:** [dev-q.3.1.5](dev-q.3.1.5.md) ◐ · ⧖ 2026-12-18
 
 ## Agents

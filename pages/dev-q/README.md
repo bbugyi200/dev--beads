@@ -36,7 +36,7 @@ One shared ~/.config/snipstop/snippets.yml catalog powers SASE, Bob Mac Capture,
 | [dev-q.1](dev-q.1.md) | Contract · wait for dev-p, harden snipstop-core, and freeze contract manifest | ✓ closed | medium | 2026-12-18 | 1 | 0 |
 | [dev-q.2](dev-q.2.md) | Go live 1 · install snipstop and seed additive snippets.yml | ✓ closed | small | 2026-12-18 | 1 | 0 |
 | [dev-q.3](dev-q.3.md) | Epic 1 · cut over sase-core, sase, and sase-nvim onto snipstop-core | ◐ in_progress | xlarge | 2026-12-18 | 1 | 0 |
-| [dev-q.4](dev-q.4.md) | Epic 2 · integrate snipstop into bob-mac-capture (Swift and AppKit) | ◐ in_progress | xlarge | 2026-12-18 | 1 | 0 |
+| [dev-q.4](dev-q.4.md) | Epic 2 · integrate snipstop into bob-mac-capture (Swift and AppKit) | ✓ closed | xlarge | 2026-12-18 | 1 | 0 |
 | [dev-q.5](dev-q.5.md) | Epic 3 · upgrade VS Code export and prepare Neovim LuaSnip cutover | ✓ closed | xlarge | 2026-12-18 | 1 | 0 |
 | [dev-q.6](dev-q.6.md) | Public links · publish synthetic public research edition and reciprocal links | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
 | [dev-q.7](dev-q.7.md) | Go live 2 · upgrade SASE onto snipstop and retire ace.snippets | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
@@ -54,11 +54,11 @@ flowchart TD
     n4["dev-q.3.1: Cut over sase-core, sase, and sase-nvim onto snipstop-core [in_progress]"]
     n5["dev-q.3.1.1: Embed snipstop-core and replace sase-core snippet engine [closed]"]
     n6["dev-q.3.1.2: Cut over Rust loaders and sase-macro-lsp onto snipstop-core [closed]"]
-    n7["dev-q.3.1.3: Cut over sase Python catalog, session, CLI, and sase doctor [in_progress]"]
+    n7["dev-q.3.1.3: Cut over sase Python catalog, session, CLI, and sase doctor [closed]"]
     n8["dev-q.3.1.4: Add TUI Scope toggle, capability badges, and conflict/retry UX [in_progress]"]
     n9["dev-q.3.1.5: Update sase docs, cut over sase-nvim smoke tests, and prove parity [in_progress]"]
-    n10["dev-q.4: Epic 2 · integrate snipstop into bob-mac-capture (Swift and AppKit) [in_progress]"]
-    n11["dev-q.4.1: Integrate Snipstop into Bob Mac Capture [in_progress]"]
+    n10["dev-q.4: Epic 2 · integrate snipstop into bob-mac-capture (Swift and AppKit) [closed]"]
+    n11["dev-q.4.1: Integrate Snipstop into Bob Mac Capture [closed]"]
     n12["dev-q.4.1.1: Pure-Swift CaptureCore Snipstop wire models, resolver, process client, ranker, and vendored golden vectors [closed]"]
     n13["dev-q.4.1.2: Pure-Swift CaptureSnippetSession, golden-vector replay, prose-safe guard, and moved CaptureSnippetResolver [closed]"]
     n14["dev-q.4.1.3: Background SnipstopCatalogStore, Settings section, AppKit Tab/Shift-Tab key chain, Undo, Escape retention, and 1/N footer capsule [closed]"]

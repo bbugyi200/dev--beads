@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [dev-q.4](dev-q.4.md) / dev-q.4.1
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.dev-q.4](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.4.md) · **Assignee:** `dev-q.4.1.land`
-**Created:** 2026-12-18 11:29:26 EST
+**Created:** 2026-12-18 11:29:26 EST · **Closed:** 2026-12-18 19:48:21 EST
 **Plan:** [202612/bob\_mac\_capture\_snipstop.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/bob_mac_capture_snipstop.md)
 
 <!-- sase:links:start -->
@@ -46,6 +46,8 @@ Unresolved defects caused by dev-q.4.1 (planned in repair tale):
 3. CaptureSnippetResolver.resolve returns nil instead of continuing when a longer word trigger fails CaptureSnippetProseGuard, letting an unmatched longer word trigger (e.g. foo-- on barfoo--) shadow the shorter -- suffix.
 4. CapturePanelController.applySnippetExpansion assigns model.attributedDraft = AttributedString(textView.string) directly instead of adoptEditorPlainTextIfChanged + syncing editorSelection, bumping plainDraftReconstructionCount and risking SwiftUI TextEditor selection stomp (also sync editorSelection on advance/retreat).
 5. Minor warning cleanup: silence unused createFile results in SnipstopProcessClient.swift:100-101 and fix the single swift-format AddLines warning in CaptureSnippetPickerTests.swift:319.
+
+[2026-12-19T00:48:21Z · dev-q.4.1.land--2] Done: 4 direct-Tab fixes (nested direct-Tab, prose boundary, shadow fallback, selection sync) with regression tests; portable-check green (3564 tests, 0 failures, prior turn); macos-26 CI green https://github.com/bobs-org/bob-mac-capture/actions/runs/50416044327; tested tree c8f7d13137277ad774dd4807b2022211fbf3d117; golden_vectors sha256 53274ffaad6297a3373d1986508f5316b9ee18eab893f40da930fc1d6d730d50; diff hygiene clean (no personal triggers/bodies/vault paths); flake triage: BobProcessClient background-lane timeout from failed run 50409854079 did not recur on green re-run, no task filed. All 5 phases closed, no epic-symbols leftovers.
 
 ## Agents
 
