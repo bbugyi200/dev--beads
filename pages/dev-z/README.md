@@ -41,7 +41,7 @@ flowchart TD
     n12["dev-z.1.1.9: Compile single-worker blocks and expose the Python analysis API [in_progress]"]
     n13["dev-z.2: Bob CLI container fence scanner, Zone 3 SaseBlock anatomy, requests v2, write guard, capture rev 52, and glossary [in_progress]"]
     n14["dev-z.2.1: Give Bob tasks one reusable SASE block and protect it across reads and writes [in_progress]"]
-    n15["dev-z.2.1.1: Scan physical Markdown lines and assign fence ownership [in_progress]"]
+    n15["dev-z.2.1.1: Scan physical Markdown lines and assign fence ownership [closed]"]
     n16["dev-z.2.1.10: Plan capture writes and return the original target for editing [in_progress]"]
     n17["dev-z.2.1.11: Publish capture grammar 52 and test the client contract [in_progress]"]
     n18["dev-z.2.1.12: Coordinate Bob CLI memory publication and verify the result [in_progress]"]
