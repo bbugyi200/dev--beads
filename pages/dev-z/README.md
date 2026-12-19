@@ -31,7 +31,7 @@ flowchart TD
     n2["dev-z.1.1: Compile task-owned SASE blocks into bead-bound launches [in_progress]"]
     n3["dev-z.1.1.1: Add bead-aware Jinja assistance to the Rust editor [in_progress]"]
     n4["dev-z.1.1.10: Connect declared swarms to task preflight and launch [in_progress]"]
-    n5["dev-z.1.1.2: Validate and retain task_dispatch in Rust [in_progress]"]
+    n5["dev-z.1.1.2: Validate and retain task_dispatch in Rust [closed]"]
     n6["dev-z.1.1.3: Scan executable block syntax and preserve source ranges [in_progress]"]
     n7["dev-z.1.1.4: Resolve block semantics and publish analyze_sase_block [in_progress]"]
     n8["dev-z.1.1.5: Isolate block scope and project catalogs per LSP document [in_progress]"]
