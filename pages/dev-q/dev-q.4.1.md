@@ -53,7 +53,13 @@ Unresolved defects caused by dev-q.4.1 (planned in repair tale):
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.dev-q.4.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.4.1.land.md) | [dev-q.4.1](dev-q.4.1.md) | 0 |
+| [bbugyi200.athena.dev-q.4.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.4.1.land.md) | [dev-q.4.1](dev-q.4.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| dev--plans | [`dev--plans@67f0a28`](https://github.com/bbugyi200/dev--plans/commit/67f0a28ecf301d67dd2a2c3101044f1fb7a3906c) | docs(plans): mark bob\_mac\_capture\_snipstop status done | [dev-q.4.1](dev-q.4.1.md) | 2026-12-18 19:50:09 EST |
 
 <!-- sase:referenced-by:start -->
 
