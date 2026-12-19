@@ -2,14 +2,18 @@
 
 [Bead Pages](../README.md) / [dev-z.2.1](dev-z.2.1.md) / dev-z.2.1.4
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.dev-z.2](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.2.md) · **Assignee:** `dev-z.2.1.4` · **Size:** medium
-**Created:** 2026-12-19 16:09:24 EST
+**Created:** 2026-12-19 16:09:24 EST · **Closed:** 2026-12-19 18:05:21 EST
 **Plan:** [202612/bob\_cli\_sase\_blocks.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/bob_cli_sase_blocks.md)
 
 ## Description
 
 requests: Ship only agents requests at schema 2, including targeted, image and error paths. Emit structured state, protect both digests, isolate snapshots, preserve bind and refusal behavior, and commit the breaking change with !.
+
+## Notes
+
+[2026-12-19T23:05:21Z · dev-z.2.1.4] Implemented requests schema 2 with structured SASE block state and exact recipe protection in both digests. Verified with 119 agent unit tests, 29 agent CLI tests, docs-gen and docs-check. epic-symbols reported no local entries.
 
 ## Dependencies
 

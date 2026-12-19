@@ -20,8 +20,8 @@ masked-readers: Share the raw-line index across note tasks, IDs, requirements, d
 ## Dependencies
 
 - **Depends on:** [dev-z.2.1.1](dev-z.2.1.1.md) ✓ · ⧖ 2026-12-19
-- **Blocks:** [dev-z.2.1.3](dev-z.2.1.3.md) ◐ · ⧖ 2026-12-19
-- **Blocks:** [dev-z.2.1.4](dev-z.2.1.4.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [dev-z.2.1.3](dev-z.2.1.3.md) ✓ · ⧖ 2026-12-19
+- **Blocks:** [dev-z.2.1.4](dev-z.2.1.4.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 

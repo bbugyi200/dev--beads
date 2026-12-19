@@ -7,6 +7,18 @@
 **Created:** 2026-12-19 16:09:24 EST
 **Plan:** [202612/bob\_cli\_sase\_blocks.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/bob_cli_sase_blocks.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/bob_cli_sase_blocks.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/bob_cli_sase_blocks.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Bob CLI recognizes and preserves one opaque Zone 3 recipe per task, refuses unsafe changes, exports exact requests v2, and supports new and existing tasks in capture grammar 52. The bridge and desktop teams can consume tested contracts without guessing at Markdown or capture syntax.

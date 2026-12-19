@@ -7,6 +7,20 @@
 **Created:** 2026-12-19 15:50:05 EST
 **Plan:** [202612/sase\_macro\_code\_blocks.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/sase_macro_code_blocks.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/sase_macro_code_blocks.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/sase_macro_code_blocks.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Retire #agent_plan and #agent_research in favor of plain #agent plus a reusable Zone 3 sase code block with resident sase lsp parity across Obsidian and Bob Mac Capture, declarative task_dispatch compilation with {{ bead_id }} and +project overrides, and scoped Snipstop expansion.
@@ -46,8 +60,8 @@ flowchart TD
     n17["dev-z.2.1.11: Publish capture grammar 52 and test the client contract [in_progress]"]
     n18["dev-z.2.1.12: Coordinate Bob CLI memory publication and verify the result [in_progress]"]
     n19["dev-z.2.1.2: Give task readers the same view of literal content [closed]"]
-    n20["dev-z.2.1.3: Protect task recipes during signed Markdown writes [in_progress]"]
-    n21["dev-z.2.1.4: Version agent requests and bind claims to the exact recipe [in_progress]"]
+    n20["dev-z.2.1.3: Protect task recipes during signed Markdown writes [closed]"]
+    n21["dev-z.2.1.4: Version agent requests and bind claims to the exact recipe [closed]"]
     n22["dev-z.2.1.5: Register the SASE block as a single child in the third writer zone [in_progress]"]
     n23["dev-z.2.1.6: Write bare fences and normalize them safely in tidy [in_progress]"]
     n24["dev-z.2.1.7: Keep recipes on the right task during move, archive and split [in_progress]"]
@@ -154,3 +168,15 @@ flowchart TD
 | [bbugyi200.athena.dev-z.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.5/README.md) | [dev-z.5](dev-z.5.md) | 0 |
 | [bbugyi200.athena.dev-z.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6/README.md) | [dev-z.6](dev-z.6.md) | 0 |
 | [bbugyi200.athena.dev-z.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.land/README.md) | [dev-z](README.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-z.1.1.3][1] | Need legend DECISIONS that bind this child epic | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.3/README.md
+
+<!-- sase:referenced-by:end -->

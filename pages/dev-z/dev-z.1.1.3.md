@@ -25,3 +25,15 @@ block-scan: Build the pure Rust block scanner for top-level projects, calls, arg
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-z.1.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.3/README.md) | [dev-z.1.1.3](dev-z.1.1.3.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-z.1.1.3][1] | Confirm close landed after final declaration keep on non-primary repo | 6 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.3/README.md
+
+<!-- sase:referenced-by:end -->
