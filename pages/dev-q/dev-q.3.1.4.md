@@ -2,14 +2,24 @@
 
 [Bead Pages](../README.md) / [dev-q.3.1](dev-q.3.1.md) / dev-q.3.1.4
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.dev-q.3](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.3.md) · **Assignee:** `dev-q.3.1.4` · **Size:** medium
-**Created:** 2026-12-18 11:39:41 EST
+**Created:** 2026-12-18 11:39:41 EST · **Closed:** 2026-12-18 23:10:32 EST
 **Plan:** [202612/sase\_cutover.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/sase_cutover.md)
 
 ## Description
 
 sase-tui-ux: upgrade gt, gT, and gX modals with a focusable Scope toggle, smart Scope default preserving explicit overrides, plain-word capability badges, stale-digest conflict recovery retaining body/caret/scope with Reload and Review diff, targeted chezmoi apply partial-failure retry UX, preserved macro authoring in gX, updated help popups, and refreshed TUI PNG snapshots.
+
+## Notes
+
+[2026-12-19T03:42:05Z · dev-q.3.1.4] PROPOSED FOLLOW-UP: test_late_prefill_dropped_after_dismissal fails on clean HEAD 6e096579ad — `_pending_space_prefill` remains set after dismissal
+
+[2026-12-19T03:42:09Z · dev-q.3.1.4] PROPOSED FOLLOW-UP: test_pending_placeholder_kill_intent_is_found_exactly_once fails on clean HEAD 6e096579ad — record stays KILL_PREPARING instead of KILL_PENDING
+
+[2026-12-19T03:42:12Z · dev-q.3.1.4] PROPOSED FOLLOW-UP: test_auto_refresh_merge_live_hints_and_warmup_release_obsolete_payloads is flaky under scoped just check — passed isolated on dirty tree and clean HEAD 6e096579ad
+
+[2026-12-19T04:10:32Z · dev-q.3.1.4] gt/gT/gX Scope toggle, badges, conflict/retry, and inspected goldens; just fix green; sase tool run check 2c2cf88bf781208acbb589f06eaba39c lint/mypy/symvision green; owned help-key failure fixed; remaining scoped failures reproduce on clean HEAD 6e096579ad and are recorded as PROPOSED FOLLOW-UP; no leftover --epic-symbol rows
 
 ## Dependencies
 

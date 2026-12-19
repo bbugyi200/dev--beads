@@ -13,7 +13,7 @@ docs-nvim-parity: update all sase snippet docs and regenerate generated CLI/conf
 
 ## Dependencies
 
-- **Depends on:** [dev-q.3.1.4](dev-q.3.1.4.md) ◐ · ⧖ 2026-12-18
+- **Depends on:** [dev-q.3.1.4](dev-q.3.1.4.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 

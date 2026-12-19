@@ -55,7 +55,7 @@ flowchart TD
     n5["dev-q.3.1.1: Embed snipstop-core and replace sase-core snippet engine [closed]"]
     n6["dev-q.3.1.2: Cut over Rust loaders and sase-macro-lsp onto snipstop-core [closed]"]
     n7["dev-q.3.1.3: Cut over sase Python catalog, session, CLI, and sase doctor [closed]"]
-    n8["dev-q.3.1.4: Add TUI Scope toggle, capability badges, and conflict/retry UX [in_progress]"]
+    n8["dev-q.3.1.4: Add TUI Scope toggle, capability badges, and conflict/retry UX [closed]"]
     n9["dev-q.3.1.5: Update sase docs, cut over sase-nvim smoke tests, and prove parity [in_progress]"]
     n10["dev-q.4: Epic 2 · integrate snipstop into bob-mac-capture (Swift and AppKit) [closed]"]
     n11["dev-q.4.1: Integrate Snipstop into Bob Mac Capture [closed]"]
