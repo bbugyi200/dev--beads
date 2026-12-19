@@ -59,7 +59,7 @@ flowchart TD
     n9["dev-q.3.1.5: Update sase docs, cut over sase-nvim smoke tests, and prove parity [closed]"]
     n10["dev-q.3.1.6: Fix remaining sase-core and sase cutover defects for dev-q.3.1 [in_progress]"]
     n11["dev-q.3.1.6.1: Fix sase-core capture_field_count, LSP single-visit parity, and deletion freshness [closed]"]
-    n12["dev-q.3.1.6.2: Ratchet sase-core, fix sase TUI/proc/doc gaps, and prove parity [in_progress]"]
+    n12["dev-q.3.1.6.2: Ratchet sase-core, fix sase TUI/proc/doc gaps, and prove parity [closed]"]
     n13["dev-q.4: Epic 2 · integrate snipstop into bob-mac-capture (Swift and AppKit) [closed]"]
     n14["dev-q.4.1: Integrate Snipstop into Bob Mac Capture [closed]"]
     n15["dev-q.4.1.1: Pure-Swift CaptureCore Snipstop wire models, resolver, process client, ranker, and vendored golden vectors [closed]"]

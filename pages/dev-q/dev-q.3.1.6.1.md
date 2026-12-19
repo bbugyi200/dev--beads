@@ -17,7 +17,7 @@ core-fixes: fix snipstop_bridge.rs composed capture_field_count and SNIPSTOP_WIR
 
 ## Dependencies
 
-- **Blocks:** [dev-q.3.1.6.2](dev-q.3.1.6.2.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [dev-q.3.1.6.2](dev-q.3.1.6.2.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 
@@ -32,6 +32,7 @@ core-fixes: fix snipstop_bridge.rs composed capture_field_count and SNIPSTOP_WIR
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-q.3.1.6.1][1] | Need the phase scope, notes, and design file | 1 |
+| read-by | [agent:dev-q.3.1.6.1--esc_27dae182][1] | Need the phase scope and design file | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.3.1.6.1.md
 
