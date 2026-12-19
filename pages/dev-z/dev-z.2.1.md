@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/bob_cli_sase_blocks.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/bob_cli_sase_blocks.md
 
 <!-- sase:links:end -->
@@ -28,3 +30,15 @@ Bob CLI recognizes and preserves one opaque Zone 3 recipe per task, refuses unsa
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-z.2.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.land/README.md) | [dev-z.2.1](dev-z.2.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-z.2.1.3][1] | Need parent epic DECISIONS and context for dev-z.2.1.3 | 2 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.3/README.md
+
+<!-- sase:referenced-by:end -->

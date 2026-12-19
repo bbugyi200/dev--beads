@@ -27,3 +27,15 @@ protect: Extend both signed-agent guards across complete before/after batches. R
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-z.2.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.3/README.md) | [dev-z.2.1.3](dev-z.2.1.3.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-z.2.1.3][1] | Confirm bead state and any notes | 3 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.3/README.md
+
+<!-- sase:referenced-by:end -->

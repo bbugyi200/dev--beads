@@ -33,8 +33,10 @@ fences: Replace the shared marker loop with container-aware ranges, compatible m
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-z.2.1.1][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:dev-z.2.1.2][2] | Check the landed scanner interface, verification and any handoff to masked-readers | 1 |
+| read-by | [agent:dev-z.2.1.3][3] | Check prerequisite phases and landed commits/notes | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.1/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.2/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.3/README.md
 
 <!-- sase:referenced-by:end -->

@@ -15,6 +15,8 @@ requests: Ship only agents requests at schema 2, including targeted, image and e
 
 [2026-12-19T23:05:21Z · dev-z.2.1.4] Implemented requests schema 2 with structured SASE block state and exact recipe protection in both digests. Verified with 119 agent unit tests, 29 agent CLI tests, docs-gen and docs-check. epic-symbols reported no local entries.
 
+[2026-12-19T23:20:31Z · dev-z.2.1.4] Post-close refinement: intent_digest excludes only real task-owned refusal rows while hashing fenced decoys. Reverified 120 agent unit tests and 29 agent CLI tests; docs-gen and docs-check passed.
+
 ## Dependencies
 
 - **Depends on:** [dev-z.2.1.2](dev-z.2.1.2.md) ✓ · ⧖ 2026-12-19
