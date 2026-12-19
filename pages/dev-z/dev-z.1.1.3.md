@@ -18,7 +18,7 @@ block-scan: Build the pure Rust block scanner for top-level projects, calls, arg
 ## Dependencies
 
 - **Depends on:** [dev-z.1.1.2](dev-z.1.1.2.md) ✓ · ⧖ 2026-12-19
-- **Blocks:** [dev-z.1.1.4](dev-z.1.1.4.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [dev-z.1.1.4](dev-z.1.1.4.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 

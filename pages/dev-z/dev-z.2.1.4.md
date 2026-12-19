@@ -27,3 +27,15 @@ requests: Ship only agents requests at schema 2, including targeted, image and e
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-z.2.1.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.4/README.md) | [dev-z.2.1.4](dev-z.2.1.4.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-z.2.1.4][1] | Check for prior phase notes before implementation | 3 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.4/README.md
+
+<!-- sase:referenced-by:end -->
