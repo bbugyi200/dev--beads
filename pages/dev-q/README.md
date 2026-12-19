@@ -58,7 +58,7 @@ flowchart TD
     n8["dev-q.3.1.4: Add TUI Scope toggle, capability badges, and conflict/retry UX [closed]"]
     n9["dev-q.3.1.5: Update sase docs, cut over sase-nvim smoke tests, and prove parity [closed]"]
     n10["dev-q.3.1.6: Fix remaining sase-core and sase cutover defects for dev-q.3.1 [in_progress]"]
-    n11["dev-q.3.1.6.1: Fix sase-core capture_field_count, LSP single-visit parity, and deletion freshness [in_progress]"]
+    n11["dev-q.3.1.6.1: Fix sase-core capture_field_count, LSP single-visit parity, and deletion freshness [closed]"]
     n12["dev-q.3.1.6.2: Ratchet sase-core, fix sase TUI/proc/doc gaps, and prove parity [in_progress]"]
     n13["dev-q.4: Epic 2 · integrate snipstop into bob-mac-capture (Swift and AppKit) [closed]"]
     n14["dev-q.4.1: Integrate Snipstop into Bob Mac Capture [closed]"]
@@ -144,7 +144,7 @@ flowchart TD
 | [bbugyi200.athena.dev-q.3.1.3](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.3.1.3.md) | [dev-q.3.1.3](dev-q.3.1.3.md) | 0 |
 | [bbugyi200.athena.dev-q.3.1.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.3.1.4/README.md) | [dev-q.3.1.4](dev-q.3.1.4.md) | 0 |
 | [bbugyi200.athena.dev-q.3.1.5](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.3.1.5.md) | [dev-q.3.1.5](dev-q.3.1.5.md) | 0 |
-| [bbugyi200.athena.dev-q.3.1.6.1](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.3.1.6.1/README.md) | [dev-q.3.1.6.1](dev-q.3.1.6.1.md) | 0 |
+| [bbugyi200.athena.dev-q.3.1.6.1](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.3.1.6.1.md) | [dev-q.3.1.6.1](dev-q.3.1.6.1.md) | 0 |
 | [bbugyi200.athena.dev-q.3.1.6.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.3.1.6.2/README.md) | [dev-q.3.1.6.2](dev-q.3.1.6.2.md) | 0 |
 | [bbugyi200.athena.dev-q.3.1.6.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.3.1.6.land/README.md) | [dev-q.3.1.6](dev-q.3.1.6.md) | 0 |
 | [bbugyi200.athena.dev-q.3.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.3.1.land.md) | [dev-q.3.1](dev-q.3.1.md) | 0 |

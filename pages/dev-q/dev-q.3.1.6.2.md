@@ -13,7 +13,7 @@ sase-fixes-parity: ratchet sase-core-revision.txt to Phase 1 landed sase-core SH
 
 ## Dependencies
 
-- **Depends on:** [dev-q.3.1.6.1](dev-q.3.1.6.1.md) ◐ · ⧖ 2026-12-19
+- **Depends on:** [dev-q.3.1.6.1](dev-q.3.1.6.1.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 
