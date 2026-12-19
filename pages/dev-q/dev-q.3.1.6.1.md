@@ -14,3 +14,9 @@ core-fixes: fix snipstop_bridge.rs composed capture_field_count and SNIPSTOP_WIR
 ## Dependencies
 
 - **Blocks:** [dev-q.3.1.6.2](dev-q.3.1.6.2.md) ◐ · ⧖ 2026-12-19
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-q.3.1.6.1](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.3.1.6.1/README.md) | [dev-q.3.1.6.1](dev-q.3.1.6.1.md) | 0 |

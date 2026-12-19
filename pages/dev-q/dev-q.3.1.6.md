@@ -10,3 +10,9 @@
 ## Description
 
 Fix composed capture_field_count, LSP single-visit repeated-stop parity, and deletion freshness in sase-core, then ratchet sase-core-revision.txt in sase, verify or register snippet.apply_retry in the ACE proc-producer inventory, wire gX stale-digest and gt conflict-reload digest refresh, update prompt-completion-panels.md, and prove 3-layer parity and headless sase-nvim smoke tests so dev-q.3.1 can land with exact committed SHAs.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-q.3.1.6.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.3.1.6.land/README.md) | [dev-q.3.1.6](dev-q.3.1.6.md) | 0 |
