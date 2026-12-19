@@ -2,14 +2,18 @@
 
 [Bead Pages](../README.md) / [dev-z.1.1](dev-z.1.1.md) / dev-z.1.1.3
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.dev-z.1](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.1.md) · **Assignee:** `dev-z.1.1.3` · **Size:** medium
-**Created:** 2026-12-19 16:01:28 EST
+**Created:** 2026-12-19 16:01:28 EST · **Closed:** 2026-12-19 17:36:24 EST
 **Plan:** [202612/task\_block\_dispatch.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/task_block_dispatch.md)
 
 ## Description
 
 block-scan: Build the pure Rust block scanner for top-level projects, calls, arguments, directives, fan-out and command substitution, with literal-zone and Unicode fixtures.
+
+## Notes
+
+[2026-12-19T22:36:24Z · dev-z.1.1.3] Added scan_sase_block over *Wire in editor/sase_block with UTF-8 ranges and UTF-16 diagnostics. Covered nested calls, workspace #gh/#git forms, :: framing clip, Jinja work_task args, fan-out ---, fenced decoys, command substitution, and Unicode. just test -p sase_core sase_block and sase tool run check (82d11122c577f12b548c64c6c6a78c62) passed.
 
 ## Dependencies
 

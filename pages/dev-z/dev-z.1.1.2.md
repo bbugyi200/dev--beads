@@ -19,7 +19,7 @@ dispatch-schema: Validate task_dispatch against macro inputs, expose its schema 
 
 ## Dependencies
 
-- **Blocks:** [dev-z.1.1.3](dev-z.1.1.3.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [dev-z.1.1.3](dev-z.1.1.3.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 

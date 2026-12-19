@@ -32,7 +32,7 @@ flowchart TD
     n3["dev-z.1.1.1: Add bead-aware Jinja assistance to the Rust editor [closed]"]
     n4["dev-z.1.1.10: Connect declared swarms to task preflight and launch [in_progress]"]
     n5["dev-z.1.1.2: Validate and retain task_dispatch in Rust [closed]"]
-    n6["dev-z.1.1.3: Scan executable block syntax and preserve source ranges [in_progress]"]
+    n6["dev-z.1.1.3: Scan executable block syntax and preserve source ranges [closed]"]
     n7["dev-z.1.1.4: Resolve block semantics and publish analyze_sase_block [in_progress]"]
     n8["dev-z.1.1.5: Isolate block scope and project catalogs per LSP document [in_progress]"]
     n9["dev-z.1.1.6: Keep fenced separators inert throughout bead launch [closed]"]
