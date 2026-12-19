@@ -56,7 +56,7 @@ flowchart TD
     n6["dev-q.3.1.2: Cut over Rust loaders and sase-macro-lsp onto snipstop-core [closed]"]
     n7["dev-q.3.1.3: Cut over sase Python catalog, session, CLI, and sase doctor [closed]"]
     n8["dev-q.3.1.4: Add TUI Scope toggle, capability badges, and conflict/retry UX [closed]"]
-    n9["dev-q.3.1.5: Update sase docs, cut over sase-nvim smoke tests, and prove parity [in_progress]"]
+    n9["dev-q.3.1.5: Update sase docs, cut over sase-nvim smoke tests, and prove parity [closed]"]
     n10["dev-q.4: Epic 2 · integrate snipstop into bob-mac-capture (Swift and AppKit) [closed]"]
     n11["dev-q.4.1: Integrate Snipstop into Bob Mac Capture [closed]"]
     n12["dev-q.4.1.1: Pure-Swift CaptureCore Snipstop wire models, resolver, process client, ranker, and vendored golden vectors [closed]"]
@@ -136,7 +136,7 @@ flowchart TD
 | [bbugyi200.athena.dev-q.3.1.2](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.3.1.2.md) | [dev-q.3.1.2](dev-q.3.1.2.md) | 0 |
 | [bbugyi200.athena.dev-q.3.1.3](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.3.1.3.md) | [dev-q.3.1.3](dev-q.3.1.3.md) | 0 |
 | [bbugyi200.athena.dev-q.3.1.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.3.1.4/README.md) | [dev-q.3.1.4](dev-q.3.1.4.md) | 0 |
-| [bbugyi200.athena.dev-q.3.1.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.3.1.5/README.md) | [dev-q.3.1.5](dev-q.3.1.5.md) | 0 |
+| [bbugyi200.athena.dev-q.3.1.5](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.3.1.5.md) | [dev-q.3.1.5](dev-q.3.1.5.md) | 0 |
 | [bbugyi200.athena.dev-q.3.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.3.1.land/README.md) | [dev-q.3.1](dev-q.3.1.md) | 0 |
 | [bbugyi200.athena.dev-q.4](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.4.md) | [dev-q.4](dev-q.4.md) | 0 |
 | [bbugyi200.athena.dev-q.4.1.1](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.4.1.1/README.md) | [dev-q.4.1.1](dev-q.4.1.1.md) | 0 |

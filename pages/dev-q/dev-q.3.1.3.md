@@ -108,7 +108,9 @@ Local commands in /home/bryan
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-q.3.1.3--1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:dev-q.3.1.4][2] | Need phase 3 landed notes so TUI work builds on the catalog cutover rather than redoing it | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.3.1.3.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.3.1.4/README.md
 
 <!-- sase:referenced-by:end -->
