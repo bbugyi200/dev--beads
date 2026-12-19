@@ -13,7 +13,7 @@ public-links: author a sanitized synthetic public research edition in dev--resea
 
 ## Dependencies
 
-- **Depends on:** [dev-q.3](dev-q.3.md) ◐ · ⧖ 2026-12-18
+- **Depends on:** [dev-q.3](dev-q.3.md) ✓ · ⧖ 2026-12-18
 - **Depends on:** [dev-q.4](dev-q.4.md) ✓ · ⧖ 2026-12-18
 - **Depends on:** [dev-q.5](dev-q.5.md) ✓ · ⧖ 2026-12-18
 - **Blocks:** [dev-q.9](dev-q.9.md) ◐ · ⧖ 2026-12-18

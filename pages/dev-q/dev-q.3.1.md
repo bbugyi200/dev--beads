@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [dev-q.3](dev-q.3.md) / dev-q.3.1
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.dev-q.3](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-q.3.md) · **Assignee:** `dev-q.3.1.land`
-**Created:** 2026-12-18 11:39:39 EST
+**Created:** 2026-12-18 11:39:39 EST · **Closed:** 2026-12-19 04:36:00 EST
 **Plan:** [202612/sase\_cutover.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/sase_cutover.md)
 
 <!-- sase:links:start -->
@@ -47,6 +47,14 @@ Follow-up triage (checked via /sase_new_task across +dev tasks and active epics;
 Unresolved defects caused by dev-q.3.1 (planned in 2-phase repair child epic so Phase 2 can ratchet sase-core-revision.txt to Phase 1's landed sase-core SHA and child land can post ROLLOUT MANIFEST · sase-cutover with exact landed SHAs):
 1. sase-core (core-fixes): snipstop_bridge.rs computes capture_field_count from raw definition.template instead of composed_template (normalize_indent=false) and uses CONFIG_SCHEMA_VERSION instead of SNIPSTOP_WIRE_SCHEMA_VERSION; lsp_convert.rs emits linked mirrors for repeated stops at pinned 021c9fcc (unaddressed dev-q.3.1 Note #1) and braced_tabstop_span matches ${10:...} as ${1; catalog_cache.rs snipstop_config_changed_since returns false when snippets.yml is deleted.
 2. sase (sase-fixes-parity): Master-Gate-blocking unlisted snippet-apply-retry in _proc_producer_sites_actions.py / test_proc_producer_inventory.py (Note #2; coordinating with sase-1zz.6.4.1 Note #3); gX UnifiedMacroSaveModal missing source_digest/expected_digest conflict guard; gt conflict Reload toast does not refresh snippet_target.source_digest; _compose_hybrid_catalog drops unguarded_variable; SnippetNameModal resets single-line scopes.sase entries to global; docs/reference/tui/prompt-completion-panels.md Snippets panel section missed in Phase 5; ratchet sase-core-revision.txt and re-verify 3-layer parity + headless sase-nvim smoke tests.
+
+[2026-12-19T09:36:00Z · dev-q.3.1.6.land--code] Implemented and verified the approved snippet save recovery repair in plan:202612/snippet_save_recovery.md. Repair child epic dev-q.3.1.6 and both of its phases are closed done; the five original phases are also closed done. The landed code carries separate logical snippet read paths and physical source write/apply paths, validates destination identity, keeps content/stat digest work off the event loop, preserves scope and draft state across retries, and safely reloads gX/gt conflicts. Focused recovery and TUI suites passed (175 tests); the corrected location-flow suites passed (23 tests). `just fix`, `just docs-check`, and `just symvision` passed.
+
+The full guarded check completed with 67,735 passed, 20 skipped, and 9 failed. Eight location-flow failures came from a stale legacy fixture and now pass after correcting the fixture. One known clean-base failure remains: tests/test_commit_workflow_publication_outcomes.py::test_publication_without_target_warns_but_keeps_primary_successful (Rich column-wrap issue), already recorded on dev-q.3 and forwarded to dev-q. This phase does not claim the full guarded check is green.
+
+Audited and recovered the earlier dev-q.3.1.3 NO COMMIT: commit 6e096579ad contains the recovered work. Verified snippet.apply_retry is registered with its real producer contract and covered by inventory/action tests. Follow-up triage and the publication-wrap failure remain recorded on dev-q.3. The repair finding from phase .6.2 was independently reproduced, filed ready as dev-r, and forwarded to dev-q.3.
+
+The exact ROLLOUT MANIFEST · sase-cutover is posted on dev-q.3, with a separate note on dev-q.7 requiring this repair at rollout. The five previously surviving follow-ups and five resolved follow-ups are documented in note #4. No SASE memory or chezmoi changes were made. The SASE core pin remains 60dc98f8472f3835923fcd72abee2b1c4a9d82a5; baseline SHAs and rollout parity/digests are in the parent manifest note. The parent epic-symbol inventory is empty.
 
 ## Agents
 

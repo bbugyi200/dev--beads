@@ -7,6 +7,20 @@
 **Created:** 2026-12-19 00:42:55 EST · **Closed:** 2026-12-19 02:25:25 EST
 **Plan:** [202612/sase\_cutover\_land\_fixes.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/sase_cutover_land_fixes.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:dev-r][1] | Phase 2 reported different projection sources for the same macro during parity verification |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-r/README.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 sase-fixes-parity: ratchet sase-core-revision.txt to Phase 1 landed sase-core SHA, verify or register snippet.apply_retry in _proc_producer_sites_actions.py and inventory tests, wire gX source_digest conflict guard and gt conflict-reload digest refresh, preserve unguarded_variable diagnostics and existing sase scope in SnippetNameModal, update docs/reference/tui/prompt-completion-panels.md, pass sase tool run check and docs-check, and prove 3-layer parity plus headless sase-nvim smoke tests.
@@ -26,3 +40,15 @@ sase-fixes-parity: ratchet sase-core-revision.txt to Phase 1 landed sase-core SH
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-q.3.1.6.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.3.1.6.2/README.md) | [dev-q.3.1.6.2](dev-q.3.1.6.2.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-q.3.1.6.2][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-q.3.1.6.2/README.md
+
+<!-- sase:referenced-by:end -->
