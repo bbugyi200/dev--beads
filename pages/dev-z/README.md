@@ -29,7 +29,7 @@ Retire #agent_plan and #agent_research in favor of plain #agent plus a reusable 
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [dev-z.1](dev-z.1.md) | SASE core language, LSP context, static analyzer, and task\_dispatch compilation | ◐ in_progress | xlarge | 2026-12-19 | 1 | 0 |
+| [dev-z.1](dev-z.1.md) | SASE core language, LSP context, static analyzer, and task\_dispatch compilation | ✓ closed | xlarge | 2026-12-19 | 1 | 0 |
 | [dev-z.2](dev-z.2.md) | Bob CLI container fence scanner, Zone 3 SaseBlock anatomy, requests v2, write guard, capture rev 52, and glossary | ◐ in_progress | xlarge | 2026-12-19 | 1 | 0 |
 | [dev-z.3](dev-z.3.md) | sase-bob reader, static +project/exposure checks, $(...) policy, and dual-read rollout | ◐ in_progress | large | 2026-12-19 | 1 | 0 |
 | [dev-z.4](dev-z.4.md) | Obsidian bob-sase LSP plugin, #agent capsule mark, bob-snippets sase scope, and chezmoi config | ◐ in_progress | xlarge | 2026-12-19 | 1 | 0 |
@@ -41,11 +41,11 @@ Retire #agent_plan and #agent_research in favor of plain #agent plus a reusable 
 ```mermaid
 flowchart TD
     n0["dev-z: Migrate Bob tasks from #agent_* tags to task-owned sase blocks [in_progress]"]
-    n1["dev-z.1: SASE core language, LSP context, static analyzer, and task_dispatch compilation [in_progress]"]
-    n2["dev-z.1.1: Compile task-owned SASE blocks into bead-bound launches [in_progress]"]
+    n1["dev-z.1: SASE core language, LSP context, static analyzer, and task_dispatch compilation [closed]"]
+    n2["dev-z.1.1: Compile task-owned SASE blocks into bead-bound launches [closed]"]
     n3["dev-z.1.1.1: Add bead-aware Jinja assistance to the Rust editor [closed]"]
     n4["dev-z.1.1.10: Connect declared swarms to task preflight and launch [closed]"]
-    n5["dev-z.1.1.11: Fix block-scan, block-analysis and host-compile gaps left by the task block dispatch epic [in_progress]"]
+    n5["dev-z.1.1.11: Fix block-scan, block-analysis and host-compile gaps left by the task block dispatch epic [closed]"]
     n6["dev-z.1.1.11.1: Fix block scan payloads, call validation and override diagnostics in sase-core [closed]"]
     n7["dev-z.1.1.11.2: Re-pin sase to the fixed core and validate task_dispatch through it [closed]"]
     n8["dev-z.1.1.11.3: Align bead-work block compilation with the analyzer and lock rendered controls [closed]"]
@@ -153,7 +153,7 @@ flowchart TD
 | [bbugyi200.athena.dev-z.1.1.11.1](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.11.1/README.md) | [dev-z.1.1.11.1](dev-z.1.1.11.1.md) | 0 |
 | [bbugyi200.athena.dev-z.1.1.11.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.11.2/README.md) | [dev-z.1.1.11.2](dev-z.1.1.11.2.md) | 0 |
 | [bbugyi200.athena.dev-z.1.1.11.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.11.3/README.md) | [dev-z.1.1.11.3](dev-z.1.1.11.3.md) | 0 |
-| [bbugyi200.athena.dev-z.1.1.11.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.11.land/README.md) | [dev-z.1.1.11](dev-z.1.1.11.md) | 0 |
+| [bbugyi200.athena.dev-z.1.1.11.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.11.land/README.md) | [dev-z.1.1.11](dev-z.1.1.11.md) | 1 |
 | [bbugyi200.athena.dev-z.1.1.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.2/README.md) | [dev-z.1.1.2](dev-z.1.1.2.md) | 0 |
 | [bbugyi200.athena.dev-z.1.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.3/README.md) | [dev-z.1.1.3](dev-z.1.1.3.md) | 0 |
 | [bbugyi200.athena.dev-z.1.1.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.4/README.md) | [dev-z.1.1.4](dev-z.1.1.4.md) | 0 |
@@ -182,6 +182,12 @@ flowchart TD
 | [bbugyi200.athena.dev-z.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.5/README.md) | [dev-z.5](dev-z.5.md) | 0 |
 | [bbugyi200.athena.dev-z.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6/README.md) | [dev-z.6](dev-z.6.md) | 0 |
 | [bbugyi200.athena.dev-z.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.land/README.md) | [dev-z](README.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| dev--plans | [`dev--plans@35ea3b8`](https://github.com/bbugyi200/dev--plans/commit/35ea3b8b328c072b253a759bc5ea0b9d2982e21f) | docs(plans): mark task\_block\_dispatch and landing\_fixes plans done (dev-z.1.1.11, dev-z.1.1) | [dev-z.1.1.11](dev-z.1.1.11.md) | 2026-12-20 00:57:03 EST |
 
 <!-- sase:referenced-by:start -->
 
