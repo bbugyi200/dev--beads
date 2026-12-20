@@ -13,7 +13,7 @@ sase-tokens: Turn semantic tokens and the 18-slot project palette into CM6 decor
 
 ## Dependencies
 
-- **Depends on:** [dev-z.4.1.5](dev-z.4.1.5.md) ◐ · ⧖ 2026-12-20
+- **Depends on:** [dev-z.4.1.5](dev-z.4.1.5.md) ✓ · ⧖ 2026-12-20
 - **Blocks:** [dev-z.4.1.7](dev-z.4.1.7.md) ◐ · ⧖ 2026-12-20
 
 ## Agents
