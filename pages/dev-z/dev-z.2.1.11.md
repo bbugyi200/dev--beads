@@ -13,7 +13,7 @@ grammar: Finish capture-parse spans, completion and rewrite isolation. Advertise
 
 ## Dependencies
 
-- **Depends on:** [dev-z.2.1.10](dev-z.2.1.10.md) ◐ · ⧖ 2026-12-19
+- **Depends on:** [dev-z.2.1.10](dev-z.2.1.10.md) ✓ · ⧖ 2026-12-19
 - **Blocks:** [dev-z.2.1.12](dev-z.2.1.12.md) ◐ · ⧖ 2026-12-19
 
 ## Agents

@@ -60,7 +60,7 @@ flowchart TD
     n17["dev-z.2: Bob CLI container fence scanner, Zone 3 SaseBlock anatomy, requests v2, write guard, capture rev 52, and glossary [in_progress]"]
     n18["dev-z.2.1: Give Bob tasks one reusable SASE block and protect it across reads and writes [in_progress]"]
     n19["dev-z.2.1.1: Scan physical Markdown lines and assign fence ownership [closed]"]
-    n20["dev-z.2.1.10: Plan capture writes and return the original target for editing [in_progress]"]
+    n20["dev-z.2.1.10: Plan capture writes and return the original target for editing [closed]"]
     n21["dev-z.2.1.11: Publish capture grammar 52 and test the client contract [in_progress]"]
     n22["dev-z.2.1.12: Coordinate Bob CLI memory publication and verify the result [in_progress]"]
     n23["dev-z.2.1.2: Give task readers the same view of literal content [closed]"]

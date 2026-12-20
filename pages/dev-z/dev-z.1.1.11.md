@@ -7,6 +7,18 @@
 **Created:** 2026-12-19 21:50:52 EST
 **Plan:** [202612/task\_block\_dispatch\_landing\_fixes.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/task_block_dispatch_landing_fixes.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/task_block_dispatch_landing_fixes.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/task_block_dispatch_landing_fixes.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Make the landed SASE block analyzer, LSP and bead-work compiler agree with the macro grammar, never panic, use core task_dispatch validation, and refuse every rendered change to approved launch controls.

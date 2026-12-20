@@ -19,7 +19,7 @@ merge: Reuse the protected transfer ranges. Keep, adopt or coalesce a single rec
 
 ## Dependencies
 
-- **Blocks:** [dev-z.2.1.10](dev-z.2.1.10.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [dev-z.2.1.10](dev-z.2.1.10.md) ✓ · ⧖ 2026-12-19
 - **Depends on:** [dev-z.2.1.7](dev-z.2.1.7.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
