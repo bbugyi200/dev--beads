@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/task_block_dispatch.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 7 automatic references — see [Referenced By](#referenced-by)._
+_Plus 8 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/task_block_dispatch.md
 
@@ -86,19 +86,21 @@ For the resumed landing: after the child epic lands, recheck pins and checks. Th
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-z.1.1.10][1] | Need the epic decisions and notes | 1 |
-| read-by | [agent:dev-z.1.1.3][2] | Need parent epic DECISIONS and phase design for block-scan | 2 |
-| read-by | [agent:dev-z.1.1.4][3] | Need parent epic DECISIONS and phase list for block-api | 3 |
-| read-by | [agent:dev-z.1.1.5][4] | Need the parent epic decisions that govern this phase | 1 |
-| read-by | [agent:dev-z.1.1.6][5] | Check parent epic DECISIONS and context | 1 |
-| read-by | [agent:dev-z.1.1.8][6] | Need epic DECISIONS that bind swarm-template work | 1 |
-| read-by | [agent:dev-z.1.1.9][7] | Need parent epic DECISIONS and status | 2 |
+| read-by | [agent:dev-z.1.1.11.land][2] | Need the parent link and previous landing context | 1 |
+| read-by | [agent:dev-z.1.1.3][3] | Need parent epic DECISIONS and phase design for block-scan | 2 |
+| read-by | [agent:dev-z.1.1.4][4] | Need parent epic DECISIONS and phase list for block-api | 3 |
+| read-by | [agent:dev-z.1.1.5][5] | Need the parent epic decisions that govern this phase | 1 |
+| read-by | [agent:dev-z.1.1.6][6] | Check parent epic DECISIONS and context | 1 |
+| read-by | [agent:dev-z.1.1.8][7] | Need epic DECISIONS that bind swarm-template work | 1 |
+| read-by | [agent:dev-z.1.1.9][8] | Need parent epic DECISIONS and status | 2 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.10/README.md
-[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.3/README.md
-[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.4/README.md
-[4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.5/README.md
-[5]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.6/README.md
-[6]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.8/README.md
-[7]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.9/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.11.land/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.3/README.md
+[4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.4/README.md
+[5]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.5/README.md
+[6]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.6/README.md
+[7]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.8/README.md
+[8]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.9/README.md
 
 <!-- sase:referenced-by:end -->

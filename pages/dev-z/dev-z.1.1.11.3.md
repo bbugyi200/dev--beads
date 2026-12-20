@@ -34,7 +34,9 @@ host-block-compile: Bind worker framing as the bead argument, reconcile analyzer
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-z.1.1.11.3][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:dev-z.1.1.11.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.11.3/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.11.land/README.md
 
 <!-- sase:referenced-by:end -->

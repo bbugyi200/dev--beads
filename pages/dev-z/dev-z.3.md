@@ -40,3 +40,15 @@ sase-bob-bridge: Deliver Phase 3 in sase-bob — upgrade BobClient for sase_bloc
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-z.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.3/README.md) | [dev-z.3](dev-z.3.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-z.1.1.11.land][1] | Need dev-z.3 scope for recording analyzer interface and revisions handoff | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.11.land/README.md
+
+<!-- sase:referenced-by:end -->

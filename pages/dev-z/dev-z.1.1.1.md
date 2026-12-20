@@ -34,7 +34,9 @@ bead-scope: Implement RunNeedsBead and SaseBlock in sase-core, including complet
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-z.1.1.1--esc_425f59da][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:dev-z.1.1.11.land][2] | Review parent epic dev-z.1.1 descendants before resumed landing | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.1.1.1.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.11.land/README.md
 
 <!-- sase:referenced-by:end -->

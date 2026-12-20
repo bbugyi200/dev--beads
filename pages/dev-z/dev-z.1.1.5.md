@@ -33,8 +33,10 @@ virtual-documents: Thread URI and leading project context through sase_macro_lsp
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:dev-z.1.1.5][1] | Need the phase scope, prior notes, and design file before continuing its work | 1 |
+| read-by | [agent:dev-z.1.1.11.land][1] | Review parent epic dev-z.1.1 descendants before resumed landing | 1 |
+| read-by | [agent:dev-z.1.1.5][2] | Need the phase scope, prior notes, and design file before continuing its work | 1 |
 
-[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.5/README.md
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.11.land/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.5/README.md
 
 <!-- sase:referenced-by:end -->

@@ -32,10 +32,12 @@ block-scan: Build the pure Rust block scanner for top-level projects, calls, arg
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:dev-z.1.1.3][1] | Confirm close landed after final declaration keep on non-primary repo | 6 |
-| read-by | [agent:dev-z.1.1.4][2] | Need block-scan close notes so I do not redo landed scanner work | 1 |
+| read-by | [agent:dev-z.1.1.11.land][1] | Review parent epic dev-z.1.1 descendants before resumed landing | 1 |
+| read-by | [agent:dev-z.1.1.3][2] | Confirm close landed after final declaration keep on non-primary repo | 6 |
+| read-by | [agent:dev-z.1.1.4][3] | Need block-scan close notes so I do not redo landed scanner work | 1 |
 
-[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.3/README.md
-[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.4/README.md
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.11.land/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.3/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.4/README.md
 
 <!-- sase:referenced-by:end -->

@@ -36,8 +36,10 @@ host-dispatch: Ratchet sase-core-revision.txt past core-fixes, replace the Pytho
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-z.1.1.11.2][1] | Confirm phase closed after host-dispatch verification | 5 |
 | read-by | [agent:dev-z.1.1.11.3][2] | Check the prior phase notes and what landed | 1 |
+| read-by | [agent:dev-z.1.1.11.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.11.2/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.11.3/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.11.land/README.md
 
 <!-- sase:referenced-by:end -->

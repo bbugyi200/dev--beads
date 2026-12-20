@@ -32,8 +32,10 @@ block-api: Resolve calls against supplied project and macro catalogs, validate d
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:dev-z.1.1.4][1] | Need JSON notes, decisions, and status fields | 7 |
+| read-by | [agent:dev-z.1.1.11.land][1] | Review parent epic dev-z.1.1 descendants before resumed landing | 1 |
+| read-by | [agent:dev-z.1.1.4][2] | Need JSON notes, decisions, and status fields | 7 |
 
-[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.4/README.md
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.11.land/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.4/README.md
 
 <!-- sase:referenced-by:end -->

@@ -35,8 +35,10 @@ core-fixes: Make parse_tag_at check for its + precondition, validate block calls
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-z.1.1.11.1][1] | Need full phase scope including notes and design | 2 |
 | read-by | [agent:dev-z.1.1.11.2][2] | Need core-fixes SHA and what landed | 1 |
+| read-by | [agent:dev-z.1.1.11.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.11.1/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.11.2/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.11.land/README.md
 
 <!-- sase:referenced-by:end -->

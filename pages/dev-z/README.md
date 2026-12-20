@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/sase_macro_code_blocks.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 5 automatic references — see [Referenced By](#referenced-by)._
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/sase_macro_code_blocks.md
 
@@ -195,16 +195,18 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:dev-z.1.1.3][1] | Need legend DECISIONS that bind this child epic | 1 |
-| read-by | [agent:dev-z.1.1.4][2] | Need ancestor DECISIONS that constrain block-api | 2 |
-| read-by | [agent:dev-z.1.1.8][3] | Need legend DECISIONS that bind swarm-template | 1 |
-| read-by | [agent:dev-z.2.1.3][4] | Check ancestor epic DECISIONS | 1 |
-| read-by | [agent:dev-z.2.1.9][5] | Check root epic DECISIONS | 1 |
+| read-by | [agent:dev-z.1.1.11.land][1] | Confirm containing legend epic dev-z remains open for its land agent | 2 |
+| read-by | [agent:dev-z.1.1.3][2] | Need legend DECISIONS that bind this child epic | 1 |
+| read-by | [agent:dev-z.1.1.4][3] | Need ancestor DECISIONS that constrain block-api | 2 |
+| read-by | [agent:dev-z.1.1.8][4] | Need legend DECISIONS that bind swarm-template | 1 |
+| read-by | [agent:dev-z.2.1.3][5] | Check ancestor epic DECISIONS | 1 |
+| read-by | [agent:dev-z.2.1.9][6] | Check root epic DECISIONS | 1 |
 
-[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.3/README.md
-[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.4/README.md
-[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.8/README.md
-[4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.3/README.md
-[5]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.9/README.md
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.11.land/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.3/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.4/README.md
+[4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.8/README.md
+[5]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.3/README.md
+[6]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.9/README.md
 
 <!-- sase:referenced-by:end -->

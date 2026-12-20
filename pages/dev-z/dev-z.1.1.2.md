@@ -33,8 +33,10 @@ dispatch-schema: Validate task_dispatch against macro inputs, expose its schema 
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:dev-z.1.1.2][1] | Need the phase scope and design file | 3 |
+| read-by | [agent:dev-z.1.1.11.land][1] | Review parent epic dev-z.1.1 descendants before resumed landing | 1 |
+| read-by | [agent:dev-z.1.1.2][2] | Need the phase scope and design file | 3 |
 
-[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.2/README.md
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.11.land/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.2/README.md
 
 <!-- sase:referenced-by:end -->

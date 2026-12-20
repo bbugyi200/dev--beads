@@ -31,12 +31,14 @@ sase-core-dispatch: Deliver Phase 1 across sase-core, sase, and sase-research-ar
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:dev-z.1.1.3][1] | Need parent phase DECISIONS and remaining design | 1 |
-| read-by | [agent:dev-z.1.1.4][2] | Need ancestor DECISIONS that constrain block-api | 1 |
-| read-by | [agent:dev-z.1.1.6][3] | Check ancestor DECISIONS | 1 |
+| read-by | [agent:dev-z.1.1.11.land][1] | Need parent phase scope for post-close lineage check | 2 |
+| read-by | [agent:dev-z.1.1.3][2] | Need parent phase DECISIONS and remaining design | 1 |
+| read-by | [agent:dev-z.1.1.4][3] | Need ancestor DECISIONS that constrain block-api | 1 |
+| read-by | [agent:dev-z.1.1.6][4] | Check ancestor DECISIONS | 1 |
 
-[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.3/README.md
-[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.4/README.md
-[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.6/README.md
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.11.land/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.3/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.4/README.md
+[4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.6/README.md
 
 <!-- sase:referenced-by:end -->
