@@ -43,6 +43,10 @@ Original focused command supplied multiple filters before the Cargo separator an
 
 The original just docs-check at 59eb46b5 passed all gates (449 tests passed, one optional fonts skip). The mounted plugin-apis page logged the same nonfatal 10,737/8,000 word warning in both runs. No plugin follow-up. The ca799e10 control lint errors were from git check-ignore applying the outer /target/ rule to two tracked Mac landing pages. Isolated the archived control index and verified clean ca799e10 and both landing page exceptions. Current docs clarify explicit clear, the optional agent tag, literal tails, fences and preload. Lint word counter ca799e10 → edited tree, out of 6,000 for each reference page, capture-syntax 5,988→5,997, json-capture 3,942→4,119, json-outputs 3,867→3,867, compatibility 2,787→2,894. All 12 Python bench tests, changed Rust formatting, release-file comparison and git diff --check passed. Two epic-symbol checks reported no entries with the origin/main:Justfile warning. Rerunning corrected focused tests, isolated control and current documentation gates, and just check.
 
+[2026-12-20T08:48:07Z · dev-z.2.1.11--b] Monitor 7y6nheb16cdx on bob-cli e6a05c9aac36f9a1143c3680621257be2e96a3cc passed just check (54 suites, 16,758 passed, 6 ignored, no failures), 15 focused CLI tests, 19 focused library tests and 12 benchmark tests. The dispatch lifecycle now checks the exact settled area, preserved work log and preview/commit parity. The malformed block, client vectors, signed and stale preflight refusals, and six YouTube cases all passed. The isolated ca799e10 docs control passed (449 tests, one fonts skip). Both trees only warned about plugin-apis at 10,737/8,000 words.
+
+The one candidate docs failure was missing literal smoke queries for %sase: and %sase! at #sase-block. Reproduced both missing hits against the previous index. Single-token smoke queries match titles, so the fix names both tokens in the heading, keeps the existing fragment and adds both queries. The 10 targeted search and token tests passed. A strict just docs-build and all 148 search cases passed on the new index. The syntax reference uses 5,999/6,000 words. No source, scripts or crates differ from the measured 59eb46b5. Release metadata and dependencies match 0fd86da8. git diff --check ca799e10 passed. Repeated epic-symbols checks found zero entries. The warning reflects that neither the dev checkout nor its origin/main contains a Justfile.
+
 ## Dependencies
 
 - **Depends on:** [dev-z.2.1.10](dev-z.2.1.10.md) ✓ · ⧖ 2026-12-19
@@ -63,6 +67,7 @@ The original just docs-check at 59eb46b5 passed all gates (449 tests passed, one
 | read-by | [agent:dev-z.2.1.10][1] | Verify boundary between dev-z.2.1.10 (capture-edits) and dev-z.2.1.11 (grammar) | 1 |
 | read-by | [agent:dev-z.2.1.11--1][2] | Need the phase scope, design file, and prior notes before resuming verification | 1 |
 | read-by | [agent:dev-z.2.1.11--7][2] | Need phase scope and current completion criteria before recording benchmark results or a follow-up | 1 |
+| read-by | [agent:dev-z.2.1.11--a][2] | Resume grammar 52 verification from monitor 18hxpfwm20c9 with all previous notes | 1 |
 | read-by | [agent:dev-z.2.1.11--esc_62881aeb][2] | Recover the stranded capture phase including its validation constraints and prior notes | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.10/README.md
