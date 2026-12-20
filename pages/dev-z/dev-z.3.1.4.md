@@ -2,14 +2,20 @@
 
 [Bead Pages](../README.md) / [dev-z.3.1](dev-z.3.1.md) / dev-z.3.1.4
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.dev-z.3](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.3.md) · **Assignee:** `dev-z.3.1.4` · **Size:** medium
-**Created:** 2026-12-20 06:52:55 EST
+**Created:** 2026-12-20 06:52:55 EST · **Closed:** 2026-12-20 10:03:26 EST
 **Plan:** [202612/sase\_bob\_bridge.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/sase_bob_bridge.md)
 
 ## Description
 
 sase-bob-e2e-privacy-and-docs: Update e2e/privacy.py for v2 sase_block envelopes, add real-bob and real-sase E2E tests covering modifier/plan/research_swarm sase_blocks, +project private-to-public refusal, malformed blocks, $(...) gate confirmation, post-approval edit race refusal, and dual-read fallbacks, run both sase tool run check and debug-bob just e2e, and update docs/bob-contracts.md, docs/dispatch.md, and docs/commands.md.
+
+## Notes
+
+[2026-12-20T15:03:15Z · dev-z.3.1.4] PROPOSED FOLLOW-UP: test_real_sase_claim fails with sase bead_draft failed (RuntimeError) in this workspace venv (sase-research-artifacts 0.3.1 installed for the sase_blocks research proof); reproduces identically with phase-4 changes stashed, so it is unrelated to dev-z.3.1.4 — triage whether the claim world needs the plugin pinned or the draft path hardened
+
+[2026-12-20T15:03:26Z · dev-z.3.1.4] Phase 4 done: privacy.py supports expected v2 sase_block text with leaf-only allowances; tests/e2e/test_real_sase_blocks.py (driver mode sase_blocks) proves modifier/plan/research_swarm dispatch with exact digests/sizes/linker plus real compile_sase_block_task_prompt, private-to-public refusal with zero sentinel leakage, malformed refusals, centrally gated approval-handoff, cmdsub gate_confirm with preview digests, edit-race hold, and dual-read; docs updated (bob-contracts, dispatch sase_block section + bead fields, commands scan/preview/doctor). Verified: sase tool run check 1420 passed/78 skipped/coverage 90.24%; new e2e suite passed; test_real_sase_privacy 5 passed. test_real_sase_claim fails identically with changes stashed (pre-existing, recorded as follow-up).
 
 ## Dependencies
 

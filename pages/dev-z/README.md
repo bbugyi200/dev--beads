@@ -80,7 +80,7 @@ flowchart TD
     n33["dev-z.3.1.1: Upgrade BobClient v2 requests, SaseBlock models, bob bead fields, and analyzer adapter [closed]"]
     n34["dev-z.3.1.2: Add sase_block static analysis, +project override, dynamic stores, and exposure checks [closed]"]
     n35["dev-z.3.1.3: Persist sase_block on beads, gate $(...) confirmation, and verify digests at launch [closed]"]
-    n36["dev-z.3.1.4: Add real-binary E2E and privacy proofs for sase_block dispatch and update docs [in_progress]"]
+    n36["dev-z.3.1.4: Add real-binary E2E and privacy proofs for sase_block dispatch and update docs [closed]"]
     n37["dev-z.4: Obsidian bob-sase LSP plugin, #agent capsule mark, bob-snippets sase scope, and chezmoi config [in_progress]"]
     n38["dev-z.5: Bob Mac Capture resident sase lsp, preload/diff UX, and sase-scope Snipstop [in_progress]"]
     n39["dev-z.6: Dry-run vault migration and hard retirement of #agent_plan and #agent_research [in_progress]"]

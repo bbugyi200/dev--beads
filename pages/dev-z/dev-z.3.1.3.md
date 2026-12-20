@@ -20,10 +20,22 @@ sase-bob-draft-gate-and-admission: Add dispatch ledger v10 columns (sase_block_d
 ## Dependencies
 
 - **Depends on:** [dev-z.3.1.2](dev-z.3.1.2.md) ✓ · ⧖ 2026-12-20
-- **Blocks:** [dev-z.3.1.4](dev-z.3.1.4.md) ◐ · ⧖ 2026-12-20
+- **Blocks:** [dev-z.3.1.4](dev-z.3.1.4.md) ✓ · ⧖ 2026-12-20
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-z.3.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.3.1.3/README.md) | [dev-z.3.1.3](dev-z.3.1.3.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-z.3.1.3][1] | Confirm phase scope, decisions, and recorded follow-up before closure | 3 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.3.1.3/README.md
+
+<!-- sase:referenced-by:end -->
