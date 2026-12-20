@@ -1,0 +1,17 @@
+# Bead: dev-z.5.1.4 — Serve sase lsp completion rows in the Capture menu inside payloads
+
+[Bead Pages](../README.md) / [dev-z.5.1](dev-z.5.1.md) / dev-z.5.1.4
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.dev-z.5](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.5.md) · **Assignee:** `dev-z.5.1.4` · **Size:** medium
+**Created:** 2026-12-20 14:36:02 EST
+**Plan:** [202612/mac\_capture\_sase\_blocks.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/mac_capture_sase_blocks.md)
+
+## Description
+
+lsp-completion: Request sase lsp completion on server trigger characters and continued typing inside payloads, show rows with resolved docs in the Capture menu, accept with Tab/Return (textEdit, snippet tabstops, fence re-indent, single-line filter on %sase: tails), navigate with Ctrl-N/P and arrows, dismiss with Esc/Ctrl-[, and bench the menu lane.
+
+## Dependencies
+
+- **Depends on:** [dev-z.5.1.3](dev-z.5.1.3.md) ◐ · ⧖ 2026-12-20
+- **Blocks:** [dev-z.5.1.6](dev-z.5.1.6.md) ◐ · ⧖ 2026-12-20

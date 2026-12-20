@@ -1,0 +1,17 @@
+# Bead: dev-z.5.1.6 — Expand sase-scope Snipstop snippets inside sase payloads
+
+[Bead Pages](../README.md) / [dev-z.5.1](dev-z.5.1.md) / dev-z.5.1.6
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.dev-z.5](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.5.md) · **Assignee:** `dev-z.5.1.6` · **Size:** medium
+**Created:** 2026-12-20 14:36:02 EST
+**Plan:** [202612/mac\_capture\_sase\_blocks.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/mac_capture_sase_blocks.md)
+
+## Description
+
+snippets-sase: Load a cached snipstop export --scope sase snapshot, lift the code and span vetoes only inside sase payload spans, expand single-line entries on %sase: tails and multiline entries inside fences with structural re-indent, bind #{project} through sase lsp or keep it quarantined, and yield Tab to an open sase menu.
+
+## Dependencies
+
+- **Depends on:** [dev-z.5.1.4](dev-z.5.1.4.md) ◐ · ⧖ 2026-12-20
+- **Blocks:** [dev-z.5.1.7](dev-z.5.1.7.md) ◐ · ⧖ 2026-12-20
