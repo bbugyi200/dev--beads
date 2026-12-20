@@ -17,9 +17,9 @@ sase-completion: Add the floating CM6 completion popover with server trigger cha
 
 ## Dependencies
 
-- **Blocks:** [dev-z.4.1.10](dev-z.4.1.10.md) ◐ · ⧖ 2026-12-20
+- **Blocks:** [dev-z.4.1.10](dev-z.4.1.10.md) ✓ · ⧖ 2026-12-20
 - **Depends on:** [dev-z.4.1.6](dev-z.4.1.6.md) ✓ · ⧖ 2026-12-20
-- **Blocks:** [dev-z.4.1.8](dev-z.4.1.8.md) ◐ · ⧖ 2026-12-20
+- **Blocks:** [dev-z.4.1.8](dev-z.4.1.8.md) ✓ · ⧖ 2026-12-20
 
 ## Agents
 
