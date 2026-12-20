@@ -78,7 +78,7 @@ flowchart TD
     n31["dev-z.3: sase-bob reader, static +project/exposure checks, $(...) policy, and dual-read rollout [in_progress]"]
     n32["dev-z.3.1: sase-bob sase_block reader, static exposure checks, $(...) gate, and dual-read rollout [in_progress]"]
     n33["dev-z.3.1.1: Upgrade BobClient v2 requests, SaseBlock models, bob bead fields, and analyzer adapter [closed]"]
-    n34["dev-z.3.1.2: Add sase_block static analysis, +project override, dynamic stores, and exposure checks [in_progress]"]
+    n34["dev-z.3.1.2: Add sase_block static analysis, +project override, dynamic stores, and exposure checks [closed]"]
     n35["dev-z.3.1.3: Persist sase_block on beads, gate $(...) confirmation, and verify digests at launch [in_progress]"]
     n36["dev-z.3.1.4: Add real-binary E2E and privacy proofs for sase_block dispatch and update docs [in_progress]"]
     n37["dev-z.4: Obsidian bob-sase LSP plugin, #agent capsule mark, bob-snippets sase scope, and chezmoi config [in_progress]"]

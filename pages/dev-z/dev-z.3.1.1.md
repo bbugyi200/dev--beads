@@ -21,10 +21,22 @@ sase-bob-contracts-and-schema: Upgrade BobClient CONTRACTS["agents requests"] to
 
 ## Dependencies
 
-- **Blocks:** [dev-z.3.1.2](dev-z.3.1.2.md) ◐ · ⧖ 2026-12-20
+- **Blocks:** [dev-z.3.1.2](dev-z.3.1.2.md) ✓ · ⧖ 2026-12-20
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-z.3.1.1](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.3.1.1/README.md) | [dev-z.3.1.1](dev-z.3.1.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-z.3.1.1][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.3.1.1/README.md
+
+<!-- sase:referenced-by:end -->

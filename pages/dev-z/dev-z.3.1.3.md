@@ -13,7 +13,7 @@ sase-bob-draft-gate-and-admission: Add dispatch ledger v10 columns (sase_block_d
 
 ## Dependencies
 
-- **Depends on:** [dev-z.3.1.2](dev-z.3.1.2.md) ◐ · ⧖ 2026-12-20
+- **Depends on:** [dev-z.3.1.2](dev-z.3.1.2.md) ✓ · ⧖ 2026-12-20
 - **Blocks:** [dev-z.3.1.4](dev-z.3.1.4.md) ◐ · ⧖ 2026-12-20
 
 ## Agents

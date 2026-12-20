@@ -7,6 +7,20 @@
 **Created:** 2026-12-20 06:52:54 EST
 **Plan:** [202612/sase\_bob\_bridge.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/sase_bob_bridge.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/sase_bob_bridge.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/sase_bob_bridge.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Deliver Phase 3 (dev-z.3) in sase-bob so BobClient reads v2 sase_block requests fail-closed, static analysis resolves +project overrides and dynamic output stores before qualify_exposure, $(...) blocks require explicit human gate confirmation even under approved launch authority, launch admission verifies exact block digests, and legacy #agent_plan/#agent_research tags keep working as deprecated dual-read fallbacks.
@@ -16,3 +30,15 @@ Deliver Phase 3 (dev-z.3) in sase-bob so BobClient reads v2 sase_block requests 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-z.3.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.3.1.land/README.md) | [dev-z.3.1](dev-z.3.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-z.3.1.1][1] | Need the epic decisions and design | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.3.1.1/README.md
+
+<!-- sase:referenced-by:end -->
