@@ -19,4 +19,4 @@ sase-card: Render Reading View and unfocused Live Preview sase blocks as the inl
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.dev-z.4.1.8](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.4.1.8/README.md) | [dev-z.4.1.8](dev-z.4.1.8.md) | 0 |
+| [bbugyi200.athena.dev-z.4.1.8](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.8.md) | [dev-z.4.1.8](dev-z.4.1.8.md) | 0 |
