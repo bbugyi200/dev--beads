@@ -47,7 +47,7 @@ flowchart TD
     n4["dev-z.1.1.10: Connect declared swarms to task preflight and launch [closed]"]
     n5["dev-z.1.1.11: Fix block-scan, block-analysis and host-compile gaps left by the task block dispatch epic [in_progress]"]
     n6["dev-z.1.1.11.1: Fix block scan payloads, call validation and override diagnostics in sase-core [closed]"]
-    n7["dev-z.1.1.11.2: Re-pin sase to the fixed core and validate task_dispatch through it [in_progress]"]
+    n7["dev-z.1.1.11.2: Re-pin sase to the fixed core and validate task_dispatch through it [closed]"]
     n8["dev-z.1.1.11.3: Align bead-work block compilation with the analyzer and lock rendered controls [in_progress]"]
     n9["dev-z.1.1.2: Validate and retain task_dispatch in Rust [closed]"]
     n10["dev-z.1.1.3: Scan executable block syntax and preserve source ranges [closed]"]
@@ -166,7 +166,7 @@ flowchart TD
 | [bbugyi200.athena.dev-z.2](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.2.md) | [dev-z.2](dev-z.2.md) | 0 |
 | [bbugyi200.athena.dev-z.2.1.1](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.1/README.md) | [dev-z.2.1.1](dev-z.2.1.1.md) | 0 |
 | [bbugyi200.athena.dev-z.2.1.10](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.10/README.md) | [dev-z.2.1.10](dev-z.2.1.10.md) | 0 |
-| [bbugyi200.athena.dev-z.2.1.11](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.11/README.md) | [dev-z.2.1.11](dev-z.2.1.11.md) | 0 |
+| [bbugyi200.athena.dev-z.2.1.11](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.2.1.11.md) | [dev-z.2.1.11](dev-z.2.1.11.md) | 0 |
 | [bbugyi200.athena.dev-z.2.1.12](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.12/README.md) | [dev-z.2.1.12](dev-z.2.1.12.md) | 0 |
 | [bbugyi200.athena.dev-z.2.1.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.2/README.md) | [dev-z.2.1.2](dev-z.2.1.2.md) | 0 |
 | [bbugyi200.athena.dev-z.2.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.3/README.md) | [dev-z.2.1.3](dev-z.2.1.3.md) | 0 |

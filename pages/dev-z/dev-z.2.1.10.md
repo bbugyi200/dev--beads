@@ -29,3 +29,15 @@ capture-edits: Connect new tasks and explicit @route+id edits to Zone 3 and the 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-z.2.1.10](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.10/README.md) | [dev-z.2.1.10](dev-z.2.1.10.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-z.2.1.10][1] | Need the phase scope and design file | 4 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.10/README.md
+
+<!-- sase:referenced-by:end -->

@@ -19,7 +19,7 @@ core-fixes: Make parse_tag_at check for its + precondition, validate block calls
 
 ## Dependencies
 
-- **Blocks:** [dev-z.1.1.11.2](dev-z.1.1.11.2.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [dev-z.1.1.11.2](dev-z.1.1.11.2.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 

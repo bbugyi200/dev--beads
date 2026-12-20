@@ -20,4 +20,16 @@ grammar: Finish capture-parse spans, completion and rewrite isolation. Advertise
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.dev-z.2.1.11](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.11/README.md) | [dev-z.2.1.11](dev-z.2.1.11.md) | 0 |
+| [bbugyi200.athena.dev-z.2.1.11](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.2.1.11.md) | [dev-z.2.1.11](dev-z.2.1.11.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-z.2.1.10][1] | Verify boundary between dev-z.2.1.10 (capture-edits) and dev-z.2.1.11 (grammar) | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.10/README.md
+
+<!-- sase:referenced-by:end -->

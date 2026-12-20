@@ -33,10 +33,12 @@ zone-writers: Provide one lossless Zone 3 set, replace and clear operation for l
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:dev-z.2.1.6][1] | Confirm the phase stayed closed after the keep declaration | 6 |
-| read-by | [agent:dev-z.2.1.9][2] | Check sibling phase notes for any clean-base test or lint issues | 1 |
+| read-by | [agent:dev-z.2.1.10][1] | Check prerequisite zone-writers details | 1 |
+| read-by | [agent:dev-z.2.1.6][2] | Confirm the phase stayed closed after the keep declaration | 6 |
+| read-by | [agent:dev-z.2.1.9][3] | Check sibling phase notes for any clean-base test or lint issues | 1 |
 
-[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.6/README.md
-[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.9/README.md
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.10/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.6/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.9/README.md
 
 <!-- sase:referenced-by:end -->

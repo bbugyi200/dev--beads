@@ -36,8 +36,10 @@ capture-syntax: Carry one typed set or clear intent per eligible item through sh
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:dev-z.2.1.9][1] | Check current notes and status before preparing follow-up notes and closure | 4 |
+| read-by | [agent:dev-z.2.1.10][1] | Check prerequisite capture-syntax notes | 3 |
+| read-by | [agent:dev-z.2.1.9][2] | Check current notes and status before preparing follow-up notes and closure | 4 |
 
-[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.9/README.md
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.10/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.9/README.md
 
 <!-- sase:referenced-by:end -->

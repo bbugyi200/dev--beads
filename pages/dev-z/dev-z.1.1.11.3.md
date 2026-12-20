@@ -13,7 +13,7 @@ host-block-compile: Bind worker framing as the bead argument, reconcile analyzer
 
 ## Dependencies
 
-- **Depends on:** [dev-z.1.1.11.2](dev-z.1.1.11.2.md) ◐ · ⧖ 2026-12-19
+- **Depends on:** [dev-z.1.1.11.2](dev-z.1.1.11.2.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 
