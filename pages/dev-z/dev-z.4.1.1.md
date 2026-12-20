@@ -30,3 +30,15 @@ Node 22, xvfb-run -a npm run smoke:obsidian -- --report node_modules/.cache/dev-
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-z.4.1.1](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.1.md) | [dev-z.4.1.1](dev-z.4.1.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-z.4.1.1--1][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.1.md
+
+<!-- sase:referenced-by:end -->
