@@ -22,7 +22,7 @@ Node 22, xvfb-run -a npm run smoke:obsidian -- --report node_modules/.cache/dev-
 ## Dependencies
 
 - **Blocks:** [dev-z.4.1.2](dev-z.4.1.2.md) ◐ · ⧖ 2026-12-20
-- **Blocks:** [dev-z.4.1.3](dev-z.4.1.3.md) ◐ · ⧖ 2026-12-20
+- **Blocks:** [dev-z.4.1.3](dev-z.4.1.3.md) ✓ · ⧖ 2026-12-20
 - **Blocks:** [dev-z.4.1.5](dev-z.4.1.5.md) ◐ · ⧖ 2026-12-20
 
 ## Agents
