@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/task_block_dispatch_landing_fixes.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/task_block_dispatch_landing_fixes.md
 
 <!-- sase:links:end -->
@@ -28,3 +30,15 @@ Make the landed SASE block analyzer, LSP and bead-work compiler agree with the m
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-z.1.1.11.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.11.land/README.md) | [dev-z.1.1.11](dev-z.1.1.11.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-z.1.1.11.2][1] | Need epic DECISIONS and land notes for host-dispatch | 3 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.11.2/README.md
+
+<!-- sase:referenced-by:end -->

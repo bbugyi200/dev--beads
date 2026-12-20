@@ -11,6 +11,10 @@
 
 host-block-compile: Bind worker framing as the bead argument, reconcile analyzer and macro-grammar call extents in the swarm and single-worker paths, reject rendered directive changes, add the plan's literal example and preservation tests, and rerun the host and plugin checks.
 
+## Notes
+
+[2026-12-20T04:48:06Z · dev-z.1.1.11.3] PROPOSED FOLLOW-UP: core analyze_sase_block macro sets_model ignores the `: `/`::` payload (dispatch_facts in editor/sase_block/analyze.rs only scans call.args, though framing_supplies_input already handles prompt_omitted) — `#pick_model: @xlarge` reports sets_model=false, so a `%m:` conflict goes undetected and CompiledSaseBlock.model falls back to the size model
+
 ## Dependencies
 
 - **Depends on:** [dev-z.1.1.11.2](dev-z.1.1.11.2.md) ✓ · ⧖ 2026-12-19
