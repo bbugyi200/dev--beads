@@ -29,7 +29,9 @@ grammar: Finish capture-parse spans, completion and rewrite isolation. Advertise
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-z.2.1.10][1] | Verify boundary between dev-z.2.1.10 (capture-edits) and dev-z.2.1.11 (grammar) | 1 |
+| read-by | [agent:dev-z.2.1.11--1][2] | Need the phase scope, design file, and prior notes before resuming verification | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.10/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.2.1.11.md
 
 <!-- sase:referenced-by:end -->

@@ -48,7 +48,7 @@ flowchart TD
     n5["dev-z.1.1.11: Fix block-scan, block-analysis and host-compile gaps left by the task block dispatch epic [in_progress]"]
     n6["dev-z.1.1.11.1: Fix block scan payloads, call validation and override diagnostics in sase-core [closed]"]
     n7["dev-z.1.1.11.2: Re-pin sase to the fixed core and validate task_dispatch through it [closed]"]
-    n8["dev-z.1.1.11.3: Align bead-work block compilation with the analyzer and lock rendered controls [in_progress]"]
+    n8["dev-z.1.1.11.3: Align bead-work block compilation with the analyzer and lock rendered controls [closed]"]
     n9["dev-z.1.1.2: Validate and retain task_dispatch in Rust [closed]"]
     n10["dev-z.1.1.3: Scan executable block syntax and preserve source ranges [closed]"]
     n11["dev-z.1.1.4: Resolve block semantics and publish analyze_sase_block [closed]"]
