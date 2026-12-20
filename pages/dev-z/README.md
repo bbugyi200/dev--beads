@@ -85,12 +85,12 @@ Retire #agent_plan and #agent_research in favor of plain #agent plus a reusable 
 | [bbugyi200.athena.dev-z.4.1.10](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.4.1.10/README.md) | [dev-z.4.1.10](dev-z.4.1.10.md) | 0 |
 | [bbugyi200.athena.dev-z.4.1.2](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.2.md) | [dev-z.4.1.2](dev-z.4.1.2.md) | 0 |
 | [bbugyi200.athena.dev-z.4.1.3](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.3.md) | [dev-z.4.1.3](dev-z.4.1.3.md) | 0 |
-| [bbugyi200.athena.dev-z.4.1.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.4.1.4/README.md) | [dev-z.4.1.4](dev-z.4.1.4.md) | 0 |
-| [bbugyi200.athena.dev-z.4.1.5](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.5.md) | [dev-z.4.1.5](dev-z.4.1.5.md) | 1 |
+| [bbugyi200.athena.dev-z.4.1.4](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.4.md) | [dev-z.4.1.4](dev-z.4.1.4.md) | 0 |
+| [bbugyi200.athena.dev-z.4.1.5](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.5.md) | [dev-z.4.1.5](dev-z.4.1.5.md) | 0 |
 | [bbugyi200.athena.dev-z.4.1.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.4.1.6/README.md) | [dev-z.4.1.6](dev-z.4.1.6.md) | 0 |
 | [bbugyi200.athena.dev-z.4.1.7](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.4.1.7/README.md) | [dev-z.4.1.7](dev-z.4.1.7.md) | 0 |
 | [bbugyi200.athena.dev-z.4.1.8](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.4.1.8/README.md) | [dev-z.4.1.8](dev-z.4.1.8.md) | 0 |
-| [bbugyi200.athena.dev-z.4.1.9](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.4.1.9/README.md) | [dev-z.4.1.9](dev-z.4.1.9.md) | 0 |
+| [bbugyi200.athena.dev-z.4.1.9](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.9.md) | [dev-z.4.1.9](dev-z.4.1.9.md) | 0 |
 | [bbugyi200.athena.dev-z.4.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.4.1.land/README.md) | [dev-z.4.1](dev-z.4.1.md) | 0 |
 | [bbugyi200.athena.dev-z.5](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.5.md) | [dev-z.5](dev-z.5.md) | 0 |
 | [bbugyi200.athena.dev-z.5.1.1](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.5.1.1.md) | [dev-z.5.1.1](dev-z.5.1.1.md) | 0 |
@@ -104,7 +104,6 @@ Retire #agent_plan and #agent_research in favor of plain #agent plus a reusable 
 | dev--plans | [`dev--plans@35ea3b8`](https://github.com/bbugyi200/dev--plans/commit/35ea3b8b328c072b253a759bc5ea0b9d2982e21f) | docs(plans): mark task\_block\_dispatch and landing\_fixes plans done (dev-z.1.1.11, dev-z.1.1) | [dev-z.1.1.11](dev-z.1.1.11.md) | 2026-12-20 00:57:03 EST |
 | dev--plans | [`dev--plans@15e1516`](https://github.com/bbugyi200/dev--plans/commit/15e15164857836199ceaf3046ee86671ece24569) | docs(plans): mark bob-cli SASE block epic and landing-fixes done | [dev-z.2.1](dev-z.2.1.md) | 2026-12-20 06:41:51 EST |
 | dev--plans | [`dev--plans@5dd8cda`](https://github.com/bbugyi200/dev--plans/commit/5dd8cdaed0677009683e443e4057dab0c0891251) | docs(plans): mark the sase-bob bridge epic and its landing tale done | [dev-z.3.1](dev-z.3.1.md) | 2026-12-20 14:08:06 EST |
-| chezmoi | [`chezmoi@0deea0d`](https://github.com/bbugyi200/dotfiles/commit/0deea0d7f9a7f0b1bb3ae6687fc98f7681ed6b5b) | feat(bob): include bob-sase in plugin sync | [dev-z.4.1.5](dev-z.4.1.5.md) | 2026-12-20 15:12:02 EST |
 
 <!-- sase:referenced-by:start -->
 

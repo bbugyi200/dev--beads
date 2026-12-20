@@ -45,7 +45,9 @@ xvfb-run -a npm run smoke:obsidian -- --deployed-vault "$HOME/bob" --report node
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-z.4.1.2--1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:dev-z.4.1.5--1][2] | Check sibling phase evidence about integrated sync warnings and pre-existing test failures before deploying bob-sase | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.2.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.5.md
 
 <!-- sase:referenced-by:end -->
