@@ -38,11 +38,13 @@ bob-cli-foundation: Deliver Phase 2 in bob-cli — replace markdown.rs fenced_li
 | read-by | [agent:dev-z.2.1.2][3] | Identify the downstream phase for the changed Bob CLI vectors | 1 |
 | read-by | [agent:dev-z.2.1.3][4] | Check ancestor epic DECISIONS | 1 |
 | read-by | [agent:dev-z.2.1.9][5] | Check parent phase notes/decisions | 1 |
+| read-by | [agent:dev-z.2.1.land--code][6] | Confirm whether parent phase auto-closed and what note was recorded | 2 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.11.land/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.10/README.md
 [3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.2/README.md
 [4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.3/README.md
 [5]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.9/README.md
+[6]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.2.1.land.md
 
 <!-- sase:referenced-by:end -->

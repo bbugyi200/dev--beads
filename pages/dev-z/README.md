@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/sase_macro_code_blocks.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 6 automatic references — see [Referenced By](#referenced-by)._
+_Plus 7 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/sase_macro_code_blocks.md
 
@@ -76,9 +76,14 @@ flowchart TD
     n29["dev-z.2.1.8: Resolve recipe ownership before copying merge payloads [closed]"]
     n30["dev-z.2.1.9: Isolate raw capture payloads before parsing Bob markers [closed]"]
     n31["dev-z.3: sase-bob reader, static +project/exposure checks, $(...) policy, and dual-read rollout [in_progress]"]
-    n32["dev-z.4: Obsidian bob-sase LSP plugin, #agent capsule mark, bob-snippets sase scope, and chezmoi config [in_progress]"]
-    n33["dev-z.5: Bob Mac Capture resident sase lsp, preload/diff UX, and sase-scope Snipstop [in_progress]"]
-    n34["dev-z.6: Dry-run vault migration and hard retirement of #agent_plan and #agent_research [in_progress]"]
+    n32["dev-z.3.1: sase-bob sase_block reader, static exposure checks, $(...) gate, and dual-read rollout [in_progress]"]
+    n33["dev-z.3.1.1: Upgrade BobClient v2 requests, SaseBlock models, bob bead fields, and analyzer adapter [closed]"]
+    n34["dev-z.3.1.2: Add sase_block static analysis, +project override, dynamic stores, and exposure checks [in_progress]"]
+    n35["dev-z.3.1.3: Persist sase_block on beads, gate $(...) confirmation, and verify digests at launch [in_progress]"]
+    n36["dev-z.3.1.4: Add real-binary E2E and privacy proofs for sase_block dispatch and update docs [in_progress]"]
+    n37["dev-z.4: Obsidian bob-sase LSP plugin, #agent capsule mark, bob-snippets sase scope, and chezmoi config [in_progress]"]
+    n38["dev-z.5: Bob Mac Capture resident sase lsp, preload/diff UX, and sase-scope Snipstop [in_progress]"]
+    n39["dev-z.6: Dry-run vault migration and hard retirement of #agent_plan and #agent_research [in_progress]"]
     n0 --> n1
     n1 --> n2
     n2 --> n3
@@ -110,9 +115,14 @@ flowchart TD
     n18 --> n29
     n18 --> n30
     n0 --> n31
-    n0 --> n32
-    n0 --> n33
-    n0 --> n34
+    n31 --> n32
+    n32 --> n33
+    n32 --> n34
+    n32 --> n35
+    n32 --> n36
+    n0 --> n37
+    n0 --> n38
+    n0 --> n39
     n1 -.-> n31
     n3 -.-> n12
     n6 -.-> n7
@@ -141,10 +151,13 @@ flowchart TD
     n28 -.-> n29
     n29 -.-> n20
     n30 -.-> n20
-    n31 -.-> n32
-    n31 -.-> n33
-    n32 -.-> n34
+    n31 -.-> n37
+    n31 -.-> n38
     n33 -.-> n34
+    n34 -.-> n35
+    n35 -.-> n36
+    n37 -.-> n39
+    n38 -.-> n39
 ```
 
 ## Agents
@@ -181,7 +194,12 @@ flowchart TD
 | [bbugyi200.athena.dev-z.2.1.8](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.8/README.md) | [dev-z.2.1.8](dev-z.2.1.8.md) | 0 |
 | [bbugyi200.athena.dev-z.2.1.9](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.9/README.md) | [dev-z.2.1.9](dev-z.2.1.9.md) | 0 |
 | [bbugyi200.athena.dev-z.2.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.2.1.land.md) | [dev-z.2.1](dev-z.2.1.md) | 1 |
-| [bbugyi200.athena.dev-z.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.3/README.md) | [dev-z.3](dev-z.3.md) | 0 |
+| [bbugyi200.athena.dev-z.3](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.3.md) | [dev-z.3](dev-z.3.md) | 0 |
+| [bbugyi200.athena.dev-z.3.1.1](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.3.1.1/README.md) | [dev-z.3.1.1](dev-z.3.1.1.md) | 0 |
+| [bbugyi200.athena.dev-z.3.1.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.3.1.2/README.md) | [dev-z.3.1.2](dev-z.3.1.2.md) | 0 |
+| [bbugyi200.athena.dev-z.3.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.3.1.3/README.md) | [dev-z.3.1.3](dev-z.3.1.3.md) | 0 |
+| [bbugyi200.athena.dev-z.3.1.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.3.1.4/README.md) | [dev-z.3.1.4](dev-z.3.1.4.md) | 0 |
+| [bbugyi200.athena.dev-z.3.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.3.1.land/README.md) | [dev-z.3.1](dev-z.3.1.md) | 0 |
 | [bbugyi200.athena.dev-z.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.4/README.md) | [dev-z.4](dev-z.4.md) | 0 |
 | [bbugyi200.athena.dev-z.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.5/README.md) | [dev-z.5](dev-z.5.md) | 0 |
 | [bbugyi200.athena.dev-z.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6/README.md) | [dev-z.6](dev-z.6.md) | 0 |
@@ -206,6 +224,7 @@ flowchart TD
 | read-by | [agent:dev-z.1.1.8][4] | Need legend DECISIONS that bind swarm-template | 1 |
 | read-by | [agent:dev-z.2.1.3][5] | Check ancestor epic DECISIONS | 1 |
 | read-by | [agent:dev-z.2.1.9][6] | Check root epic DECISIONS | 1 |
+| read-by | [agent:dev-z.2.1.land--code][7] | Confirm legend epic remains open and untouched | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.11.land/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.3/README.md
@@ -213,5 +232,6 @@ flowchart TD
 [4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.8/README.md
 [5]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.3/README.md
 [6]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.9/README.md
+[7]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.2.1.land.md
 
 <!-- sase:referenced-by:end -->

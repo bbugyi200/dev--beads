@@ -13,5 +13,11 @@ sase-bob-static-analysis-and-routing: Add bob_sase.sase_block two-pass static an
 
 ## Dependencies
 
-- **Depends on:** [dev-z.3.1.1](dev-z.3.1.1.md) ◐ · ⧖ 2026-12-20
+- **Depends on:** [dev-z.3.1.1](dev-z.3.1.1.md) ✓ · ⧖ 2026-12-20
 - **Blocks:** [dev-z.3.1.3](dev-z.3.1.3.md) ◐ · ⧖ 2026-12-20
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-z.3.1.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.3.1.2/README.md) | [dev-z.3.1.2](dev-z.3.1.2.md) | 0 |

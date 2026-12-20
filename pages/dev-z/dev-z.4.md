@@ -29,3 +29,15 @@ Zone 3 sase-block role is the task-owned reusable recipe (fence_syntax = bare). 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-z.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.4/README.md) | [dev-z.4](dev-z.4.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-z.2.1.land--code][1] | Need current Phase 4 status before appending bob-plugins handoff note | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.2.1.land.md
+
+<!-- sase:referenced-by:end -->

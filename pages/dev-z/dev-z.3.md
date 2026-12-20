@@ -60,7 +60,7 @@ Follow-up already recorded: flake bead dev-14; DISCOVERED ISSUE on legend epic d
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.dev-z.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.3/README.md) | [dev-z.3](dev-z.3.md) | 0 |
+| [bbugyi200.athena.dev-z.3](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.3.md) | [dev-z.3](dev-z.3.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
@@ -69,7 +69,9 @@ Follow-up already recorded: flake bead dev-14; DISCOVERED ISSUE on legend epic d
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-z.1.1.11.land][1] | Need dev-z.3 scope for recording analyzer interface and revisions handoff | 1 |
+| read-by | [agent:dev-z.2.1.land--code][2] | Confirm the stored handoff note has the exact v2 sase_block sample | 3 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.11.land/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.2.1.land.md
 
 <!-- sase:referenced-by:end -->

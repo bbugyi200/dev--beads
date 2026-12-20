@@ -10,3 +10,9 @@
 ## Description
 
 Deliver Phase 3 (dev-z.3) in sase-bob so BobClient reads v2 sase_block requests fail-closed, static analysis resolves +project overrides and dynamic output stores before qualify_exposure, $(...) blocks require explicit human gate confirmation even under approved launch authority, launch admission verifies exact block digests, and legacy #agent_plan/#agent_research tags keep working as deprecated dual-read fallbacks.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-z.3.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.3.1.land/README.md) | [dev-z.3.1](dev-z.3.1.md) | 0 |

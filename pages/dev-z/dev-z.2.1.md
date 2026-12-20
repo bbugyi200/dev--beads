@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/bob_cli_sase_blocks.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 8 automatic references — see [Referenced By](#referenced-by)._
+_Plus 9 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/bob_cli_sase_blocks.md
 
@@ -65,6 +65,7 @@ Landing verification also uncovered four remaining SASE-payload/container-fence 
 | read-by | [agent:dev-z.2.1.7][6] | Need parent epic decisions that govern transfer behavior | 1 |
 | read-by | [agent:dev-z.2.1.8][7] | Need the epic decisions governing this phase | 1 |
 | read-by | [agent:dev-z.2.1.9][8] | Check epic notes and decisions for existing clean-base follow-ups | 3 |
+| read-by | [agent:dev-z.2.1.land--code][9] | Need parent link and close result after sase bead close | 2 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.10/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.3/README.md
@@ -74,5 +75,6 @@ Landing verification also uncovered four remaining SASE-payload/container-fence 
 [6]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.7/README.md
 [7]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.8/README.md
 [8]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.9/README.md
+[9]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.2.1.land.md
 
 <!-- sase:referenced-by:end -->
