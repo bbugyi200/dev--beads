@@ -26,3 +26,15 @@ virtual-documents: Thread URI and leading project context through sase_macro_lsp
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-z.1.1.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.5/README.md) | [dev-z.1.1.5](dev-z.1.1.5.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-z.1.1.5][1] | Need the phase scope, prior notes, and design file before continuing its work | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.5/README.md
+
+<!-- sase:referenced-by:end -->
