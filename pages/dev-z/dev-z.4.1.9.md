@@ -13,7 +13,7 @@ task-card-sase: Add Edit sase block to Task Card Delegate, implement the delegat
 
 ## Dependencies
 
-- **Depends on:** [dev-z.4.1.2](dev-z.4.1.2.md) ◐ · ⧖ 2026-12-20
+- **Depends on:** [dev-z.4.1.2](dev-z.4.1.2.md) ✓ · ⧖ 2026-12-20
 
 ## Agents
 
