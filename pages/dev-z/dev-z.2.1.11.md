@@ -47,6 +47,8 @@ The original just docs-check at 59eb46b5 passed all gates (449 tests passed, one
 
 The one candidate docs failure was missing literal smoke queries for %sase: and %sase! at #sase-block. Reproduced both missing hits against the previous index. Single-token smoke queries match titles, so the fix names both tokens in the heading, keeps the existing fragment and adds both queries. The 10 targeted search and token tests passed. A strict just docs-build and all 148 search cases passed on the new index. The syntax reference uses 5,999/6,000 words. No source, scripts or crates differ from the measured 59eb46b5. Release metadata and dependencies match 0fd86da8. git diff --check ca799e10 passed. Repeated epic-symbols checks found zero entries. The warning reflects that neither the dev checkout nor its origin/main contains a Justfile.
 
+[2026-12-20T09:02:35Z · dev-z.2.1.11--c] Monitor m4mn7trfqjwn verified clean bob-cli b034b4aff73069fb5d8699f9978adeaa4c2b3f20. just docs-check passed all gates with 148 search cases, 449 unit passes and one optional fonts skip. The plugin-apis warning was nonfatal. just check passed formatting, Clippy and 53 of 54 test suites, including all 5,298 CLI cases. Overall 16,757 passed, 6 ignored and one failed. The second pass of settled_day_survives_production_reconcile_twice encountered maintenance lock contention with retry timeout zero. The exact cargo test --locked -p bob-obsidian --lib filter passed on the same binary in isolation. Holding a scratch BOB_VAULT_SYNC_LOCK_FILE reproduced the failure on pass one. The test shared a machine-wide lock despite its private fixture. Added a private lock with TestEnvGuard without changing the timeout, assertions or production code. rustfmt --check and git diff --check ca799e10 passed and both epic-symbols checks returned no entries. Final verification will compare lock contention with ca799e10 and run both full gates after the test-only commit.
+
 ## Dependencies
 
 - **Depends on:** [dev-z.2.1.10](dev-z.2.1.10.md) ✓ · ⧖ 2026-12-19
@@ -68,6 +70,7 @@ The one candidate docs failure was missing literal smoke queries for %sase: and 
 | read-by | [agent:dev-z.2.1.11--1][2] | Need the phase scope, design file, and prior notes before resuming verification | 1 |
 | read-by | [agent:dev-z.2.1.11--7][2] | Need phase scope and current completion criteria before recording benchmark results or a follow-up | 1 |
 | read-by | [agent:dev-z.2.1.11--a][2] | Resume grammar 52 verification from monitor 18hxpfwm20c9 with all previous notes | 1 |
+| read-by | [agent:dev-z.2.1.11--b][2] | Audit the assigned phase, latest notes and evidence before verifying and closing it | 1 |
 | read-by | [agent:dev-z.2.1.11--esc_62881aeb][2] | Recover the stranded capture phase including its validation constraints and prior notes | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.10/README.md
