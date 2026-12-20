@@ -11,6 +11,10 @@
 
 anatomy-twin: Refresh the task_anatomy mirror and teach the bob-ledger-tools anatomy model the sase-block row role (TA13, TA25-TA30), then render it in anatomy marks with the code-bracket stroke glyph while keeping fenced lines out of every other row role.
 
+## Notes
+
+[2026-12-20T20:12:11Z · dev-z.4.1.3] PROPOSED FOLLOW-UP: Review the canonical SASE bracket glyph with the design owner — the prescribed SVG path has overlapping chevrons (x=5.5–10.5 in a 16-unit viewBox), so the exact mask looks crossed at 0.95em in real Obsidian. This phase preserves the approved path and 1.75 stroke. Any change should update the Bob CLI contract and its consumers together.
+
 ## Dependencies
 
 - **Depends on:** [dev-z.4.1.1](dev-z.4.1.1.md) ✓ · ⧖ 2026-12-20
