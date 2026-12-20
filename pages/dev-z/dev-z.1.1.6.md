@@ -36,7 +36,9 @@ segment-boundaries: Align sase bead preview, cleanup and launch with fence-aware
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-z.1.1.6][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:dev-z.1.1.7--1][2] | Need existing symvision sase-bob follow-up note to cite | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.6/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.1.1.7.md
 
 <!-- sase:referenced-by:end -->

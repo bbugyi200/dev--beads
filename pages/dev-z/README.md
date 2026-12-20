@@ -66,7 +66,7 @@ flowchart TD
     n23["dev-z.2.1.6: Write bare fences and normalize them safely in tidy [closed]"]
     n24["dev-z.2.1.7: Keep recipes on the right task during move, archive and split [in_progress]"]
     n25["dev-z.2.1.8: Resolve recipe ownership before copying merge payloads [in_progress]"]
-    n26["dev-z.2.1.9: Isolate raw capture payloads before parsing Bob markers [in_progress]"]
+    n26["dev-z.2.1.9: Isolate raw capture payloads before parsing Bob markers [closed]"]
     n27["dev-z.3: sase-bob reader, static +project/exposure checks, $(...) policy, and dual-read rollout [in_progress]"]
     n28["dev-z.4: Obsidian bob-sase LSP plugin, #agent capsule mark, bob-snippets sase scope, and chezmoi config [in_progress]"]
     n29["dev-z.5: Bob Mac Capture resident sase lsp, preload/diff UX, and sase-scope Snipstop [in_progress]"]

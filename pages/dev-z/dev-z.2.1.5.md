@@ -22,7 +22,7 @@ anatomy: Represent the opener and bounded extent in task children, anatomy, layo
 - **Depends on:** [dev-z.2.1.3](dev-z.2.1.3.md) ✓ · ⧖ 2026-12-19
 - **Depends on:** [dev-z.2.1.4](dev-z.2.1.4.md) ✓ · ⧖ 2026-12-19
 - **Blocks:** [dev-z.2.1.6](dev-z.2.1.6.md) ✓ · ⧖ 2026-12-19
-- **Blocks:** [dev-z.2.1.9](dev-z.2.1.9.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [dev-z.2.1.9](dev-z.2.1.9.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 
