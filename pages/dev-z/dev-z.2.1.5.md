@@ -7,6 +7,20 @@
 **Created:** 2026-12-19 16:09:24 EST · **Closed:** 2026-12-19 18:57:51 EST
 **Plan:** [202612/bob\_cli\_sase\_blocks.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/bob_cli_sase_blocks.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:dev-14][1] | Phase dev-z.2.1.5 reported this unrelated parallel-load wall-clock flake in bob-cli |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-14/README.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 anatomy: Represent the opener and bounded extent in task children, anatomy, layout and insertion slots. Add code-bracket glyph metadata and shared anatomy and requirement vectors. Preserve note homes and first-req scoop behavior.

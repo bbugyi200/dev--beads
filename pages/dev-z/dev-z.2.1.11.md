@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [dev-z.2.1](dev-z.2.1.md) / dev-z.2.1.11
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.dev-z.2](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.2.md) · **Assignee:** `dev-z.2.1.11` · **Size:** medium
-**Created:** 2026-12-19 16:09:25 EST
+**Created:** 2026-12-19 16:09:25 EST · **Closed:** 2026-12-20 04:19:40 EST
 **Plan:** [202612/bob\_cli\_sase\_blocks.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/bob_cli_sase_blocks.md)
 
 ## Description
@@ -49,10 +49,12 @@ The one candidate docs failure was missing literal smoke queries for %sase: and 
 
 [2026-12-20T09:02:35Z · dev-z.2.1.11--c] Monitor m4mn7trfqjwn verified clean bob-cli b034b4aff73069fb5d8699f9978adeaa4c2b3f20. just docs-check passed all gates with 148 search cases, 449 unit passes and one optional fonts skip. The plugin-apis warning was nonfatal. just check passed formatting, Clippy and 53 of 54 test suites, including all 5,298 CLI cases. Overall 16,757 passed, 6 ignored and one failed. The second pass of settled_day_survives_production_reconcile_twice encountered maintenance lock contention with retry timeout zero. The exact cargo test --locked -p bob-obsidian --lib filter passed on the same binary in isolation. Holding a scratch BOB_VAULT_SYNC_LOCK_FILE reproduced the failure on pass one. The test shared a machine-wide lock despite its private fixture. Added a private lock with TestEnvGuard without changing the timeout, assertions or production code. rustfmt --check and git diff --check ca799e10 passed and both epic-symbols checks returned no entries. Final verification will compare lock contention with ca799e10 and run both full gates after the test-only commit.
 
+[2026-12-20T09:19:40Z · bryanbugyi34@gmail.com] Verified clean bob-cli ad825fffb78a0728abeb2b8e74aeceaaa1f44906. Grammar 52 exposes byte-accurate literal recipe spans, isolates completion and rewrite, supports preload, explicit clear and optional arming, and preserves the recipe across a guarded claim. just docs-check passed all gates including 148 search cases, generated drift and 449 unit tests with one optional fonts skip. just check passed (54 suites, 16758 passed, 0 failed, 6 ignored). git diff --check ca799e10 passed, zero phase symbols. The reconciliation fixture passed with a competing scratch lock held, which reproduced the failure on ca799e10. Only two lines under cfg(test) differ in src from measured 59eb46b5. Production sources, scripts and crates match that build. Release metadata and dependencies match 0fd86da8. See the previous notes for tests/fixtures/capture_sase/parse.json, synthetic dispatch, controls and paired release results. Mac p95 maxima were 18.353 ms for menus, 8.532 ms after commit and 53.177 ms for previews. Athena rewrite measured +7.7% on repeat and +12.9% over all samples. No reproducible budget breach.
+
 ## Dependencies
 
 - **Depends on:** [dev-z.2.1.10](dev-z.2.1.10.md) ✓ · ⧖ 2026-12-19
-- **Blocks:** [dev-z.2.1.12](dev-z.2.1.12.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [dev-z.2.1.12](dev-z.2.1.12.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 
@@ -71,6 +73,7 @@ The one candidate docs failure was missing literal smoke queries for %sase: and 
 | read-by | [agent:dev-z.2.1.11--7][2] | Need phase scope and current completion criteria before recording benchmark results or a follow-up | 1 |
 | read-by | [agent:dev-z.2.1.11--a][2] | Resume grammar 52 verification from monitor 18hxpfwm20c9 with all previous notes | 1 |
 | read-by | [agent:dev-z.2.1.11--b][2] | Audit the assigned phase, latest notes and evidence before verifying and closing it | 1 |
+| read-by | [agent:dev-z.2.1.11--c][2] | Verify exact phase identity and status field for guarded close after the final check | 2 |
 | read-by | [agent:dev-z.2.1.11--esc_62881aeb][2] | Recover the stranded capture phase including its validation constraints and prior notes | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.10/README.md

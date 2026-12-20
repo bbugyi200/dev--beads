@@ -11,6 +11,14 @@
 
 obsidian-surfaces: Deliver Phase 4a across bob-plugins and chezmoi — build the bob-sase plugin (resident sase lsp peer, per-fence virtual documents, CM6 tokens/completion/diagnostics/hover, at-rest recipe card, mobile fallback), add the violet #agent capsule mark and Task Card actions in bob-ledger-tools, activate sase-scope Snipstop expansion in bob-snippets, fix forw and register bob-sase in chezmoi, and deploy via bob plugins sync.
 
+## Notes
+
+[2026-12-20T11:39:12Z · dev-z.2.1.land--code] Handoff from dev-z.2.1 / bob-cli-foundation (Phase 2).
+
+Refresh the 9 bob-plugins vector mirrors for the Bob CLI SASE-block fixtures now on 050bd1a0 plus this turn's Gmail/capture-parse isolation landing: req_instants and task_reqs across block-id-prompt, bob-ledger-tools, bob-navigation-hotkeys, and task-status-cycler, plus task_anatomy in bob-ledger-tools. Matching bob-cli paths: tests/fixtures/req_instants/vectors.json (RF2), tests/fixtures/task_reqs/vectors.json (RQ6, RQ29–RQ31), tests/fixtures/task_reqs/layout.json (RL76–RL86), tests/fixtures/task_reqs/writes.json (RW100–RW108), tests/fixtures/task_anatomy/vectors.json (TA13, TA25–TA30).
+
+Zone 3 sase-block role is the task-owned reusable recipe (fence_syntax = bare). Stroke glyph for the code-bracket child: M10 3.5 5.5 8l4.5 4.5 M6 3.5l4.5 4.5L6 12.5. Consume decisions:task-owned-sase-blocks (050bd1a0) rather than the superseded-in-part Zone 3 slice of decisions:task-block-anatomy. DISCOVERED ISSUE already recorded on legend epic dev-z for these mirrors.
+
 ## Dependencies
 
 - **Depends on:** [dev-z.3](dev-z.3.md) ◐ · ⧖ 2026-12-19

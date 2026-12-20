@@ -19,7 +19,7 @@ capture-edits: Connect new tasks and explicit @route+id edits to Zone 3 and the 
 
 ## Dependencies
 
-- **Blocks:** [dev-z.2.1.11](dev-z.2.1.11.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [dev-z.2.1.11](dev-z.2.1.11.md) ✓ · ⧖ 2026-12-19
 - **Depends on:** [dev-z.2.1.6](dev-z.2.1.6.md) ✓ · ⧖ 2026-12-19
 - **Depends on:** [dev-z.2.1.8](dev-z.2.1.8.md) ✓ · ⧖ 2026-12-19
 - **Depends on:** [dev-z.2.1.9](dev-z.2.1.9.md) ✓ · ⧖ 2026-12-19

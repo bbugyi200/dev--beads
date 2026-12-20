@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [dev-z](README.md) / dev-z.2
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.7c.plan](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.research.7c.plan.md) · **Assignee:** `dev-z.2` · **Size:** xlarge
-**Created:** 2026-12-19 15:50:05 EST
+**Created:** 2026-12-19 15:50:05 EST · **Closed:** 2026-12-20 06:40:00 EST
 **Plan:** [202612/sase\_macro\_code\_blocks.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/sase_macro_code_blocks.md)
 
 ## Description
@@ -14,6 +14,8 @@ bob-cli-foundation: Deliver Phase 2 in bob-cli — replace markdown.rs fenced_li
 ## Notes
 
 [2026-12-19T21:02:46Z · dev-z.2] PROPOSED FOLLOW-UP: Support repository-scoped plan memory grants and distinct strands in the same web — dev validation rejects bob-cli glossary:sase-block as unknown and glossary/sase-block.md as non-flat. In the opened bob-cli checkout, separate grants for decisions:task-block-anatomy and decisions:capture-tags-existing-tasks collide with decision-memory-overlap because _plan_decisions_shared.resolve_memory_records adds the common web identity to both.
+
+[2026-12-20T11:40:39Z · dev-z.2.1.land--code] Verified Phase 2 bob-cli-foundation complete via dev-z.2.1 and this landing-fix tale; handoff notes recorded on dev-z.3, dev-z.4, dev-z.5; plan:202612/bob_cli_sase_blocks.md marked status: done.
 
 ## Dependencies
 

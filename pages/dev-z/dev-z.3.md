@@ -28,10 +28,31 @@ sase-bob-bridge: Deliver Phase 3 in sase-bob — upgrade BobClient for sase_bloc
   - sase: GIT_EDITOR=true sase tool run -k check passed all 20 non-symvision stages (run 800f57a302d1c88fe8f28fd057997f1f; symvision failed only on 5 pre-existing sase-bob URI pragmas tracked in dev-10); pytest with PYTHONPATH=sase-research-artifacts/src passed 196 focused tests and 3605 bead/macro tests with 0 skipped.
   - sase-research-artifacts: sase tool run check passed (run d5871efcf71745c61155c40028b230c6, 204 passed) and just test-wheel passed (4/4 wheel tests against local sase-core 5e5996f3 and sase 3f42b610a8).
 
+[2026-12-20T11:39:13Z · dev-z.2.1.land--code] Handoff from dev-z.2.1 / bob-cli-foundation (Phase 2), after landing isolation fixes.
+
+Landed bob-cli contract is built on 050bd1a0b1c3557c890ea722a83b4073fec50dfb plus this turn's Gmail/capture-parse SASE isolation landing fix (mask SASE before Gmail scan and skip SaseBlockPayload in attach_gmail_spans; MarkdownIndex code_ranges + http(s) fast path in gmail/ids.rs; markdown::fenced_lines in gmail/sync/scan.rs; mask relation_grammar_for and new_template stamps). Zero SASE dependencies; Cargo.toml versions, Cargo.lock, CHANGELOG.md, and crates/ unchanged from 0fd86da8. Production sources at 59eb46b5; test lock fix at ad825fff; memory/decision publication at 050bd1a0. Non-epic commits since base 0fd86da8 (8dd9c34d, fd2daf4f) were audited and reconciled.
+
+bob agents requests v2 (schema_version: 2) covers collection, --task, --note/--line, --image-index, and JSON errors; all other bob agents verbs stay at schema_version: 1. sase_block states: absent, present, invalid. Diagnostic codes: unclosed_sase_block, duplicate_sase_block, ambiguous_sase_block_indent. Exact UTF-8 + sha256: payload hash rule: strip only structural indentation up to content column and a single framing newline before the closer; never trim or normalize. Digest framing is \0bob:sase-blocks:v2\0 + raw fence bytes + revision mixed into both digest and intent_digest. Bind tag consumption preserves exact recipe bytes. Signed-agent writes refuse with agent_request_refused.
+
+Sample v2 sase_block verified on the shared example:
+{"state":"present","line":10,"revision":"sha256:9fb73913068dab1136df9cb445255ed56e2fe810fc88dfa0cc409ef97bd7b098","text":"+demo %m:@xlarge #plan\nCheck {{ bead_id }} against this example.\n\n- [ ] #task Literal example #agent ^trap","diagnostics":[]}
+
+Shared fixture/vector paths: tests/fixtures/task_anatomy/vectors.json (TA13, TA25–TA30), tests/fixtures/task_reqs/vectors.json (RQ6, RQ29–RQ31), tests/fixtures/task_reqs/layout.json (RL76–RL86), tests/fixtures/task_reqs/writes.json (RW100–RW108), tests/fixtures/req_instants/vectors.json (RF2), tests/fixtures/capture_sase/parse.json.
+
+Grammar 52 (GRAMMAR_REVISION = 52, schema_version: 1) examples: %sase:, child ```sase fence, %sase!, optional %o:agent, sase_block_payload + sase_payload_source, dry-run existing_sase_block + inferred_route.
+
+Published Bob CLI memory records (050bd1a0): glossary:sase-block, decisions:task-owned-sase-blocks, decisions:capture-edits-sase-blocks, superseded-in-part on decisions:task-block-anatomy and decisions:capture-tags-existing-tasks.
+
+Verification and latency:
+- Paired arm64 Mac + x86_64 Athena release A/B (0fd86da8 → 59eb46b5, n=60/lane): Mac max menu 18.353/50 ms, post-commit 8.532/25 ms, preview 53.177/150 ms, zero pooled regressions > 20%. Athena rewrite-alias pooled repeat +7.7% / overall +12.9%.
+- This-turn isolation landing: focused lib tests 8 passed (gmail ids scanner, scan.rs tab-sase, capture_parse opacity); CLI capture::sase_blocks 8 passed; gmail_shell link_dry_run_skips_gmail_urls_inside_sase_fences + link_leaves_code_urls_untouched 2 passed; just check exit 0 (fmt, workspace Clippy, all workspace test suites); just docs-check all implemented gates passed (449 pytest passed, 1 skipped; 1 pre-existing lint warning plugin-apis.md over budget; lychee PNG fragment skips, 0 errors). git diff --check 0fd86da8..HEAD clean. git diff --stat 0fd86da8..HEAD -- Cargo.toml Cargo.lock CHANGELOG.md crates/ empty.
+
+Follow-up already recorded: flake bead dev-14; DISCOVERED ISSUE on legend epic dev-z for 9 bob-plugins vector mirrors (dev-z.4); +1 on dev-u for GIT_EDITOR=false rebase abort.
+
 ## Dependencies
 
 - **Depends on:** [dev-z.1](dev-z.1.md) ✓ · ⧖ 2026-12-19
-- **Depends on:** [dev-z.2](dev-z.2.md) ◐ · ⧖ 2026-12-19
+- **Depends on:** [dev-z.2](dev-z.2.md) ✓ · ⧖ 2026-12-19
 - **Blocks:** [dev-z.4](dev-z.4.md) ◐ · ⧖ 2026-12-19
 - **Blocks:** [dev-z.5](dev-z.5.md) ◐ · ⧖ 2026-12-19
 

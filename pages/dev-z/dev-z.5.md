@@ -11,6 +11,14 @@
 
 mac-capture-sase: Deliver Phase 4b in bob-mac-capture — gate capture grammar rev 52, run lazy resident SaseLspClient over bob SaseBlockPayload spans, add Cmd+E/Tab existing-block preload, Shift+Enter fence promotion, BlockDiffCard Zone 3 preview, and sase-scope Snipstop expansion, benchmarked against capture latency budgets and verified via exact-SHA macOS CI.
 
+## Notes
+
+[2026-12-20T11:39:13Z · dev-z.2.1.land--code] Handoff from dev-z.2.1 / bob-cli-foundation (Phase 2).
+
+Capture grammar 52 is live in bob-cli (GRAMMAR_REVISION = 52, schema_version: 1). Client contract vectors: tests/fixtures/capture_sase/parse.json. Spans: sase_block_payload + sase_payload_source. Dry-run fields: existing_sase_block + inferred_route. Forms: %sase:, child ```sase fence, %sase!, optional %o:agent. This turn's isolation landing keeps those payloads opaque to Gmail URL spans, relation_grammar, and template stamps (attach_gmail_spans masks then skips SaseBlockPayload; relation_grammar_for and new_template use the SASE-masked view).
+
+Reference Mac baseline p95s from the paired 0fd86da8 → 59eb46b5 A/B (n=60/lane): max menu 18.353/50 ms, post-commit 8.532/25 ms, preview 53.177/150 ms, zero pooled regressions > 20%. Gate capture grammar rev 52 and lazy resident SaseLspClient over bob SaseBlockPayload spans against those budgets. just check and just docs-check passed on the isolation landing (see dev-z.3 note for the full contract).
+
 ## Dependencies
 
 - **Depends on:** [dev-z.3](dev-z.3.md) ◐ · ⧖ 2026-12-19
