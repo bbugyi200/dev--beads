@@ -180,7 +180,7 @@ flowchart TD
 | [bbugyi200.athena.dev-z.2.1.7](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.7/README.md) | [dev-z.2.1.7](dev-z.2.1.7.md) | 0 |
 | [bbugyi200.athena.dev-z.2.1.8](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.8/README.md) | [dev-z.2.1.8](dev-z.2.1.8.md) | 0 |
 | [bbugyi200.athena.dev-z.2.1.9](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.9/README.md) | [dev-z.2.1.9](dev-z.2.1.9.md) | 0 |
-| [bbugyi200.athena.dev-z.2.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.2.1.land.md) | [dev-z.2.1](dev-z.2.1.md) | 0 |
+| [bbugyi200.athena.dev-z.2.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.2.1.land.md) | [dev-z.2.1](dev-z.2.1.md) | 1 |
 | [bbugyi200.athena.dev-z.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.3/README.md) | [dev-z.3](dev-z.3.md) | 0 |
 | [bbugyi200.athena.dev-z.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.4/README.md) | [dev-z.4](dev-z.4.md) | 0 |
 | [bbugyi200.athena.dev-z.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.5/README.md) | [dev-z.5](dev-z.5.md) | 0 |
@@ -192,6 +192,7 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | dev--plans | [`dev--plans@35ea3b8`](https://github.com/bbugyi200/dev--plans/commit/35ea3b8b328c072b253a759bc5ea0b9d2982e21f) | docs(plans): mark task\_block\_dispatch and landing\_fixes plans done (dev-z.1.1.11, dev-z.1.1) | [dev-z.1.1.11](dev-z.1.1.11.md) | 2026-12-20 00:57:03 EST |
+| dev--plans | [`dev--plans@15e1516`](https://github.com/bbugyi200/dev--plans/commit/15e15164857836199ceaf3046ee86671ece24569) | docs(plans): mark bob-cli SASE block epic and landing-fixes done | [dev-z.2.1](dev-z.2.1.md) | 2026-12-20 06:41:51 EST |
 
 <!-- sase:referenced-by:start -->
 
