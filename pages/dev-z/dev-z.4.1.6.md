@@ -11,6 +11,10 @@
 
 sase-tokens: Turn semantic tokens and the 18-slot project palette into CM6 decorations inside sase fences, add the zero-dependency lexical fallback for mobile or no-sase hosts, and show diagnostics underlines and hover cards within the editor performance budgets.
 
+## Notes
+
+[2026-12-20T21:01:30Z · dev-z.4.1.6] PROPOSED FOLLOW-UP: Expose Jinja delimiters and variables in sase-core semantic tokens — the installed sase lsp and crates/sase_macro_lsp/src/semantic_tokens.rs emit none for {{ bob }} or {% if x %}. Bob SASE fills gaps with lexical spans, giving server spans precedence. Native tokens could also recognize multi-line expressions and literal zones across clients.
+
 ## Dependencies
 
 - **Depends on:** [dev-z.4.1.5](dev-z.4.1.5.md) ✓ · ⧖ 2026-12-20
@@ -20,4 +24,4 @@ sase-tokens: Turn semantic tokens and the 18-slot project palette into CM6 decor
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.dev-z.4.1.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.4.1.6/README.md) | [dev-z.4.1.6](dev-z.4.1.6.md) | 0 |
+| [bbugyi200.athena.dev-z.4.1.6](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.6.md) | [dev-z.4.1.6](dev-z.4.1.6.md) | 0 |
