@@ -52,7 +52,13 @@ PROPOSAL OUTCOMES: dev-z.3.1.1 #1, .2 #1 and .3 #1 go to existing ready task dev
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.dev-z.3.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.3.1.land.md) | [dev-z.3.1](dev-z.3.1.md) | 0 |
+| [bbugyi200.athena.dev-z.3.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.3.1.land/README.md) | [dev-z.3.1](dev-z.3.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| dev--plans | [`dev--plans@5dd8cda`](https://github.com/bbugyi200/dev--plans/commit/5dd8cdaed0677009683e443e4057dab0c0891251) | docs(plans): mark the sase-bob bridge epic and its landing tale done | [dev-z.3.1](dev-z.3.1.md) | 2026-12-20 14:08:06 EST |
 
 <!-- sase:referenced-by:start -->
 
