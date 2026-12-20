@@ -14,7 +14,7 @@ lsp-paint: Add a main-actor SaseLspStore that starts sase lsp on the first gramm
 ## Dependencies
 
 - **Depends on:** [dev-z.5.1.1](dev-z.5.1.1.md) ◐ · ⧖ 2026-12-20
-- **Depends on:** [dev-z.5.1.2](dev-z.5.1.2.md) ◐ · ⧖ 2026-12-20
+- **Depends on:** [dev-z.5.1.2](dev-z.5.1.2.md) ✓ · ⧖ 2026-12-20
 - **Blocks:** [dev-z.5.1.4](dev-z.5.1.4.md) ◐ · ⧖ 2026-12-20
 - **Blocks:** [dev-z.5.1.5](dev-z.5.1.5.md) ◐ · ⧖ 2026-12-20
 

@@ -43,7 +43,7 @@ sase bead epic-symbols dev-z.4.1.5 returned zero entries. Confirmed the warning 
 ## Dependencies
 
 - **Depends on:** [dev-z.4.1.1](dev-z.4.1.1.md) ✓ · ⧖ 2026-12-20
-- **Blocks:** [dev-z.4.1.6](dev-z.4.1.6.md) ◐ · ⧖ 2026-12-20
+- **Blocks:** [dev-z.4.1.6](dev-z.4.1.6.md) ✓ · ⧖ 2026-12-20
 
 ## Agents
 
