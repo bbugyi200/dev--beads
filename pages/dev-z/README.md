@@ -48,7 +48,7 @@ flowchart TD
     n5["dev-z.1.1.2: Validate and retain task_dispatch in Rust [closed]"]
     n6["dev-z.1.1.3: Scan executable block syntax and preserve source ranges [closed]"]
     n7["dev-z.1.1.4: Resolve block semantics and publish analyze_sase_block [closed]"]
-    n8["dev-z.1.1.5: Isolate block scope and project catalogs per LSP document [in_progress]"]
+    n8["dev-z.1.1.5: Isolate block scope and project catalogs per LSP document [closed]"]
     n9["dev-z.1.1.6: Keep fenced separators inert throughout bead launch [closed]"]
     n10["dev-z.1.1.7: Pin landed core and carry dispatch metadata into the host [in_progress]"]
     n11["dev-z.1.1.8: Render bead-bound research identities and delivery in the template [in_progress]"]

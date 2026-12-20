@@ -18,7 +18,7 @@ block-api: Resolve calls against supplied project and macro catalogs, validate d
 ## Dependencies
 
 - **Depends on:** [dev-z.1.1.3](dev-z.1.1.3.md) ✓ · ⧖ 2026-12-19
-- **Blocks:** [dev-z.1.1.5](dev-z.1.1.5.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [dev-z.1.1.5](dev-z.1.1.5.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 
