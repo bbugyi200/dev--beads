@@ -13,5 +13,11 @@ host-dispatch: Ratchet sase-core-revision.txt past core-fixes, replace the Pytho
 
 ## Dependencies
 
-- **Depends on:** [dev-z.1.1.11.1](dev-z.1.1.11.1.md) ◐ · ⧖ 2026-12-19
+- **Depends on:** [dev-z.1.1.11.1](dev-z.1.1.11.1.md) ✓ · ⧖ 2026-12-19
 - **Blocks:** [dev-z.1.1.11.3](dev-z.1.1.11.3.md) ◐ · ⧖ 2026-12-19
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-z.1.1.11.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.11.2/README.md) | [dev-z.1.1.11.2](dev-z.1.1.11.2.md) | 0 |

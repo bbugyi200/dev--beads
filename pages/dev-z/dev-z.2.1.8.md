@@ -34,8 +34,10 @@ merge: Reuse the protected transfer ranges. Keep, adopt or coalesce a single rec
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:dev-z.2.1.9][1] | Check sibling phase notes for pre-existing clean-base check follow-ups | 1 |
+| read-by | [agent:dev-z.2.1.8][1] | Need the phase scope, notes, and design file before implementing this assigned bead | 3 |
+| read-by | [agent:dev-z.2.1.9][2] | Check sibling phase notes for pre-existing clean-base check follow-ups | 1 |
 
-[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.9/README.md
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.8/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.9/README.md
 
 <!-- sase:referenced-by:end -->

@@ -10,3 +10,9 @@
 ## Description
 
 Make the landed SASE block analyzer, LSP and bead-work compiler agree with the macro grammar, never panic, use core task_dispatch validation, and refuse every rendered change to approved launch controls.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-z.1.1.11.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.11.land/README.md) | [dev-z.1.1.11](dev-z.1.1.11.md) | 0 |

@@ -29,11 +29,53 @@ Give editors, intake and bead work one static block contract and launch direct t
 
 [2026-12-20T00:52:05Z · sase-21n.land] DISCOVERED ISSUE: During sase-21n landing on sase master 4974a9c14f, just symvision reports TaskDispatch, parse_task_dispatch and validate_task_dispatch as unused public symbols in src/sase/macro/task_dispatch.py from 33968893bb (dev-z.1.1.7). Existing loaders consume only task_dispatch_from_mapping and tests do not count. Please wire intended consumers or privatize internal definitions during dispatch integration. The other three ACE symbols are tracked separately by sase-21n.
 
+[2026-12-20T02:48:23Z · dev-z.1.1.land] LANDING NOTE (dev-z.1.1.land, pass 1): verified, with remaining epic work handed to a child epic.
+
+Verified:
+- All 10 phases are closed, each with a commit.
+  - sase-core: c23f4e79, 98f2474e, 6433633c, 7ec015d8, c971c17c.
+  - sase: f73ccb2003, 33968893bb, 3f2f0ccef1, aabfcc85a8, b8b793ccbb.
+  - sase-research-artifacts: 4108508, 793471e.
+- dev-z.1.1.1's NO COMMIT (incomplete) note is superseded by its escalated rerun's commit 98f2474e.
+- Epic note #1 (symvision on TaskDispatch, parse_task_dispatch and validate_task_dispatch) is resolved by dev-z.1.1.9. Symvision at b8b793ccbb reports only the 5 known sase-bob URI pragma errors.
+- The sase pin sase-core-revision.txt = c971c17c is the final core commit.
+- Checks:
+  - Plugin `sase tool run check` passed (run 2cea7963024bf2d6383fc71265da2a96; 204 tests, none skipped), and `just test-wheel` passed (4).
+  - sase `sase tool run check` (run 59101acf4e6a97e6063d0dd7ea5514c6) passed every stage up to symvision, then stopped there only on the dev-10 pragma errors.
+  - Direct pytest -n 8 over tests/test_bead, tests/macro, test_macro_sase_block, test_macro_task_dispatch_host and the jinja parity tests: 3545 passed, 1 skipped. The skip is the real-plugin host test against the older PyPI plugin.
+  - That real-plugin test passes with PYTHONPATH set to the opened plugin src: 42 passed together with the swarm and research suites.
+- epic-symbols for dev-z.1.1 and dev-z.1: none.
+- Integration: the non-epic sase commits since the epic started (981597b3f1, b4fe4a28b5, 4d2ad9de2a, 4974a9c14f, 96ed677a28) are ACE/TUI, monitor and plan display only. No overlap with bead work, macro loading or research. There were no non-epic core or plugin commits.
+
+Follow-up triage:
+- dev-z.1.1.2 #1, sase-core query_cache timing assertion → created dev-11, task(flake), small.
+- dev-z.1.1.6 #1, dev-z.1.1.7 #1 and dev-z.1.1.9 #1, symvision sase-bob URI pragmas when sase/repos/linked/sase-bob is absent → created dev-10, task(ci), small. The cause is 640e39937d, not this epic.
+- dev-z.1.1.6 #2 and dev-z.1.1.9 #2, test_three_clone_epic_launch_collision_chain → +1 on dev-u. Same GIT_EDITOR=false root cause: it fails with assert 'p-2' == 'p-3' under GIT_EDITOR=false and passes under GIT_EDITOR=true at b8b793ccbb.
+- dev-z.1.1.10 #1, multi-line `::` framing extent → caused by the epic, so it stays epic work (child epic).
+- The landing found a pre-existing panic in project_tag::prompt_start::clan_summary_end (e3f4506e): project_tag_scan("%clan(x):: summary line\n日本語 more\n+sase do it") panics. No separate task was filed. It shares the epic-caused root cause below, and the same root fix in parse_tag_at covers it in the child epic.
+
+Remaining epic-caused defects, all reproduced through the built binding (they go to the child epic):
+1. `parse_tag_at` runs on every payload line start without checking for `+`. Block scan then truncates prose continuation lines and drops `#x::\nbody`. A continuation line starting with a multibyte character panics (PanicException at project_tag/scan.rs:163).
+2. analyze_sase_block validates calls without their `: `/`::` payload. `#bd/work_task: dev-7` therefore reports a false missing_required_arg, and the host's explicit-worker bead check would miss `#bd/work_task: dev-8`.
+3. `#bob` counts as a worker by name, even when it does not resolve.
+4. `+dev +notes` (two leading aliases of one project) gets no multiple_leading_overrides diagnostic, while the LSP silently disables catalogs for it.
+5. Host task_dispatch validation reimplements the core validator in Python (decisions:rust-core-required; the plan says "Use core validation"). Loader-level plugin, override and absence tests are missing, and jinja_assist.py scope typing and parity were not extended.
+6. Swarm call-extent cross-check: Rust trims trailing whitespace and clips at line actions, so trailing blank lines spuriously fail closed. The single-worker path has no extent check.
+7. Rendered-block reanalysis does not compare directives other than identity, %repeat and model. A rendered %dispatch, %wait, %queue or %effort passes.
+
+Declined reviewer findings (not defects, or within the plan):
+- The unbound research_swarm now uses `!` owners and a "RESEARCH SWARM" summary. This follows the plan's literal %id forms and its rule to keep task text out of the summary.
+- %dispatch is always rejected for research_swarm, because every segment carries %q. That is the plan's "diagnose conflicts before launch".
+- Not changed: the hard-coded .linker/.plan suffixes, the misleading %m alternation message, the Python-side output_stores/plan facts, and the editor-vs-loader string bool default difference. All are nits.
+- The analyzer does not check for stale declarations. The host compares catalog and analysis dispatch, and the loaders validate declarations.
+
+For the resumed landing: after the child epic lands, recheck pins and checks. Then record for dev-z.3 the analyzer interface (sase.macro.sase_block.analyze_sase_block / binding analyze_sase_block), the final verified revisions and the evidence, before closing dev-z.1.1 and then phase dev-z.1.
+
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.dev-z.1.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.land/README.md) | [dev-z.1.1](dev-z.1.1.md) | 0 |
+| [bbugyi200.athena.dev-z.1.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.1.1.land.md) | [dev-z.1.1](dev-z.1.1.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
