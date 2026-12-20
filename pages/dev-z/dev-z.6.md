@@ -21,3 +21,15 @@ migrate-and-retire: Deliver Phase 5 across the vault, bob-cli, chezmoi, bob-plug
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-z.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6/README.md) | [dev-z.6](dev-z.6.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:1p7][1] | Check phase progress for dev-z vs bob-cli-11d conflict analysis | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.1p7/README.md
+
+<!-- sase:referenced-by:end -->

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [dev-z](README.md) / dev-z.3
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.7c.plan](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.research.7c.plan.md) · **Assignee:** `dev-z.3` · **Size:** large
-**Created:** 2026-12-19 15:50:05 EST
+**Created:** 2026-12-19 15:50:05 EST · **Closed:** 2026-12-20 14:06:07 EST
 **Plan:** [202612/sase\_macro\_code\_blocks.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/sase_macro_code_blocks.md)
 
 ## Description
@@ -49,6 +49,16 @@ Verification and latency:
 
 Follow-up already recorded: flake bead dev-14; DISCOVERED ISSUE on legend epic dev-z for 9 bob-plugins vector mirrors (dev-z.4); +1 on dev-u for GIT_EDITOR=false rebase abort.
 
+[2026-12-20T19:06:33Z · dev-z.3.1.land] Phase 3 verified by the dev-z.3.1 lander when delegated parent close rolled this phase up. All of the scope is covered in sase-bob:
+- BobClient reads agents requests v1 and v2 and fails closed on a missing sase_block, a tampered revision, or version 0 or 3+. There is now a genuine recorded v2 fixture.
+- Beads carry optional sase_block and sase_block_digest fields, which must pair exactly.
+- analyze_sase_block runs in two passes before qualify_exposure. It resolves +project overrides and dynamic output stores, and uses fail-closed VisibilityResolver.for_stores.
+- A planning swarm requires both plan and research modes and is sized large.
+- $(...) blocks always get an individual human gate under both launch authorities and never a grant.
+- Exact vault and bead block digests, plus derived facts, are rechecked at gate launch, approved-grant admission, redo, and claim recovery. Drift holds as changed or returns a reservation_changed conflict.
+- The #agent_plan and #agent_research dual-read fallbacks remain, and refuse when combined with a block.
+Evidence on sase-bob base 0b03780: sase tool run check passed with 1551 tests and 90.72% coverage. Real-binary just e2e passed 72 nodes with 6 skipped. Its one failure is the bob-cli-11d snapshot-leaf privacy node, which also fails on clean 0b03780. On the current base aa39db5 this landing adds no failures; the 42 red unit tests there come from upstream bob-cli-11d.6 and .7. Real block and claim E2E pass on aa39db5. Details are in the dev-z.3.1 close note. The containing legend dev-z is left to its waiting land agent.
+
 ## Dependencies
 
 - **Depends on:** [dev-z.1](dev-z.1.md) ✓ · ⧖ 2026-12-19
@@ -68,10 +78,12 @@ Follow-up already recorded: flake bead dev-14; DISCOVERED ISSUE on legend epic d
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:dev-z.1.1.11.land][1] | Need dev-z.3 scope for recording analyzer interface and revisions handoff | 1 |
-| read-by | [agent:dev-z.2.1.land--code][2] | Confirm the stored handoff note has the exact v2 sase_block sample | 3 |
+| read-by | [agent:1p7][1] | Check phase progress for dev-z vs bob-cli-11d conflict analysis | 2 |
+| read-by | [agent:dev-z.1.1.11.land][2] | Need dev-z.3 scope for recording analyzer interface and revisions handoff | 1 |
+| read-by | [agent:dev-z.2.1.land--code][3] | Confirm the stored handoff note has the exact v2 sase_block sample | 3 |
 
-[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.11.land/README.md
-[2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.2.1.land.md
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.1p7/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.11.land/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.2.1.land.md
 
 <!-- sase:referenced-by:end -->

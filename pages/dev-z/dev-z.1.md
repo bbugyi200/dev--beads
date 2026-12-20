@@ -17,7 +17,7 @@ sase-core-dispatch: Deliver Phase 1 across sase-core, sase, and sase-research-ar
 
 ## Dependencies
 
-- **Blocks:** [dev-z.3](dev-z.3.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [dev-z.3](dev-z.3.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 

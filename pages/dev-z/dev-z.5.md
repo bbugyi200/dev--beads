@@ -21,7 +21,7 @@ Reference Mac baseline p95s from the paired 0fd86da8 → 59eb46b5 A/B (n=60/lane
 
 ## Dependencies
 
-- **Depends on:** [dev-z.3](dev-z.3.md) ◐ · ⧖ 2026-12-19
+- **Depends on:** [dev-z.3](dev-z.3.md) ✓ · ⧖ 2026-12-19
 - **Blocks:** [dev-z.6](dev-z.6.md) ◐ · ⧖ 2026-12-19
 
 ## Agents
@@ -36,8 +36,10 @@ Reference Mac baseline p95s from the paired 0fd86da8 → 59eb46b5 A/B (n=60/lane
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:dev-z.2.1.land--code][1] | Need current Phase 5 status before appending capture-client handoff note | 1 |
+| read-by | [agent:1p7][1] | Check phase progress for dev-z vs bob-cli-11d conflict analysis | 1 |
+| read-by | [agent:dev-z.2.1.land--code][2] | Need current Phase 5 status before appending capture-client handoff note | 1 |
 
-[1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.2.1.land.md
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.1p7/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.2.1.land.md
 
 <!-- sase:referenced-by:end -->
