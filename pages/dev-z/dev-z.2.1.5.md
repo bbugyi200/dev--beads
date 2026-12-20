@@ -37,7 +37,9 @@ anatomy: Represent the opener and bounded extent in task children, anatomy, layo
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-z.2.1.5][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:dev-z.2.1.9][2] | Check recorded clean-base check failures and existing task citations | 2 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.5/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.9/README.md
 
 <!-- sase:referenced-by:end -->

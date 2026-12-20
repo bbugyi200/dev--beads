@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/sase_macro_code_blocks.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/sase_macro_code_blocks.md
 
@@ -52,7 +52,7 @@ flowchart TD
     n9["dev-z.1.1.6: Keep fenced separators inert throughout bead launch [closed]"]
     n10["dev-z.1.1.7: Pin landed core and carry dispatch metadata into the host [closed]"]
     n11["dev-z.1.1.8: Render bead-bound research identities and delivery in the template [in_progress]"]
-    n12["dev-z.1.1.9: Compile single-worker blocks and expose the Python analysis API [in_progress]"]
+    n12["dev-z.1.1.9: Compile single-worker blocks and expose the Python analysis API [closed]"]
     n13["dev-z.2: Bob CLI container fence scanner, Zone 3 SaseBlock anatomy, requests v2, write guard, capture rev 52, and glossary [in_progress]"]
     n14["dev-z.2.1: Give Bob tasks one reusable SASE block and protect it across reads and writes [in_progress]"]
     n15["dev-z.2.1.1: Scan physical Markdown lines and assign fence ownership [closed]"]
@@ -178,9 +178,11 @@ flowchart TD
 | read-by | [agent:dev-z.1.1.3][1] | Need legend DECISIONS that bind this child epic | 1 |
 | read-by | [agent:dev-z.1.1.4][2] | Need ancestor DECISIONS that constrain block-api | 2 |
 | read-by | [agent:dev-z.2.1.3][3] | Check ancestor epic DECISIONS | 1 |
+| read-by | [agent:dev-z.2.1.9][4] | Check root epic DECISIONS | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.3/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.4/README.md
 [3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.3/README.md
+[4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.9/README.md
 
 <!-- sase:referenced-by:end -->

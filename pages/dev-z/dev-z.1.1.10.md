@@ -14,7 +14,7 @@ swarm-launch: Compile task_dispatch calls by contract, preserve authoritative ow
 ## Dependencies
 
 - **Depends on:** [dev-z.1.1.8](dev-z.1.1.8.md) ◐ · ⧖ 2026-12-19
-- **Depends on:** [dev-z.1.1.9](dev-z.1.1.9.md) ◐ · ⧖ 2026-12-19
+- **Depends on:** [dev-z.1.1.9](dev-z.1.1.9.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 

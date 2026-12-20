@@ -21,3 +21,15 @@ transfers: Protect fence bytes from fragment reindentation, link and ID repairs,
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-z.2.1.7](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.7/README.md) | [dev-z.2.1.7](dev-z.2.1.7.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-z.2.1.9][1] | Check sibling phase notes for pre-existing clean-base check follow-ups | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.9/README.md
+
+<!-- sase:referenced-by:end -->
