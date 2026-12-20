@@ -1,0 +1,16 @@
+# Bead: dev-z.3.1.1 — Upgrade BobClient v2 requests, SaseBlock models, bob bead fields, and analyzer adapter
+
+[Bead Pages](../README.md) / [dev-z.3.1](dev-z.3.1.md) / dev-z.3.1.1
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.dev-z.3](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.3.md) · **Assignee:** `dev-z.3.1.1` · **Size:** medium
+**Created:** 2026-12-20 06:52:54 EST
+**Plan:** [202612/sase\_bob\_bridge.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/sase_bob_bridge.md)
+
+## Description
+
+sase-bob-contracts-and-schema: Upgrade BobClient CONTRACTS["agents requests"] to accept schema versions (1, 2) with fail-closed validation on v2 sase_block fields and unsupported versions, add SaseBlock/SaseBlockDiagnostic models with exact sha256 verification, add optional sase_block and sase_block_digest data fields on bob task_type_spec and bob_task_fields, add the lazy sase.macro.sase_block adapter and capability check in sase_api.py and health.py, and update fixtures and unit tests.
+
+## Dependencies
+
+- **Blocks:** [dev-z.3.1.2](dev-z.3.1.2.md) ◐ · ⧖ 2026-12-20
