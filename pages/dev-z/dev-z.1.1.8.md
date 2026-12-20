@@ -2,14 +2,18 @@
 
 [Bead Pages](../README.md) / [dev-z.1.1](dev-z.1.1.md) / dev-z.1.1.8
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.dev-z.1](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.1.md) · **Assignee:** `dev-z.1.1.8` · **Size:** medium
-**Created:** 2026-12-19 16:01:28 EST
+**Created:** 2026-12-19 16:01:28 EST · **Closed:** 2026-12-19 20:31:32 EST
 **Plan:** [202612/task\_block\_dispatch.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/task_block_dispatch.md)
 
 ## Description
 
 swarm-template: Declare task_dispatch and append optional bead_id in sase-research-artifacts, render owned members and report delivery, and test expansion and the installed wheel.
+
+## Notes
+
+[2026-12-20T01:31:32Z · dev-z.1.1.8] Rendered task_dispatch, optional bead_id, clan/id identities, and lead/linker delivery in research_swarm.md. Expansion matrix plus wheel packaging tests passed; sase tool run check passed; just test-wheel passed (4 selected); epic-symbols empty.
 
 ## Dependencies
 
