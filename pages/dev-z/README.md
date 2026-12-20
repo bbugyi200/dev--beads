@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/sase_macro_code_blocks.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/sase_macro_code_blocks.md
 
@@ -44,7 +44,7 @@ flowchart TD
     n1["dev-z.1: SASE core language, LSP context, static analyzer, and task_dispatch compilation [in_progress]"]
     n2["dev-z.1.1: Compile task-owned SASE blocks into bead-bound launches [in_progress]"]
     n3["dev-z.1.1.1: Add bead-aware Jinja assistance to the Rust editor [closed]"]
-    n4["dev-z.1.1.10: Connect declared swarms to task preflight and launch [in_progress]"]
+    n4["dev-z.1.1.10: Connect declared swarms to task preflight and launch [closed]"]
     n5["dev-z.1.1.2: Validate and retain task_dispatch in Rust [closed]"]
     n6["dev-z.1.1.3: Scan executable block syntax and preserve source ranges [closed]"]
     n7["dev-z.1.1.4: Resolve block semantics and publish analyze_sase_block [closed]"]
@@ -177,12 +177,14 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-z.1.1.3][1] | Need legend DECISIONS that bind this child epic | 1 |
 | read-by | [agent:dev-z.1.1.4][2] | Need ancestor DECISIONS that constrain block-api | 2 |
-| read-by | [agent:dev-z.2.1.3][3] | Check ancestor epic DECISIONS | 1 |
-| read-by | [agent:dev-z.2.1.9][4] | Check root epic DECISIONS | 1 |
+| read-by | [agent:dev-z.1.1.8][3] | Need legend DECISIONS that bind swarm-template | 1 |
+| read-by | [agent:dev-z.2.1.3][4] | Check ancestor epic DECISIONS | 1 |
+| read-by | [agent:dev-z.2.1.9][5] | Check root epic DECISIONS | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.3/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.4/README.md
-[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.3/README.md
-[4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.9/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.8/README.md
+[4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.3/README.md
+[5]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.9/README.md
 
 <!-- sase:referenced-by:end -->
