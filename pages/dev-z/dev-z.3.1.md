@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/sase_bob_bridge.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/sase_bob_bridge.md
 
@@ -38,7 +38,9 @@ Deliver Phase 3 (dev-z.3) in sase-bob so BobClient reads v2 sase_block requests 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-z.3.1.1][1] | Need the epic decisions and design | 1 |
+| read-by | [agent:dev-z.3.1.2][2] | Need parent epic scope and decisions | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.3.1.1/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.3.1.2/README.md
 
 <!-- sase:referenced-by:end -->

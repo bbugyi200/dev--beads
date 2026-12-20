@@ -20,7 +20,7 @@ sase-bob-static-analysis-and-routing: Add bob_sase.sase_block two-pass static an
 ## Dependencies
 
 - **Depends on:** [dev-z.3.1.1](dev-z.3.1.1.md) ✓ · ⧖ 2026-12-20
-- **Blocks:** [dev-z.3.1.3](dev-z.3.1.3.md) ◐ · ⧖ 2026-12-20
+- **Blocks:** [dev-z.3.1.3](dev-z.3.1.3.md) ✓ · ⧖ 2026-12-20
 
 ## Agents
 
@@ -35,7 +35,9 @@ sase-bob-static-analysis-and-routing: Add bob_sase.sase_block two-pass static an
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-z.3.1.1][1] | See sibling scope | 1 |
+| read-by | [agent:dev-z.3.1.2][2] | Need the phase scope and design file | 4 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.3.1.1/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.3.1.2/README.md
 
 <!-- sase:referenced-by:end -->

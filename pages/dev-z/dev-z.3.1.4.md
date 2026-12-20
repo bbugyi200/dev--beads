@@ -13,7 +13,7 @@ sase-bob-e2e-privacy-and-docs: Update e2e/privacy.py for v2 sase_block envelopes
 
 ## Dependencies
 
-- **Depends on:** [dev-z.3.1.3](dev-z.3.1.3.md) ◐ · ⧖ 2026-12-20
+- **Depends on:** [dev-z.3.1.3](dev-z.3.1.3.md) ✓ · ⧖ 2026-12-20
 
 ## Agents
 

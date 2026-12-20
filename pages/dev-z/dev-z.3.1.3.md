@@ -2,14 +2,20 @@
 
 [Bead Pages](../README.md) / [dev-z.3.1](dev-z.3.1.md) / dev-z.3.1.3
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.dev-z.3](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.3.md) · **Assignee:** `dev-z.3.1.3` · **Size:** medium
-**Created:** 2026-12-20 06:52:55 EST
+**Created:** 2026-12-20 06:52:55 EST · **Closed:** 2026-12-20 08:45:37 EST
 **Plan:** [202612/sase\_bob\_bridge.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/sase_bob_bridge.md)
 
 ## Description
 
 sase-bob-draft-gate-and-admission: Add dispatch ledger v10 columns (sase_block_digest, requires_cmdsub_gate, bead_size), persist sase_block and sase_block_digest on drafted/redo bob beads with derived size and research_linker, enforce command_substitution_policy = gate_confirm by routing $(...) blocks through individual human launch gates with a role:preview raw-block resource even under approved launch authority, verify exact vault and bead block digests at both gate launch and approved-launch grant admission, and verify harvest privacy.
+
+## Notes
+
+[2026-12-20T13:45:09Z · dev-z.3.1.3] PROPOSED FOLLOW-UP: Restore or explicitly provide research swarm macro capability in the SASE install used by sase-bob; the full check has three failures reproduced on clean base (research harvest, preview modes, and scan recheck), all because detect_research_swarm_macro() is false.
+
+[2026-12-20T13:45:37Z · dev-z.3.1.3] Implemented v10 block metadata, exact-block persistence/rechecks, and individual cmdsub launch gates under both authorities; focused added tests pass. Full check: 1417 passed, 77 skipped, 3 research capability failures reproduced on clean base and recorded as proposed follow-up; lint, formatting, typing, and git diff --check pass.
 
 ## Dependencies
 
