@@ -50,7 +50,7 @@ flowchart TD
     n7["dev-z.1.1.4: Resolve block semantics and publish analyze_sase_block [closed]"]
     n8["dev-z.1.1.5: Isolate block scope and project catalogs per LSP document [closed]"]
     n9["dev-z.1.1.6: Keep fenced separators inert throughout bead launch [closed]"]
-    n10["dev-z.1.1.7: Pin landed core and carry dispatch metadata into the host [in_progress]"]
+    n10["dev-z.1.1.7: Pin landed core and carry dispatch metadata into the host [closed]"]
     n11["dev-z.1.1.8: Render bead-bound research identities and delivery in the template [in_progress]"]
     n12["dev-z.1.1.9: Compile single-worker blocks and expose the Python analysis API [in_progress]"]
     n13["dev-z.2: Bob CLI container fence scanner, Zone 3 SaseBlock anatomy, requests v2, write guard, capture rev 52, and glossary [in_progress]"]

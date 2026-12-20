@@ -26,3 +26,15 @@ zone-writers: Provide one lossless Zone 3 set, replace and clear operation for l
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-z.2.1.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.6/README.md) | [dev-z.2.1.6](dev-z.2.1.6.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-z.2.1.6][1] | Confirm the phase stayed closed after the keep declaration | 6 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.6/README.md
+
+<!-- sase:referenced-by:end -->

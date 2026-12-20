@@ -25,6 +25,10 @@ _Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 Give editors, intake and bead work one static block contract and launch direct tasks and declared research swarms with deterministic owners.
 
+## Notes
+
+[2026-12-20T00:52:05Z · sase-21n.land] DISCOVERED ISSUE: During sase-21n landing on sase master 4974a9c14f, just symvision reports TaskDispatch, parse_task_dispatch and validate_task_dispatch as unused public symbols in src/sase/macro/task_dispatch.py from 33968893bb (dev-z.1.1.7). Existing loaders consume only task_dispatch_from_mapping and tests do not count. Please wire intended consumers or privatize internal definitions during dispatch integration. The other three ACE symbols are tracked separately by sase-21n.
+
 ## Agents
 
 | Agent | Bead | Commits |

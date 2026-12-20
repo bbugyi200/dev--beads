@@ -14,7 +14,7 @@ swarm-template: Declare task_dispatch and append optional bead_id in sase-resear
 ## Dependencies
 
 - **Blocks:** [dev-z.1.1.10](dev-z.1.1.10.md) ◐ · ⧖ 2026-12-19
-- **Depends on:** [dev-z.1.1.7](dev-z.1.1.7.md) ◐ · ⧖ 2026-12-19
+- **Depends on:** [dev-z.1.1.7](dev-z.1.1.7.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 

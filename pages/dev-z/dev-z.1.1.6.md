@@ -21,7 +21,7 @@ segment-boundaries: Align sase bead preview, cleanup and launch with fence-aware
 
 ## Dependencies
 
-- **Blocks:** [dev-z.1.1.7](dev-z.1.1.7.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [dev-z.1.1.7](dev-z.1.1.7.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 

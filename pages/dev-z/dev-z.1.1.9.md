@@ -14,7 +14,7 @@ task-compiler: Add the shared Rust-backed Python adapter, render only the block,
 ## Dependencies
 
 - **Blocks:** [dev-z.1.1.10](dev-z.1.1.10.md) ◐ · ⧖ 2026-12-19
-- **Depends on:** [dev-z.1.1.7](dev-z.1.1.7.md) ◐ · ⧖ 2026-12-19
+- **Depends on:** [dev-z.1.1.7](dev-z.1.1.7.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 
