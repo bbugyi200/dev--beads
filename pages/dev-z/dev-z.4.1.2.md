@@ -30,7 +30,7 @@ xvfb-run -a npm run smoke:obsidian -- --deployed-vault "$HOME/bob" --report node
 ## Dependencies
 
 - **Depends on:** [dev-z.4.1.1](dev-z.4.1.1.md) ✓ · ⧖ 2026-12-20
-- **Blocks:** [dev-z.4.1.9](dev-z.4.1.9.md) ◐ · ⧖ 2026-12-20
+- **Blocks:** [dev-z.4.1.9](dev-z.4.1.9.md) ✓ · ⧖ 2026-12-20
 
 ## Agents
 

@@ -16,7 +16,7 @@
 | related | file:explicit:e1145ce0c6c7c43d1ad5f660 | attached via sase artifact create --bead |
 | related | file:explicit:e48ea977860b8f3e1043f030 | attached via sase artifact create --bead |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -58,9 +58,11 @@ sase bead epic-symbols dev-z.4.1.5 returned zero entries. Confirmed the warning 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-z.4.1.2--1][1] | Check whether bob-sase is awaiting its separate deployment, since the integrated smoke checks all plugins | 1 |
-| read-by | [agent:dev-z.4.1.5--1][2] | Need the phase scope and design file | 1 |
+| read-by | [agent:dev-z.4.1.4--1][2] | Check whether deployment tracking warnings for bob-sase are already noted by the owning phase | 1 |
+| read-by | [agent:dev-z.4.1.5--1][3] | Need the phase scope and design file | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.2.md
-[2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.5.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.4.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.5.md
 
 <!-- sase:referenced-by:end -->
