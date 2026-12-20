@@ -21,7 +21,7 @@ host-contract: Ratchet sase to the landed core, propagate task_dispatch through 
 
 - **Depends on:** [dev-z.1.1.5](dev-z.1.1.5.md) ✓ · ⧖ 2026-12-19
 - **Depends on:** [dev-z.1.1.6](dev-z.1.1.6.md) ✓ · ⧖ 2026-12-19
-- **Blocks:** [dev-z.1.1.8](dev-z.1.1.8.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [dev-z.1.1.8](dev-z.1.1.8.md) ✓ · ⧖ 2026-12-19
 - **Blocks:** [dev-z.1.1.9](dev-z.1.1.9.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
@@ -37,7 +37,9 @@ host-contract: Ratchet sase to the landed core, propagate task_dispatch through 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-z.1.1.7--1][1] | Need the phase scope and design file | 4 |
+| read-by | [agent:dev-z.1.1.9][2] | Check documented clean-base check failures | 2 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.1.1.7.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.9/README.md
 
 <!-- sase:referenced-by:end -->

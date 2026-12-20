@@ -2,14 +2,18 @@
 
 [Bead Pages](../README.md) / [dev-z.2.1](dev-z.2.1.md) / dev-z.2.1.7
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.dev-z.2](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.2.md) · **Assignee:** `dev-z.2.1.7` · **Size:** medium
-**Created:** 2026-12-19 16:09:24 EST
+**Created:** 2026-12-19 16:09:24 EST · **Closed:** 2026-12-19 20:33:50 EST
 **Plan:** [202612/bob\_cli\_sase\_blocks.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/bob_cli_sase_blocks.md)
 
 ## Description
 
 transfers: Protect fence bytes from fragment reindentation, link and ID repairs, archive transforms and split candidate selection. Verify real transfers, nested owners, dry-run parity and signed moves.
+
+## Notes
+
+[2026-12-20T01:33:50Z · dev-z.2.1.7] Protected recipe bytes and ownership across move, archive/restore, and split; verified just fmt, focused transfer tests, just docs-check (449 passed, 1 skipped), and full just check (green, including the transfer regressions).
 
 ## Dependencies
 
