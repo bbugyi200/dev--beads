@@ -36,8 +36,10 @@ swarm-launch: Compile task_dispatch calls by contract, preserve authoritative ow
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:dev-z.1.1.9][1] | Understand downstream swarm-launch contract expectations | 1 |
+| read-by | [agent:dev-z.1.1.10][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:dev-z.1.1.9][2] | Understand downstream swarm-launch contract expectations | 1 |
 
-[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.9/README.md
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.10/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.9/README.md
 
 <!-- sase:referenced-by:end -->

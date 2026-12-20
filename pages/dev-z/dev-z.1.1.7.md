@@ -36,10 +36,12 @@ host-contract: Ratchet sase to the landed core, propagate task_dispatch through 
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:dev-z.1.1.7--1][1] | Need the phase scope and design file | 4 |
-| read-by | [agent:dev-z.1.1.9][2] | Check documented clean-base check failures | 2 |
+| read-by | [agent:dev-z.1.1.10][1] | Understand host contract for swarm-launch | 1 |
+| read-by | [agent:dev-z.1.1.7--1][2] | Need the phase scope and design file | 4 |
+| read-by | [agent:dev-z.1.1.9][3] | Check documented clean-base check failures | 2 |
 
-[1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.1.1.7.md
-[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.9/README.md
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.10/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.1.1.7.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.9/README.md
 
 <!-- sase:referenced-by:end -->

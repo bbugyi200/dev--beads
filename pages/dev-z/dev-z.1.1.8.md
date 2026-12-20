@@ -32,10 +32,12 @@ swarm-template: Declare task_dispatch and append optional bead_id in sase-resear
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:dev-z.1.1.8][1] | Need current status, notes, and whether earlier work already closed this phase | 5 |
-| read-by | [agent:dev-z.1.1.9][2] | Check sibling phase notes for interface alignment | 1 |
+| read-by | [agent:dev-z.1.1.10][1] | Understand swarm template output for swarm-launch | 1 |
+| read-by | [agent:dev-z.1.1.8][2] | Need current status, notes, and whether earlier work already closed this phase | 5 |
+| read-by | [agent:dev-z.1.1.9][3] | Check sibling phase notes for interface alignment | 1 |
 
-[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.8/README.md
-[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.9/README.md
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.10/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.8/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.9/README.md
 
 <!-- sase:referenced-by:end -->
