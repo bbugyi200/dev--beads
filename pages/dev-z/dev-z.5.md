@@ -28,7 +28,7 @@ Reference Mac baseline p95s from the paired 0fd86da8 → 59eb46b5 A/B (n=60/lane
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.dev-z.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.5/README.md) | [dev-z.5](dev-z.5.md) | 0 |
+| [bbugyi200.athena.dev-z.5](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.5.md) | [dev-z.5](dev-z.5.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

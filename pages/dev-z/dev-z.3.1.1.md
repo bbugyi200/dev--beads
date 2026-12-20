@@ -36,7 +36,9 @@ sase-bob-contracts-and-schema: Upgrade BobClient CONTRACTS["agents requests"] to
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-z.3.1.1][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:dev-z.3.1.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.3.1.1/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.3.1.land.md
 
 <!-- sase:referenced-by:end -->

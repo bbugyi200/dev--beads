@@ -15,3 +15,9 @@ lsp-completion: Request sase lsp completion on server trigger characters and con
 
 - **Depends on:** [dev-z.5.1.3](dev-z.5.1.3.md) ◐ · ⧖ 2026-12-20
 - **Blocks:** [dev-z.5.1.6](dev-z.5.1.6.md) ◐ · ⧖ 2026-12-20
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-z.5.1.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.5.1.4/README.md) | [dev-z.5.1.4](dev-z.5.1.4.md) | 0 |

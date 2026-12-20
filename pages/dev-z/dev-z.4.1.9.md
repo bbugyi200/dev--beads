@@ -14,3 +14,9 @@ task-card-sase: Add Edit sase block to Task Card Delegate, implement the delegat
 ## Dependencies
 
 - **Depends on:** [dev-z.4.1.2](dev-z.4.1.2.md) ◐ · ⧖ 2026-12-20
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-z.4.1.9](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.4.1.9/README.md) | [dev-z.4.1.9](dev-z.4.1.9.md) | 0 |

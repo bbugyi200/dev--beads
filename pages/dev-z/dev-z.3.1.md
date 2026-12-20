@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/sase_bob_bridge.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/sase_bob_bridge.md
 
@@ -70,10 +70,12 @@ PROPOSAL OUTCOMES: dev-z.3.1.1 #1, .2 #1 and .3 #1 go to existing ready task dev
 | read-by | [agent:dev-z.3.1.1][2] | Need the epic decisions and design | 1 |
 | read-by | [agent:dev-z.3.1.2][3] | Need parent epic scope and decisions | 1 |
 | read-by | [agent:dev-z.3.1.4][4] | Need epic DECISIONS and scope for phase 4 | 1 |
+| read-by | [agent:dev-z.3.1.land][5] | Need the epic scope, children, and linked plan file | 2 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.1p7/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.3.1.1/README.md
 [3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.3.1.2/README.md
 [4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.3.1.4/README.md
+[5]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.3.1.land.md
 
 <!-- sase:referenced-by:end -->

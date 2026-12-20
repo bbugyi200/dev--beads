@@ -14,3 +14,9 @@ snippets-sase: Lift bob-snippets code vetoes only inside direct-child sase paylo
 ## Dependencies
 
 - **Depends on:** [dev-z.4.1.7](dev-z.4.1.7.md) ◐ · ⧖ 2026-12-20
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-z.4.1.10](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.4.1.10/README.md) | [dev-z.4.1.10](dev-z.4.1.10.md) | 0 |

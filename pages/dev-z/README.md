@@ -40,126 +40,6 @@ Retire #agent_plan and #agent_research in favor of plain #agent plus a reusable 
 | [dev-z.5](dev-z.5.md) | Bob Mac Capture resident sase lsp, preload/diff UX, and sase-scope Snipstop | ◐ in_progress | xlarge | 2026-12-19 | 1 | 0 |
 | [dev-z.6](dev-z.6.md) | Dry-run vault migration and hard retirement of #agent\_plan and #agent\_research | ◐ in_progress | large | 2026-12-19 | 1 | 0 |
 
-## Lineage
-
-```mermaid
-flowchart TD
-    n0["dev-z: Migrate Bob tasks from #agent_* tags to task-owned sase blocks [in_progress]"]
-    n1["dev-z.1: SASE core language, LSP context, static analyzer, and task_dispatch compilation [closed]"]
-    n2["dev-z.1.1: Compile task-owned SASE blocks into bead-bound launches [closed]"]
-    n3["dev-z.1.1.1: Add bead-aware Jinja assistance to the Rust editor [closed]"]
-    n4["dev-z.1.1.10: Connect declared swarms to task preflight and launch [closed]"]
-    n5["dev-z.1.1.11: Fix block-scan, block-analysis and host-compile gaps left by the task block dispatch epic [closed]"]
-    n6["dev-z.1.1.11.1: Fix block scan payloads, call validation and override diagnostics in sase-core [closed]"]
-    n7["dev-z.1.1.11.2: Re-pin sase to the fixed core and validate task_dispatch through it [closed]"]
-    n8["dev-z.1.1.11.3: Align bead-work block compilation with the analyzer and lock rendered controls [closed]"]
-    n9["dev-z.1.1.2: Validate and retain task_dispatch in Rust [closed]"]
-    n10["dev-z.1.1.3: Scan executable block syntax and preserve source ranges [closed]"]
-    n11["dev-z.1.1.4: Resolve block semantics and publish analyze_sase_block [closed]"]
-    n12["dev-z.1.1.5: Isolate block scope and project catalogs per LSP document [closed]"]
-    n13["dev-z.1.1.6: Keep fenced separators inert throughout bead launch [closed]"]
-    n14["dev-z.1.1.7: Pin landed core and carry dispatch metadata into the host [closed]"]
-    n15["dev-z.1.1.8: Render bead-bound research identities and delivery in the template [closed]"]
-    n16["dev-z.1.1.9: Compile single-worker blocks and expose the Python analysis API [closed]"]
-    n17["dev-z.2: Bob CLI container fence scanner, Zone 3 SaseBlock anatomy, requests v2, write guard, capture rev 52, and glossary [closed]"]
-    n18["dev-z.2.1: Give Bob tasks one reusable SASE block and protect it across reads and writes [closed]"]
-    n19["dev-z.2.1.1: Scan physical Markdown lines and assign fence ownership [closed]"]
-    n20["dev-z.2.1.10: Plan capture writes and return the original target for editing [closed]"]
-    n21["dev-z.2.1.11: Publish capture grammar 52 and test the client contract [closed]"]
-    n22["dev-z.2.1.12: Coordinate Bob CLI memory publication and verify the result [closed]"]
-    n23["dev-z.2.1.2: Give task readers the same view of literal content [closed]"]
-    n24["dev-z.2.1.3: Protect task recipes during signed Markdown writes [closed]"]
-    n25["dev-z.2.1.4: Version agent requests and bind claims to the exact recipe [closed]"]
-    n26["dev-z.2.1.5: Register the SASE block as a single child in the third writer zone [closed]"]
-    n27["dev-z.2.1.6: Write bare fences and normalize them safely in tidy [closed]"]
-    n28["dev-z.2.1.7: Keep recipes on the right task during move, archive and split [closed]"]
-    n29["dev-z.2.1.8: Resolve recipe ownership before copying merge payloads [closed]"]
-    n30["dev-z.2.1.9: Isolate raw capture payloads before parsing Bob markers [closed]"]
-    n31["dev-z.3: sase-bob reader, static +project/exposure checks, $(...) policy, and dual-read rollout [closed]"]
-    n32["dev-z.3.1: sase-bob sase_block reader, static exposure checks, $(...) gate, and dual-read rollout [closed]"]
-    n33["dev-z.3.1.1: Upgrade BobClient v2 requests, SaseBlock models, bob bead fields, and analyzer adapter [closed]"]
-    n34["dev-z.3.1.2: Add sase_block static analysis, +project override, dynamic stores, and exposure checks [closed]"]
-    n35["dev-z.3.1.3: Persist sase_block on beads, gate $(...) confirmation, and verify digests at launch [closed]"]
-    n36["dev-z.3.1.4: Add real-binary E2E and privacy proofs for sase_block dispatch and update docs [closed]"]
-    n37["dev-z.4: Obsidian bob-sase LSP plugin, #agent capsule mark, bob-snippets sase scope, and chezmoi config [in_progress]"]
-    n38["dev-z.5: Bob Mac Capture resident sase lsp, preload/diff UX, and sase-scope Snipstop [in_progress]"]
-    n39["dev-z.6: Dry-run vault migration and hard retirement of #agent_plan and #agent_research [in_progress]"]
-    n0 --> n1
-    n1 --> n2
-    n2 --> n3
-    n2 --> n4
-    n2 --> n5
-    n5 --> n6
-    n5 --> n7
-    n5 --> n8
-    n2 --> n9
-    n2 --> n10
-    n2 --> n11
-    n2 --> n12
-    n2 --> n13
-    n2 --> n14
-    n2 --> n15
-    n2 --> n16
-    n0 --> n17
-    n17 --> n18
-    n18 --> n19
-    n18 --> n20
-    n18 --> n21
-    n18 --> n22
-    n18 --> n23
-    n18 --> n24
-    n18 --> n25
-    n18 --> n26
-    n18 --> n27
-    n18 --> n28
-    n18 --> n29
-    n18 --> n30
-    n0 --> n31
-    n31 --> n32
-    n32 --> n33
-    n32 --> n34
-    n32 --> n35
-    n32 --> n36
-    n0 --> n37
-    n0 --> n38
-    n0 --> n39
-    n1 -.-> n31
-    n3 -.-> n12
-    n6 -.-> n7
-    n7 -.-> n8
-    n9 -.-> n10
-    n10 -.-> n11
-    n11 -.-> n12
-    n12 -.-> n14
-    n13 -.-> n14
-    n14 -.-> n15
-    n14 -.-> n16
-    n15 -.-> n4
-    n16 -.-> n4
-    n17 -.-> n31
-    n19 -.-> n23
-    n20 -.-> n21
-    n21 -.-> n22
-    n23 -.-> n24
-    n23 -.-> n25
-    n24 -.-> n26
-    n25 -.-> n26
-    n26 -.-> n27
-    n26 -.-> n30
-    n27 -.-> n20
-    n27 -.-> n28
-    n28 -.-> n29
-    n29 -.-> n20
-    n30 -.-> n20
-    n31 -.-> n37
-    n31 -.-> n38
-    n33 -.-> n34
-    n34 -.-> n35
-    n35 -.-> n36
-    n37 -.-> n39
-    n38 -.-> n39
-```
-
 ## Agents
 
 | Agent | Bead | Commits |
@@ -200,10 +80,22 @@ flowchart TD
 | [bbugyi200.athena.dev-z.3.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.3.1.3/README.md) | [dev-z.3.1.3](dev-z.3.1.3.md) | 0 |
 | [bbugyi200.athena.dev-z.3.1.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.3.1.4/README.md) | [dev-z.3.1.4](dev-z.3.1.4.md) | 0 |
 | [bbugyi200.athena.dev-z.3.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.3.1.land/README.md) | [dev-z.3.1](dev-z.3.1.md) | 1 |
-| [bbugyi200.athena.dev-z.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.4/README.md) | [dev-z.4](dev-z.4.md) | 0 |
-| [bbugyi200.athena.dev-z.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.5/README.md) | [dev-z.5](dev-z.5.md) | 0 |
-| [bbugyi200.athena.dev-z.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6/README.md) | [dev-z.6](dev-z.6.md) | 0 |
-| [bbugyi200.athena.dev-z.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.land/README.md) | [dev-z](README.md) | 0 |
+| [bbugyi200.athena.dev-z.4](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.md) | [dev-z.4](dev-z.4.md) | 0 |
+| [bbugyi200.athena.dev-z.4.1.1](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.1.md) | [dev-z.4.1.1](dev-z.4.1.1.md) | 0 |
+| [bbugyi200.athena.dev-z.4.1.10](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.4.1.10/README.md) | [dev-z.4.1.10](dev-z.4.1.10.md) | 0 |
+| [bbugyi200.athena.dev-z.4.1.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.4.1.2/README.md) | [dev-z.4.1.2](dev-z.4.1.2.md) | 0 |
+| [bbugyi200.athena.dev-z.4.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.4.1.3/README.md) | [dev-z.4.1.3](dev-z.4.1.3.md) | 0 |
+| [bbugyi200.athena.dev-z.4.1.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.4.1.4/README.md) | [dev-z.4.1.4](dev-z.4.1.4.md) | 0 |
+| [bbugyi200.athena.dev-z.4.1.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.4.1.5/README.md) | [dev-z.4.1.5](dev-z.4.1.5.md) | 0 |
+| [bbugyi200.athena.dev-z.4.1.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.4.1.6/README.md) | [dev-z.4.1.6](dev-z.4.1.6.md) | 0 |
+| [bbugyi200.athena.dev-z.4.1.7](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.4.1.7/README.md) | [dev-z.4.1.7](dev-z.4.1.7.md) | 0 |
+| [bbugyi200.athena.dev-z.4.1.8](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.4.1.8/README.md) | [dev-z.4.1.8](dev-z.4.1.8.md) | 0 |
+| [bbugyi200.athena.dev-z.4.1.9](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.4.1.9/README.md) | [dev-z.4.1.9](dev-z.4.1.9.md) | 0 |
+| [bbugyi200.athena.dev-z.4.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.4.1.land/README.md) | [dev-z.4.1](dev-z.4.1.md) | 0 |
+| [bbugyi200.athena.dev-z.5](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.5.md) | [dev-z.5](dev-z.5.md) | 0 |
+| [bbugyi200.athena.dev-z.5.1.1](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.5.1.1.md) | [dev-z.5.1.1](dev-z.5.1.1.md) | 0 |
+
+… and 9 more agents
 
 ## Commits
 

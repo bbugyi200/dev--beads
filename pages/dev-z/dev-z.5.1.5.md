@@ -15,3 +15,9 @@ preload-diff: Show a resolved @route+id target's existing highlighted sase block
 
 - **Depends on:** [dev-z.5.1.3](dev-z.5.1.3.md) ◐ · ⧖ 2026-12-20
 - **Blocks:** [dev-z.5.1.7](dev-z.5.1.7.md) ◐ · ⧖ 2026-12-20
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-z.5.1.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.5.1.5/README.md) | [dev-z.5.1.5](dev-z.5.1.5.md) | 0 |

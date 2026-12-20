@@ -35,7 +35,9 @@ sase-bob-draft-gate-and-admission: Add dispatch ledger v10 columns (sase_block_d
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-z.3.1.3][1] | Confirm phase scope, decisions, and recorded follow-up before closure | 3 |
+| read-by | [agent:dev-z.3.1.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.3.1.3/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.3.1.land.md
 
 <!-- sase:referenced-by:end -->

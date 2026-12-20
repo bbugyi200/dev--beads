@@ -15,3 +15,9 @@ snippets-sase: Load a cached snipstop export --scope sase snapshot, lift the cod
 
 - **Depends on:** [dev-z.5.1.4](dev-z.5.1.4.md) ◐ · ⧖ 2026-12-20
 - **Blocks:** [dev-z.5.1.7](dev-z.5.1.7.md) ◐ · ⧖ 2026-12-20
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-z.5.1.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.5.1.6/README.md) | [dev-z.5.1.6](dev-z.5.1.6.md) | 0 |

@@ -14,3 +14,9 @@ agent-mark: Extend bob-task-tag-marks so an exact #agent on a task line renders 
 ## Dependencies
 
 - **Depends on:** [dev-z.4.1.3](dev-z.4.1.3.md) ◐ · ⧖ 2026-12-20
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-z.4.1.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.4.1.4/README.md) | [dev-z.4.1.4](dev-z.4.1.4.md) | 0 |

@@ -13,5 +13,11 @@ sase-client: Create the bob-sase plugin (fragments build, docs page, settings, m
 
 ## Dependencies
 
-- **Depends on:** [dev-z.4.1.1](dev-z.4.1.1.md) ◐ · ⧖ 2026-12-20
+- **Depends on:** [dev-z.4.1.1](dev-z.4.1.1.md) ✓ · ⧖ 2026-12-20
 - **Blocks:** [dev-z.4.1.6](dev-z.4.1.6.md) ◐ · ⧖ 2026-12-20
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-z.4.1.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.4.1.5/README.md) | [dev-z.4.1.5](dev-z.4.1.5.md) | 0 |

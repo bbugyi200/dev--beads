@@ -15,3 +15,9 @@ guide-acceptance: Write the SASE recipes guide page and nav entry, reconcile key
 
 - **Depends on:** [dev-z.5.1.5](dev-z.5.1.5.md) ◐ · ⧖ 2026-12-20
 - **Depends on:** [dev-z.5.1.6](dev-z.5.1.6.md) ◐ · ⧖ 2026-12-20
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-z.5.1.7](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.5.1.7/README.md) | [dev-z.5.1.7](dev-z.5.1.7.md) | 0 |

@@ -13,5 +13,11 @@ zone3-twins: Refresh the task_reqs layout.json and writes.json mirrors and add Z
 
 ## Dependencies
 
-- **Depends on:** [dev-z.4.1.1](dev-z.4.1.1.md) ◐ · ⧖ 2026-12-20
+- **Depends on:** [dev-z.4.1.1](dev-z.4.1.1.md) ✓ · ⧖ 2026-12-20
 - **Blocks:** [dev-z.4.1.9](dev-z.4.1.9.md) ◐ · ⧖ 2026-12-20
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-z.4.1.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.4.1.2/README.md) | [dev-z.4.1.2](dev-z.4.1.2.md) | 0 |
