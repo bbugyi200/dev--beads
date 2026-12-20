@@ -13,7 +13,7 @@ sase-card: Render Reading View and unfocused Live Preview sase blocks as the inl
 
 ## Dependencies
 
-- **Depends on:** [dev-z.4.1.7](dev-z.4.1.7.md) ◐ · ⧖ 2026-12-20
+- **Depends on:** [dev-z.4.1.7](dev-z.4.1.7.md) ✓ · ⧖ 2026-12-20
 
 ## Agents
 

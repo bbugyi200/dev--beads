@@ -39,7 +39,7 @@ Live Bob SASE remains disabled and vault Git still tracks its three files, as re
 ## Dependencies
 
 - **Depends on:** [dev-z.4.1.5](dev-z.4.1.5.md) ✓ · ⧖ 2026-12-20
-- **Blocks:** [dev-z.4.1.7](dev-z.4.1.7.md) ◐ · ⧖ 2026-12-20
+- **Blocks:** [dev-z.4.1.7](dev-z.4.1.7.md) ✓ · ⧖ 2026-12-20
 
 ## Agents
 
