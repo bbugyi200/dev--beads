@@ -13,7 +13,7 @@ transfers: Protect fence bytes from fragment reindentation, link and ID repairs,
 
 ## Dependencies
 
-- **Depends on:** [dev-z.2.1.6](dev-z.2.1.6.md) ◐ · ⧖ 2026-12-19
+- **Depends on:** [dev-z.2.1.6](dev-z.2.1.6.md) ✓ · ⧖ 2026-12-19
 - **Blocks:** [dev-z.2.1.8](dev-z.2.1.8.md) ◐ · ⧖ 2026-12-19
 
 ## Agents

@@ -63,7 +63,7 @@ flowchart TD
     n20["dev-z.2.1.3: Protect task recipes during signed Markdown writes [closed]"]
     n21["dev-z.2.1.4: Version agent requests and bind claims to the exact recipe [closed]"]
     n22["dev-z.2.1.5: Register the SASE block as a single child in the third writer zone [closed]"]
-    n23["dev-z.2.1.6: Write bare fences and normalize them safely in tidy [in_progress]"]
+    n23["dev-z.2.1.6: Write bare fences and normalize them safely in tidy [closed]"]
     n24["dev-z.2.1.7: Keep recipes on the right task during move, archive and split [in_progress]"]
     n25["dev-z.2.1.8: Resolve recipe ownership before copying merge payloads [in_progress]"]
     n26["dev-z.2.1.9: Isolate raw capture payloads before parsing Bob markers [in_progress]"]
