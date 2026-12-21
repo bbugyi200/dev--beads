@@ -19,10 +19,22 @@ harvest-links: before every evidence write (dispatch harvest, the #bob macro pos
 
 - **Depends on:** [dev-1f.1](dev-1f.1.md) ✓ · ⧖ 2026-12-21
 - **Depends on:** [dev-1f.2](dev-1f.2.md) ✓ · ⧖ 2026-12-21
-- **Blocks:** [dev-1f.4](dev-1f.4.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [dev-1f.4](dev-1f.4.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-1f.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1f.3/README.md) | [dev-1f.3](dev-1f.3.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-1f.3][1] | check phase notes for prior work | 2 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1f.3/README.md
+
+<!-- sase:referenced-by:end -->
