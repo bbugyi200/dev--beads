@@ -13,7 +13,7 @@ live: render marks in Live Preview after prose links and ledger rows, wire click
 
 ## Dependencies
 
-- **Depends on:** [dev-1d.1.1](dev-1d.1.1.md) ◐ · ⧖ 2026-12-21
+- **Depends on:** [dev-1d.1.1](dev-1d.1.1.md) ✓ · ⧖ 2026-12-21
 - **Blocks:** [dev-1d.1.3](dev-1d.1.3.md) ◐ · ⧖ 2026-12-21
 
 ## Agents
