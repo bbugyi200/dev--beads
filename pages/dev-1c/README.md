@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / dev-1c
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
-**Created:** 2026-12-21 12:43:36 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.dev-1c.final` · **Size:** large
+**Created:** 2026-12-21 12:43:36 EST · **Closed:** 2026-12-21 13:24:50 EST
 
 ## Description
 
@@ -47,6 +47,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 [image-1.png](https://raw.githubusercontent.com/bbugyi200/dev--attachments/main/files/objects/sha256/10/10af79b19549cdbb07443208ddb907c40806f51cd2203cb6500093d5742fdf75.png)
 
+[2026-12-21T18:24:50Z · research.dev-1c.final] Consolidated research registered as research:202612/agent_evidence_link_resolution/agent_evidence_link_resolution.md (file:explicit:8455c6daa879d6d50ad383ba). Verdict: build, re-scoped to host-side resolution at harvest with pinned links stored in agent notes.
+
 ## Attachments
 
 - 🌐 [image-1.png](https://raw.githubusercontent.com/bbugyi200/dev--attachments/main/files/objects/sha256/10/10af79b19549cdbb07443208ddb907c40806f51cd2203cb6500093d5742fdf75.png) · image/png · 2880×1740 · 303.042 KiB
@@ -56,5 +58,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["dev-1c: Add support to bob-sase plugin for auto-rendering links to sidecar repos! [open]"]
+    n0["dev-1c: Add support to bob-sase plugin for auto-rendering links to sidecar repos! [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.research.dev-1c.final](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.dev-1c.final/README.md) | [dev-1c](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| dev--research | [`dev--research@5ac5656`](https://github.com/bbugyi200/dev--research/commit/5ac56565eaafd99cfdafca01beb2ef2e5e2d96f6) | docs(research): consolidate agent evidence link resolution study | [dev-1c](README.md) | 2026-12-21 13:25:18 EST |
