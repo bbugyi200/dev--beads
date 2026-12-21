@@ -20,7 +20,7 @@ retire-capture: Teach both replacements across capture and config, update Rust c
 ## Dependencies
 
 - **Depends on:** [dev-z.6.1.4](dev-z.6.1.4.md) ✓ · ⧖ 2026-12-21
-- **Blocks:** [dev-z.6.1.7](dev-z.6.1.7.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [dev-z.6.1.7](dev-z.6.1.7.md) ✓ · ⧖ 2026-12-21
 - **Blocks:** [dev-z.6.1.9](dev-z.6.1.9.md) ◐ · ⧖ 2026-12-21
 
 ## Agents
@@ -28,3 +28,15 @@ retire-capture: Teach both replacements across capture and config, update Rust c
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-z.6.1.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.5/README.md) | [dev-z.6.1.5](dev-z.6.1.5.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-z.6.1.5][1] | Need the phase scope, design file, and prior notes before completing this phase | 2 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.5/README.md
+
+<!-- sase:referenced-by:end -->
