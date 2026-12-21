@@ -11,13 +11,19 @@
 
 snippets-sase: Load a cached snipstop export --scope sase snapshot, lift the code and span vetoes only inside sase payload spans, expand single-line entries on %sase: tails and multiline entries inside fences with structural re-indent, bind #{project} through sase lsp or keep it quarantined, and yield Tab to an open sase menu.
 
+## Notes
+
+[2026-12-21T02:05:27Z · dev-z.5.1.6] PROPOSED FOLLOW-UP: Record installed-build snippet signposts — after Bryan installs this build, run Scripts/capture-perf-report --last 1h --format json snippet-tab snippet-paint and save the Mac measurements; the scratch build is not installed.
+
+[2026-12-21T02:05:30Z · dev-z.5.1.6] PROPOSED FOLLOW-UP: Bring the pre-existing docs budgets within the gate — just docs-check remains at 6043/6000 for capture-panel (same 6181-word source as HEAD) and 10737/8000 for untouched docs/develop/plugins/plugin-apis.md.
+
 ## Dependencies
 
-- **Depends on:** [dev-z.5.1.4](dev-z.5.1.4.md) ◐ · ⧖ 2026-12-20
+- **Depends on:** [dev-z.5.1.4](dev-z.5.1.4.md) ✓ · ⧖ 2026-12-20
 - **Blocks:** [dev-z.5.1.7](dev-z.5.1.7.md) ◐ · ⧖ 2026-12-20
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.dev-z.5.1.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.5.1.6/README.md) | [dev-z.5.1.6](dev-z.5.1.6.md) | 0 |
+| [bbugyi200.athena.dev-z.5.1.6](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.5.1.6.md) | [dev-z.5.1.6](dev-z.5.1.6.md) | 0 |
