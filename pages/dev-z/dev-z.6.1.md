@@ -1,0 +1,12 @@
+# Bead: dev-z.6.1 — Migrate open Bob delegations and retire the two legacy agent tags
+
+[Bead Pages](../README.md) / [dev-z.6](dev-z.6.md) / dev-z.6.1
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.dev-z.6](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.6.md) · **Assignee:** `dev-z.6.1.land`
+**Created:** 2026-12-21 07:31:51 EST
+**Plan:** [202612/retire\_bob\_agent\_tags.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/retire_bob_agent_tags.md)
+
+## Description
+
+Review and apply the exact vault conversion without relaunching history. Accept only #agent for new requests, teach the recipe replacements for #agent_plan and #agent_research, and verify declarative dispatch end to end.
