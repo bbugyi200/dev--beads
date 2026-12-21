@@ -26,3 +26,15 @@ resolve-cli: add `sase artifact resolve -p <project> -j -- <item>...`, which tur
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-1f.1](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1f.1/README.md) | [dev-1f.1](dev-1f.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-1f.1][1] | Need notes, remaining work, and design file path | 5 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1f.1/README.md
+
+<!-- sase:referenced-by:end -->

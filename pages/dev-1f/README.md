@@ -28,7 +28,7 @@ Every SASE reference or commit in an agent note's Evidence list that the dispatc
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [dev-1f.1](dev-1f.1.md) | Read-only \`sase artifact resolve\` batch command (sase) | ✓ closed | medium | 2026-12-21 | 1 | 0 |
-| [dev-1f.2](dev-1f.2.md) | Renderer-owned evidence links in agent notes (bob-cli) | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
+| [dev-1f.2](dev-1f.2.md) | Renderer-owned evidence links in agent notes (bob-cli) | ✓ closed | medium | 2026-12-21 | 1 | 0 |
 | [dev-1f.3](dev-1f.3.md) | Enrich evidence at harvest and record time (sase-bob) | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
 | [dev-1f.4](dev-1f.4.md) | sase bob evidence relink for backfill and repair (sase-bob) | ◐ in_progress | small | 2026-12-21 | 1 | 0 |
 | [dev-1f.5](dev-1f.5.md) | Install gate, research links, and Bryan's check list (dev + docs) | ◐ in_progress | small | 2026-12-21 | 1 | 0 |
@@ -39,7 +39,7 @@ Every SASE reference or commit in an agent note's Evidence list that the dispatc
 flowchart TD
     n0["dev-1f: Host-resolved links for agent evidence in Bob notes (v1) [in_progress]"]
     n1["dev-1f.1: Read-only `sase artifact resolve` batch command (sase) [closed]"]
-    n2["dev-1f.2: Renderer-owned evidence links in agent notes (bob-cli) [in_progress]"]
+    n2["dev-1f.2: Renderer-owned evidence links in agent notes (bob-cli) [closed]"]
     n3["dev-1f.3: Enrich evidence at harvest and record time (sase-bob) [in_progress]"]
     n4["dev-1f.4: sase bob evidence relink for backfill and repair (sase-bob) [in_progress]"]
     n5["dev-1f.5: Install gate, research links, and Bryan's check list (dev + docs) [in_progress]"]

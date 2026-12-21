@@ -14,7 +14,7 @@ harvest-links: before every evidence write (dispatch harvest, the #bob macro pos
 ## Dependencies
 
 - **Depends on:** [dev-1f.1](dev-1f.1.md) ✓ · ⧖ 2026-12-21
-- **Depends on:** [dev-1f.2](dev-1f.2.md) ◐ · ⧖ 2026-12-21
+- **Depends on:** [dev-1f.2](dev-1f.2.md) ✓ · ⧖ 2026-12-21
 - **Blocks:** [dev-1f.4](dev-1f.4.md) ◐ · ⧖ 2026-12-21
 
 ## Agents
