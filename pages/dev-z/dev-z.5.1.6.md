@@ -39,6 +39,7 @@ snippets-sase: Load a cached snipstop export --scope sase snapshot, lift the cod
 | read-by | [agent:dev-z.5.1.6--5][1] | Re-read phase scope and preserve its existing proposed follow-ups before closing | 1 |
 | read-by | [agent:dev-z.5.1.6--6][1] | Re-read assigned phase before retaining its follow-ups and closing it | 1 |
 | read-by | [agent:dev-z.5.1.6--7][1] | Verify phase follow-up notes remain unchanged while final exact-SHA CI runs | 2 |
+| read-by | [agent:dev-z.5.1.6--8][1] | Re-read the assigned phase and compare its existing proposed follow-ups before closure | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.5.1.6.md
 
