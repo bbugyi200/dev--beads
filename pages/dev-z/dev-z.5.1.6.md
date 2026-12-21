@@ -27,3 +27,15 @@ snippets-sase: Load a cached snipstop export --scope sase snapshot, lift the cod
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-z.5.1.6](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.5.1.6.md) | [dev-z.5.1.6](dev-z.5.1.6.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-z.5.1.6--2][1] | Review the phase status and preserve all existing follow-up notes while repairing verification | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.5.1.6.md
+
+<!-- sase:referenced-by:end -->
