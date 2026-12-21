@@ -22,7 +22,7 @@ lsp-completion: Request sase lsp completion on server trigger characters and con
 ## Dependencies
 
 - **Depends on:** [dev-z.5.1.3](dev-z.5.1.3.md) ✓ · ⧖ 2026-12-20
-- **Blocks:** [dev-z.5.1.6](dev-z.5.1.6.md) ◐ · ⧖ 2026-12-20
+- **Blocks:** [dev-z.5.1.6](dev-z.5.1.6.md) ✓ · ⧖ 2026-12-20
 
 ## Agents
 

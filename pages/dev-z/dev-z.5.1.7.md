@@ -11,10 +11,14 @@
 
 guide-acceptance: Write the SASE recipes guide page and nav entry, reconcile keyboard, previews, settings, protocol, diagnostics and architecture docs across all phases, and run the final reference-Mac latency A/B from base 44d257aa covering bob lanes, the sase lsp lane, and zero overhead on payload-free drafts.
 
+## Notes
+
+[2026-12-21T08:40:35Z · dev-z.5.1.7] PROPOSED FOLLOW-UP: Finish phase landing evidence — the guide and navigation are added in the opened Capture repo and docs-test passes, but docs-check currently fails on existing word-budget lint errors (plugin-apis.md 10,737/8,000 and capture-panel.md 6,053/6,000); the required reference-Mac latency A/B and exact-SHA macOS CI remain unverified, so this phase is not closable yet.
+
 ## Dependencies
 
 - **Depends on:** [dev-z.5.1.5](dev-z.5.1.5.md) ✓ · ⧖ 2026-12-20
-- **Depends on:** [dev-z.5.1.6](dev-z.5.1.6.md) ◐ · ⧖ 2026-12-20
+- **Depends on:** [dev-z.5.1.6](dev-z.5.1.6.md) ✓ · ⧖ 2026-12-20
 
 ## Agents
 
