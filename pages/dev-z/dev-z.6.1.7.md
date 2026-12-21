@@ -18,7 +18,7 @@ tag-config: Update chezmoi's capture.tags and comments, check the resulting cata
 ## Dependencies
 
 - **Depends on:** [dev-z.6.1.5](dev-z.6.1.5.md) ✓ · ⧖ 2026-12-21
-- **Blocks:** [dev-z.6.1.8](dev-z.6.1.8.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [dev-z.6.1.8](dev-z.6.1.8.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 
@@ -31,3 +31,15 @@ tag-config: Update chezmoi's capture.tags and comments, check the resulting cata
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | chezmoi | [`chezmoi@0c9bd31`](https://github.com/bbugyi200/dotfiles/commit/0c9bd315d71cb8635cdc067dd55aa178466a5e86) | feat(bob): drop retired agent\_plan and agent\_research capture tags | [dev-z.6.1.7](dev-z.6.1.7.md) | 2026-12-21 13:19:00 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-z.6.1.7][1] | Need the phase scope and design file | 5 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.7/README.md
+
+<!-- sase:referenced-by:end -->

@@ -87,7 +87,7 @@ Retire #agent_plan and #agent_research in favor of plain #agent plus a reusable 
 | [bbugyi200.athena.dev-z.6.1.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.6/README.md) | [dev-z.6.1.6](dev-z.6.1.6.md) | 0 |
 | [bbugyi200.athena.dev-z.6.1.7](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.7/README.md) | [dev-z.6.1.7](dev-z.6.1.7.md) | 1 |
 | [bbugyi200.athena.dev-z.6.1.8](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.8/README.md) | [dev-z.6.1.8](dev-z.6.1.8.md) | 0 |
-| [bbugyi200.athena.dev-z.6.1.9](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.9/README.md) | [dev-z.6.1.9](dev-z.6.1.9.md) | 0 |
+| [bbugyi200.athena.dev-z.6.1.9](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.6.1.9.md) | [dev-z.6.1.9](dev-z.6.1.9.md) | 0 |
 | [bbugyi200.athena.dev-z.6.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.land/README.md) | [dev-z.6.1](dev-z.6.1.md) | 0 |
 | [bbugyi200.athena.dev-z.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.land/README.md) | [dev-z](README.md) | 0 |
 

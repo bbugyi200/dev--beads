@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/retire_bob_agent_tags.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 5 automatic references — see [Referenced By](#referenced-by)._
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/retire_bob_agent_tags.md
 
@@ -42,11 +42,13 @@ Review and apply the exact vault conversion without relaunching history. Accept 
 | read-by | [agent:dev-z.6.1.4][3] | Need DECISIONS field and notes from parent epic | 3 |
 | read-by | [agent:dev-z.6.1.5][4] | Need the parent epic's final decisions before implementing this phase | 1 |
 | read-by | [agent:dev-z.6.1.6][5] | need epic decisions and scope | 1 |
+| read-by | [agent:dev-z.6.1.7][6] | Need parent epic DECISIONS and phase design | 2 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.2/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.3/README.md
 [3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.4/README.md
 [4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.5/README.md
 [5]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.6/README.md
+[6]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.7/README.md
 
 <!-- sase:referenced-by:end -->

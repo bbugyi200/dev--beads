@@ -36,7 +36,9 @@ retire-capture: Teach both replacements across capture and config, update Rust c
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-z.6.1.5][1] | Need the phase scope, design file, and prior notes before completing this phase | 2 |
+| read-by | [agent:dev-z.6.1.7][2] | Need what retire-capture already changed so tag-config does not redo it | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.5/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.7/README.md
 
 <!-- sase:referenced-by:end -->

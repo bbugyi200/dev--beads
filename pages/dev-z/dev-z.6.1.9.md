@@ -11,6 +11,10 @@
 
 mac-capture: Update the current Mac task-tag examples and add coverage from the new Bob responses while keeping the app a thin client. Verify macOS CI.
 
+## Notes
+
+[2026-12-21T18:47:47Z · dev-z.6.1.9] PROPOSED FOLLOW-UP: bob-cli docs-check lint fails on master ba5652bd — docs/reference/plugins/bob-navigation-hotkeys.md is 9103 words over the 6000-word reference/ cap (plugin-apis.md is a 10737-word develop/ warning). Reproduced with BOB_CLI_DIR at opened bob-cli and this Mac Capture tree; the lint errors are bob-cli pages, not docs/task-tags.md. Mac Capture docs-check cannot go green until bob-cli trims those pages.
+
 ## Dependencies
 
 - **Blocks:** [dev-z.6.1.10](dev-z.6.1.10.md) ◐ · ⧖ 2026-12-21
@@ -20,4 +24,4 @@ mac-capture: Update the current Mac task-tag examples and add coverage from the 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.dev-z.6.1.9](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.9/README.md) | [dev-z.6.1.9](dev-z.6.1.9.md) | 0 |
+| [bbugyi200.athena.dev-z.6.1.9](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.6.1.9.md) | [dev-z.6.1.9](dev-z.6.1.9.md) | 0 |
