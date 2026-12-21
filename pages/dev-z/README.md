@@ -76,7 +76,7 @@ Retire #agent_plan and #agent_research in favor of plain #agent plus a reusable 
 | [bbugyi200.athena.dev-z.5.1.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.5.1.5/README.md) | [dev-z.5.1.5](dev-z.5.1.5.md) | 0 |
 | [bbugyi200.athena.dev-z.5.1.6](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.5.1.6.md) | [dev-z.5.1.6](dev-z.5.1.6.md) | 0 |
 | [bbugyi200.athena.dev-z.5.1.7](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.5.1.7.md) | [dev-z.5.1.7](dev-z.5.1.7.md) | 0 |
-| [bbugyi200.athena.dev-z.5.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.5.1.land.md) | [dev-z.5.1](dev-z.5.1.md) | 0 |
+| [bbugyi200.athena.dev-z.5.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.5.1.land.md) | [dev-z.5.1](dev-z.5.1.md) | 1 |
 | [bbugyi200.athena.dev-z.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6/README.md) | [dev-z.6](dev-z.6.md) | 0 |
 | [bbugyi200.athena.dev-z.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.land/README.md) | [dev-z](README.md) | 0 |
 
@@ -88,6 +88,7 @@ Retire #agent_plan and #agent_research in favor of plain #agent plus a reusable 
 | dev--plans | [`dev--plans@15e1516`](https://github.com/bbugyi200/dev--plans/commit/15e15164857836199ceaf3046ee86671ece24569) | docs(plans): mark bob-cli SASE block epic and landing-fixes done | [dev-z.2.1](dev-z.2.1.md) | 2026-12-20 06:41:51 EST |
 | dev--plans | [`dev--plans@5dd8cda`](https://github.com/bbugyi200/dev--plans/commit/5dd8cdaed0677009683e443e4057dab0c0891251) | docs(plans): mark the sase-bob bridge epic and its landing tale done | [dev-z.3.1](dev-z.3.1.md) | 2026-12-20 14:08:06 EST |
 | dev--plans | [`dev--plans@4b179b3`](https://github.com/bbugyi200/dev--plans/commit/4b179b363ba32a8d41650684036bfa3f91a10809) | chore(plans): mark obsidian\_sase\_surfaces and dev\_z41\_landing done (dev-z.4.1) | [dev-z.4.1](dev-z.4.1.md) | 2026-12-21 05:43:00 EST |
+| dev--plans | [`dev--plans@b33726e`](https://github.com/bbugyi200/dev--plans/commit/b33726e66205e95e4450ff446a1fe24df0406721) | chore(plans): mark mac\_capture\_sase\_blocks done (dev-z.5.1) | [dev-z.5.1](dev-z.5.1.md) | 2026-12-21 07:20:09 EST |
 
 <!-- sase:referenced-by:start -->
 
