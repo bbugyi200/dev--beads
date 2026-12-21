@@ -27,3 +27,15 @@ declarative-swarms: Remove work_research.py's legacy launch path, keep shared sw
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-z.6.1.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.6/README.md) | [dev-z.6.1.6](dev-z.6.1.6.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-z.6.1.6][1] | check landed work and notes | 3 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.6/README.md
+
+<!-- sase:referenced-by:end -->

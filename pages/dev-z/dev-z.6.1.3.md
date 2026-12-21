@@ -18,7 +18,7 @@ retire-intake: Remove live legacy mode selection from sase-bob, keep recipe mode
 ## Dependencies
 
 - **Depends on:** [dev-z.6.1.2](dev-z.6.1.2.md) ✓ · ⧖ 2026-12-21
-- **Blocks:** [dev-z.6.1.4](dev-z.6.1.4.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [dev-z.6.1.4](dev-z.6.1.4.md) ✓ · ⧖ 2026-12-21
 - **Blocks:** [dev-z.6.1.6](dev-z.6.1.6.md) ✓ · ⧖ 2026-12-21
 
 ## Agents

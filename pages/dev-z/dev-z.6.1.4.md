@@ -2,14 +2,18 @@
 
 [Bead Pages](../README.md) / [dev-z.6.1](dev-z.6.1.md) / dev-z.6.1.4
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.dev-z.6](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.6.md) · **Assignee:** `dev-z.6.1.4` · **Size:** medium
-**Created:** 2026-12-21 07:31:51 EST
+**Created:** 2026-12-21 07:31:51 EST · **Closed:** 2026-12-21 10:58:10 EST
 **Plan:** [202612/retire\_bob\_agent\_tags.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/retire_bob_agent_tags.md)
 
 ## Description
 
 request-safety: Keep retired spellings visible to the v2 reader for refusal, guard binding and prove mixed tags cannot launch as bare requests.
+
+## Notes
+
+[2026-12-21T15:58:10Z · dev-z.6.1.4] Bob v2 requests report a retired mode in either tag order (including #agent first), keep the sase block, and skip near-miss/code decoys. bind refuses retired_agent_tag before any write, consumes only #agent, leaves already-linked replay bytes including leftover retired tags, and keeps explicit --mode plan/research for valid #agent binds. Debug bob JSON for both mixed orders is a sase-bob retired_tag_refusal signal. just check, just docs-check, and git diff --check passed.
 
 ## Dependencies
 
