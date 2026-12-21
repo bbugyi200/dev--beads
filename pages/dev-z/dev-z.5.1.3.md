@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [dev-z.5.1](dev-z.5.1.md) / dev-z.5.1.3
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.dev-z.5](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.5.md) · **Assignee:** `dev-z.5.1.3` · **Size:** medium
-**Created:** 2026-12-20 14:36:02 EST
+**Created:** 2026-12-20 14:36:02 EST · **Closed:** 2026-12-20 18:27:38 EST
 **Plan:** [202612/mac\_capture\_sase\_blocks.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/mac_capture_sase_blocks.md)
 
 ## Description
@@ -50,6 +50,10 @@ Across eight runs, median cold initialization was 1064.540 → 1036.650 ms and m
 
 The highest named-project run p95 was 4.328 ms on base and 4.321 ms on the patch, well below the initial 18.01 ms observation. Neither pooled nor median run p95 showed a regression over 20%. The editor timings in note 2 also pass. All 18 working paths, modes and hashes match the tested snapshot and git diff --check passed. Ready for the host commit. Keep this phase in progress until exact master push CI passes.
 
+[2026-12-20T23:27:38Z · dev-z.5.1.3--3] Verified Capture master commit 60aa84f41bd6d0ccd294c770451d8ef8e7e8b2d6. Monitor e95c1varrr5r exited 0. The monitor log and exact-run.json identify the same [ci.yml push on master](https://github.com/bobs-org/bob-mac-capture/actions/runs/50690697897) as HEAD and origin/master. Rechecked with Scripts/macos-ci-check. The macOS 26 SwiftPM job passed all seven required steps including Swift formatting, Build, Test, Bundle, plist and signature verification, launch smoke test, and install and reinstall. Only failure diagnostics were skipped.
+
+All 18 changed paths, blob IDs and file modes matched the tested snapshot 07a52041fb05e189fc19b9238b0146598793cd7d. The full Git trees were identical and the checkout was clean. Notes 1–3 document portable and Mac verification, zero LSP activity on plain drafts, and the balanced latency repeat within the 20% limit. No local install. The phase has no epic symbols. Confirmed dev has no Justfile at the current origin/main tip and Capture has no matching entries.
+
 ## Dependencies
 
 - **Depends on:** [dev-z.5.1.1](dev-z.5.1.1.md) ✓ · ⧖ 2026-12-20
@@ -62,3 +66,15 @@ The highest named-project run p95 was 4.328 ms on base and 4.321 ms on the patch
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-z.5.1.3](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.5.1.3.md) | [dev-z.5.1.3](dev-z.5.1.3.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-z.5.1.3--2][1] | Check the phase scope and notes 1 and 2 before evaluating the balanced Mac recheck and preparing the exact push watch | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.5.1.3.md
+
+<!-- sase:referenced-by:end -->

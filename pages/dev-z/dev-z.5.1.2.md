@@ -24,7 +24,7 @@ This measures the new portable client. No editor or Bob keystroke lane changed. 
 
 ## Dependencies
 
-- **Blocks:** [dev-z.5.1.3](dev-z.5.1.3.md) ◐ · ⧖ 2026-12-20
+- **Blocks:** [dev-z.5.1.3](dev-z.5.1.3.md) ✓ · ⧖ 2026-12-20
 
 ## Agents
 

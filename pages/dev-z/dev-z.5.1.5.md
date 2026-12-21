@@ -13,7 +13,7 @@ preload-diff: Show a resolved @route+id target's existing highlighted sase block
 
 ## Dependencies
 
-- **Depends on:** [dev-z.5.1.3](dev-z.5.1.3.md) ◐ · ⧖ 2026-12-20
+- **Depends on:** [dev-z.5.1.3](dev-z.5.1.3.md) ✓ · ⧖ 2026-12-20
 - **Blocks:** [dev-z.5.1.7](dev-z.5.1.7.md) ◐ · ⧖ 2026-12-20
 
 ## Agents

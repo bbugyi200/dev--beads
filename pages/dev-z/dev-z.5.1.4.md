@@ -11,13 +11,17 @@
 
 lsp-completion: Request sase lsp completion on server trigger characters and continued typing inside payloads, show rows with resolved docs in the Capture menu, accept with Tab/Return (textEdit, snippet tabstops, fence re-indent, single-line filter on %sase: tails), navigate with Ctrl-N/P and arrows, dismiss with Esc/Ctrl-[, and bench the menu lane.
 
+## Notes
+
+[2026-12-21T00:11:10Z · dev-z.5.1.4] VERIFY: Linux just portable-check 3616 tests 0 failures. Mac scratch rsync+/Scripts/bundle.sh+/Scripts/typecheck-tests.sh PASS (BobMacCaptureTests, BobMacCaptureInstallHelperTests, CaptureCoreTests, RefsCoreTests). just docs-check pass (keyboard.md 6000, capture-panel.md 5983). Mac capture-sase-lsp-bench --sase /Users/bbugyi/.local/bin/sase --cycles 60: warm completion n=60 p50 1.95ms p95 2.50ms max 4.20ms (target p95 ≤50ms); warm cycle p95 3.32ms; server 0.46.13. epic-symbols: no leftovers. macos-ci-check staged next.
+
 ## Dependencies
 
-- **Depends on:** [dev-z.5.1.3](dev-z.5.1.3.md) ◐ · ⧖ 2026-12-20
+- **Depends on:** [dev-z.5.1.3](dev-z.5.1.3.md) ✓ · ⧖ 2026-12-20
 - **Blocks:** [dev-z.5.1.6](dev-z.5.1.6.md) ◐ · ⧖ 2026-12-20
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.dev-z.5.1.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.5.1.4/README.md) | [dev-z.5.1.4](dev-z.5.1.4.md) | 0 |
+| [bbugyi200.athena.dev-z.5.1.4](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.5.1.4.md) | [dev-z.5.1.4](dev-z.5.1.4.md) | 0 |

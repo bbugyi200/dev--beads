@@ -29,6 +29,8 @@ Retire #agent_plan and #agent_research in favor of plain #agent plus a reusable 
 
 [2026-12-20T11:00:54Z · dev-z.2.1.land] DISCOVERED ISSUE: Refresh all 9 bob-plugins vector mirrors updated by dev-z.2.1 (proposed by dev-z.2.1.2 #1) — all four req_instants and task_reqs copies in block-id-prompt, bob-ledger-tools, bob-navigation-hotkeys, and task-status-cycler, plus the bob-ledger-tools task_anatomy copy, matched pre-epic bob-cli 8dd9c34d byte for byte before dev-z.2.1 updated tests/fixtures/req_instants/vectors.json (RF2), tests/fixtures/task_reqs/{vectors,layout,writes}.json (RQ6, RQ29-31, RL76-86, RW100-108), and tests/fixtures/task_anatomy/vectors.json (TA13, TA25-30) in bob-cli@050bd1a0. Phase 4a (dev-z.4) must refresh all nine mirrors from landed bob-cli@050bd1a0 and run the JavaScript tests across all four plugins alongside the plugin scanner/anatomy updates.
 
+[2026-12-20T23:02:10Z · dev-z.4.1.land] DISCOVERED ISSUE: the canonical Zone 3 code-bracket glyph path does not draw a separated < >. It came from dev-z.2 (bob-cli-foundation) and is handed off in the dev-z.4 note: M10 3.5 5.5 8l4.5 4.5 M6 3.5l4.5 4.5L6 12.5. Its '<' spans x=5.5-10 and its '>' spans x=6-10.5 in the 16-unit viewBox, so the strokes cross and look like a diamond at 0.95em in real Obsidian. Proposed by dev-z.4.1.3 (note 1); the dev-z.4.1 land agent rechecked the geometry from the path. bob-ledger-tools renders the exact prescribed path with stroke-width 1.75, and bob-cli docs carry the same path as the contract. A fix should update the bob-cli contract and every consumer together (bob-ledger-tools anatomy marks, and bob-sase card header plus Bob Mac Capture dev-z.5 if they adopt it). Left for the dev-z land agent and design owner.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -91,7 +93,7 @@ Retire #agent_plan and #agent_research in favor of plain #agent plus a reusable 
 | [bbugyi200.athena.dev-z.4.1.7](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.7.md) | [dev-z.4.1.7](dev-z.4.1.7.md) | 0 |
 | [bbugyi200.athena.dev-z.4.1.8](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.8.md) | [dev-z.4.1.8](dev-z.4.1.8.md) | 0 |
 | [bbugyi200.athena.dev-z.4.1.9](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.9.md) | [dev-z.4.1.9](dev-z.4.1.9.md) | 0 |
-| [bbugyi200.athena.dev-z.4.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.4.1.land/README.md) | [dev-z.4.1](dev-z.4.1.md) | 0 |
+| [bbugyi200.athena.dev-z.4.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.land.md) | [dev-z.4.1](dev-z.4.1.md) | 0 |
 | [bbugyi200.athena.dev-z.5](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.5.md) | [dev-z.5](dev-z.5.md) | 0 |
 | [bbugyi200.athena.dev-z.5.1.1](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.5.1.1.md) | [dev-z.5.1.1](dev-z.5.1.1.md) | 0 |
 
