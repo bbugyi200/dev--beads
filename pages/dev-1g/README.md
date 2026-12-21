@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / dev-1g
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-1g` · **Size:** large
 **Created:** 2026-12-21 14:35:17 EST
 
 ## Description
@@ -38,5 +38,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["dev-1g: Remove any and all restrictions around which area/project notes an Obsidian task can be defined in to ensure that sase-bob picks it up! [open]"]
+    n0["dev-1g: Remove any and all restrictions around which area/project notes an Obsidian task can be defined in to ensure that sase-bob picks it up! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-1g](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-1g.md) | [dev-1g](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| chezmoi | [`chezmoi@6215319`](https://github.com/bbugyi200/dotfiles/commit/621531934dcbabf0b3ed09b428f0c31abf8a39e7) | feat(sase-bob): update athena dispatch and privacy settings | [dev-1g](README.md) | 2026-12-21 15:44:55 EST |
