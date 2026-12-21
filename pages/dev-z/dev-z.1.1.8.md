@@ -20,12 +20,6 @@ swarm-template: Declare task_dispatch and append optional bead_id in sase-resear
 - **Blocks:** [dev-z.1.1.10](dev-z.1.1.10.md) ✓ · ⧖ 2026-12-19
 - **Depends on:** [dev-z.1.1.7](dev-z.1.1.7.md) ✓ · ⧖ 2026-12-19
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.dev-z.1.1.8](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.8/README.md) | [dev-z.1.1.8](dev-z.1.1.8.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

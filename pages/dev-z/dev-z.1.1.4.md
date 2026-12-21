@@ -20,12 +20,6 @@ block-api: Resolve calls against supplied project and macro catalogs, validate d
 - **Depends on:** [dev-z.1.1.3](dev-z.1.1.3.md) ✓ · ⧖ 2026-12-19
 - **Blocks:** [dev-z.1.1.5](dev-z.1.1.5.md) ✓ · ⧖ 2026-12-19
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.dev-z.1.1.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.4/README.md) | [dev-z.1.1.4](dev-z.1.1.4.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

@@ -21,12 +21,6 @@ bead-scope: Implement RunNeedsBead and SaseBlock in sase-core, including complet
 
 - **Blocks:** [dev-z.1.1.5](dev-z.1.1.5.md) ✓ · ⧖ 2026-12-19
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.dev-z.1.1.1](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.1.1.1.md) | [dev-z.1.1.1](dev-z.1.1.1.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

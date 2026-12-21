@@ -24,12 +24,6 @@ swarm-launch: Compile task_dispatch calls by contract, preserve authoritative ow
 - **Depends on:** [dev-z.1.1.8](dev-z.1.1.8.md) ✓ · ⧖ 2026-12-19
 - **Depends on:** [dev-z.1.1.9](dev-z.1.1.9.md) ✓ · ⧖ 2026-12-19
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.dev-z.1.1.10](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.10/README.md) | [dev-z.1.1.10](dev-z.1.1.10.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

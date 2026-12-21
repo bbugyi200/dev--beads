@@ -56,12 +56,6 @@ The one candidate docs failure was missing literal smoke queries for %sase: and 
 - **Depends on:** [dev-z.2.1.10](dev-z.2.1.10.md) ✓ · ⧖ 2026-12-19
 - **Blocks:** [dev-z.2.1.12](dev-z.2.1.12.md) ✓ · ⧖ 2026-12-19
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.dev-z.2.1.11](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.2.1.11.md) | [dev-z.2.1.11](dev-z.2.1.11.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

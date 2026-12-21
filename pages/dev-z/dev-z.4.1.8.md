@@ -26,3 +26,15 @@ Ran bob plugins sync -p <id> --repo "$PWD" --no-pull for bob-sase (2 updated) an
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-z.4.1.8](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.8.md) | [dev-z.4.1.8](dev-z.4.1.8.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-z.4.1.land][1] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.land.md
+
+<!-- sase:referenced-by:end -->

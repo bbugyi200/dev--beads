@@ -20,12 +20,6 @@ transfers: Protect fence bytes from fragment reindentation, link and ID repairs,
 - **Depends on:** [dev-z.2.1.6](dev-z.2.1.6.md) ✓ · ⧖ 2026-12-19
 - **Blocks:** [dev-z.2.1.8](dev-z.2.1.8.md) ✓ · ⧖ 2026-12-19
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.dev-z.2.1.7](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.7/README.md) | [dev-z.2.1.7](dev-z.2.1.7.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

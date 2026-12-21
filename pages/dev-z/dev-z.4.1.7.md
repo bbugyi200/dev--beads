@@ -26,3 +26,15 @@ sase-completion: Add the floating CM6 completion popover with server trigger cha
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-z.4.1.7](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.7.md) | [dev-z.4.1.7](dev-z.4.1.7.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-z.4.1.land][1] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.land.md
+
+<!-- sase:referenced-by:end -->

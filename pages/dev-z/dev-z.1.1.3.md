@@ -20,12 +20,6 @@ block-scan: Build the pure Rust block scanner for top-level projects, calls, arg
 - **Depends on:** [dev-z.1.1.2](dev-z.1.1.2.md) ✓ · ⧖ 2026-12-19
 - **Blocks:** [dev-z.1.1.4](dev-z.1.1.4.md) ✓ · ⧖ 2026-12-19
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.dev-z.1.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.3/README.md) | [dev-z.1.1.3](dev-z.1.1.3.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

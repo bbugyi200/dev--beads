@@ -16,7 +16,7 @@
 | related | file:explicit:e1145ce0c6c7c43d1ad5f660 | attached via sase artifact create --bead |
 | related | file:explicit:e48ea977860b8f3e1043f030 | attached via sase artifact create --bead |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -49,13 +49,7 @@ sase bead epic-symbols dev-z.4.1.5 returned zero entries. Confirmed the warning 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.dev-z.4.1.5](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.5.md) | [dev-z.4.1.5](dev-z.4.1.5.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| chezmoi | [`chezmoi@0deea0d`](https://github.com/bbugyi200/dotfiles/commit/0deea0d7f9a7f0b1bb3ae6687fc98f7681ed6b5b) | feat(bob): include bob-sase in plugin sync | [dev-z.4.1.5](dev-z.4.1.5.md) | 2026-12-20 15:12:02 EST |
+| [bbugyi200.athena.dev-z.4.1.5](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.5.md) | [dev-z.4.1.5](dev-z.4.1.5.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
@@ -66,9 +60,11 @@ sase bead epic-symbols dev-z.4.1.5 returned zero entries. Confirmed the warning 
 | read-by | [agent:dev-z.4.1.2--1][1] | Check whether bob-sase is awaiting its separate deployment, since the integrated smoke checks all plugins | 1 |
 | read-by | [agent:dev-z.4.1.4--1][2] | Check whether deployment tracking warnings for bob-sase are already noted by the owning phase | 1 |
 | read-by | [agent:dev-z.4.1.5--1][3] | Need the phase scope and design file | 1 |
+| read-by | [agent:dev-z.4.1.land][4] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.2.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.4.md
 [3]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.5.md
+[4]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.land.md
 
 <!-- sase:referenced-by:end -->

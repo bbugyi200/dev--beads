@@ -64,7 +64,7 @@ Evidence on sase-bob base 0b03780: sase tool run check passed with 1551 tests an
 - **Depends on:** [dev-z.1](dev-z.1.md) ✓ · ⧖ 2026-12-19
 - **Depends on:** [dev-z.2](dev-z.2.md) ✓ · ⧖ 2026-12-19
 - **Blocks:** [dev-z.4](dev-z.4.md) ✓ · ⧖ 2026-12-19
-- **Blocks:** [dev-z.5](dev-z.5.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [dev-z.5](dev-z.5.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 

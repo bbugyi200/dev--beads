@@ -16,6 +16,8 @@
 | related | file:explicit:8b26dc8229ef05c196d69130 | attached via sase artifact create --bead |
 | related | file:explicit:c922187e4cc29640c5e1125c | attached via sase artifact create --bead |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 <!-- sase:links:end -->
 
 ## Description
@@ -46,3 +48,15 @@ Live Bob SASE remains disabled and vault Git still tracks its three files, as re
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-z.4.1.6](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.6.md) | [dev-z.4.1.6](dev-z.4.1.6.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-z.4.1.land][1] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.land.md
+
+<!-- sase:referenced-by:end -->

@@ -39,7 +39,9 @@ The post-sync gate (--deployed-vault "$HOME/bob" --report node_modules/.cache/de
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-z.4.1.9--1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:dev-z.4.1.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.9.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.land.md
 
 <!-- sase:referenced-by:end -->

@@ -22,7 +22,7 @@ snippets-sase: Load a cached snipstop export --scope sase snapshot, lift the cod
 ## Dependencies
 
 - **Depends on:** [dev-z.5.1.4](dev-z.5.1.4.md) ✓ · ⧖ 2026-12-20
-- **Blocks:** [dev-z.5.1.7](dev-z.5.1.7.md) ◐ · ⧖ 2026-12-20
+- **Blocks:** [dev-z.5.1.7](dev-z.5.1.7.md) ✓ · ⧖ 2026-12-20
 
 ## Agents
 

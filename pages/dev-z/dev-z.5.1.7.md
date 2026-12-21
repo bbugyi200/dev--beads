@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [dev-z.5.1](dev-z.5.1.md) / dev-z.5.1.7
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.dev-z.5](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.5.md) · **Assignee:** `dev-z.5.1.7` · **Size:** small
-**Created:** 2026-12-20 14:36:02 EST
+**Created:** 2026-12-20 14:36:02 EST · **Closed:** 2026-12-21 06:01:45 EST
 **Plan:** [202612/mac\_capture\_sase\_blocks.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/mac_capture_sase_blocks.md)
 
 ## Description
@@ -106,7 +106,7 @@ All 31 lanes, n=60 per arm
 | rewrite-record-comma | 7.070/7.502/9.864 | 7.133/9.062/14.341 | +20.8% |
 | dry
 
-… and 4173 more characters
+… and 5247 more characters
 
 ## Dependencies
 

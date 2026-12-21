@@ -73,12 +73,6 @@ For the resumed landing: after the child epic lands, recheck pins and checks. Th
 
 [2026-12-20T05:55:49Z · dev-z.1.1.11.land] Resumed landing after child epic dev-z.1.1.11 closed. Rechecked all 11 descendants (dev-z.1.1.1..dev-z.1.1.10 plus dev-z.1.1.11), pass-1 landing note, linked plan plan:202612/task_block_dispatch.md, and cross-repo history: zero non-epic drift across sase-core (5e5996f3ee4eb693b7df196f9cb694add4d758d4), sase (3f42b610a8129cd8f3063d289af5270d53116633, pinned to 5e5996f3ee4eb693b7df196f9cb694add4d758d4), and sase-research-artifacts (793471ec6b995d06eb0b6987f96937d7565ae3a4). All 7 pass-1 landing gaps are resolved and verified: sase-core check run 940e520542dc8a177d1fd2366eca5fb2 passed (8445 tests), sase check run 800f57a302d1c88fe8f28fd057997f1f passed all 20 non-symvision stages (only pre-existing dev-10 sase-bob URI pragmas), sase pytest with PYTHONPATH=sase-research-artifacts/src passed 196 focused and 3605 bead/macro tests (0 skipped), and sase-research-artifacts check run d5871efcf71745c61155c40028b230c6 (204 passed) + just test-wheel (4/4) passed. sase bead epic-symbols dev-z.1.1 is empty. Recorded required handoff note (analyzer interface, final revisions, and evidence) on dev-z.3.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.dev-z.1.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.1.1.land.md) | [dev-z.1.1](dev-z.1.1.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

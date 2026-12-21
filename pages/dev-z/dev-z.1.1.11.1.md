@@ -21,12 +21,6 @@ core-fixes: Make parse_tag_at check for its + precondition, validate block calls
 
 - **Blocks:** [dev-z.1.1.11.2](dev-z.1.1.11.2.md) ✓ · ⧖ 2026-12-19
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.dev-z.1.1.11.1](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.11.1/README.md) | [dev-z.1.1.11.1](dev-z.1.1.11.1.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

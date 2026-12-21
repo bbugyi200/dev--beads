@@ -62,8 +62,12 @@ EVIDENCE: npm run build:check and docs:check passed. npm test (BOB_SASE_INTEGRAT
 | --- | --- | --- | ---: |
 | read-by | [agent:1p7][1] | Check phase progress for dev-z vs bob-cli-11d conflict analysis | 1 |
 | read-by | [agent:dev-z.2.1.land--code][2] | Need current Phase 4 status before appending bob-plugins handoff note | 1 |
+| read-by | [agent:dev-z.4.1.land][3] | Need the parent link: verify phase scope before closing it after dev-z.4.1 lands | 3 |
+| read-by | [agent:k5--review][4] | Check the Obsidian deployment claim in the status table before publication | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.1p7/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.2.1.land.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.land.md
+[4]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.k5.md
 
 <!-- sase:referenced-by:end -->

@@ -38,12 +38,6 @@ anatomy: Represent the opener and bounded extent in task children, anatomy, layo
 - **Blocks:** [dev-z.2.1.6](dev-z.2.1.6.md) ✓ · ⧖ 2026-12-19
 - **Blocks:** [dev-z.2.1.9](dev-z.2.1.9.md) ✓ · ⧖ 2026-12-19
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.dev-z.2.1.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.5/README.md) | [dev-z.2.1.5](dev-z.2.1.5.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
