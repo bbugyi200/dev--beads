@@ -42,7 +42,7 @@ flowchart TD
     n1["dev-1d.1: Agent marks on Bob task links [in_progress]"]
     n2["dev-1d.1.1: Display contract, pure core, resolver facts, and glyph family [closed]"]
     n3["dev-1d.1.2: Live Preview marks, interaction, and liveness [closed]"]
-    n4["dev-1d.1.3: Reading view, query rows, docs cross-links, and rollout [in_progress]"]
+    n4["dev-1d.1.3: Reading view, query rows, docs cross-links, and rollout [closed]"]
     n0 --> n1
     n1 --> n2
     n1 --> n3

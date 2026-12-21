@@ -20,10 +20,22 @@ live: render marks in Live Preview after prose links and ledger rows, wire click
 ## Dependencies
 
 - **Depends on:** [dev-1d.1.1](dev-1d.1.1.md) ✓ · ⧖ 2026-12-21
-- **Blocks:** [dev-1d.1.3](dev-1d.1.3.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [dev-1d.1.3](dev-1d.1.3.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-1d.1.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1d.1.2/README.md) | [dev-1d.1.2](dev-1d.1.2.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-1d.1.2][1] | Need the phase scope and design file | 3 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1d.1.2/README.md
+
+<!-- sase:referenced-by:end -->
