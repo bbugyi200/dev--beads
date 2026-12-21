@@ -2,14 +2,18 @@
 
 [Bead Pages](../README.md) / [dev-z.6.1](dev-z.6.1.md) / dev-z.6.1.3
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.dev-z.6](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.6.md) · **Assignee:** `dev-z.6.1.3` · **Size:** medium
-**Created:** 2026-12-21 07:31:51 EST
+**Created:** 2026-12-21 07:31:51 EST · **Closed:** 2026-12-21 10:10:01 EST
 **Plan:** [202612/retire\_bob\_agent\_tags.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/retire_bob_agent_tags.md)
 
 ## Description
 
 retire-intake: Remove live legacy mode selection from sase-bob, keep recipe modes and historical delivery, and port the real dispatch proofs.
+
+## Notes
+
+[2026-12-21T15:10:01Z · dev-z.6.1.3] Retired #agent_plan/#agent_research, converted live plan/research dispatch to #agent recipes, guarded historical reservations, and updated unit/E2E proofs. Verified with sase tool run check (passed), full source just e2e (78 passed, 6 skipped; route parity fixed and rerun passed).
 
 ## Dependencies
 

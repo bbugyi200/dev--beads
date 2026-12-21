@@ -13,7 +13,7 @@ request-safety: Keep retired spellings visible to the v2 reader for refusal, gua
 
 ## Dependencies
 
-- **Depends on:** [dev-z.6.1.3](dev-z.6.1.3.md) ◐ · ⧖ 2026-12-21
+- **Depends on:** [dev-z.6.1.3](dev-z.6.1.3.md) ✓ · ⧖ 2026-12-21
 - **Blocks:** [dev-z.6.1.5](dev-z.6.1.5.md) ◐ · ⧖ 2026-12-21
 
 ## Agents

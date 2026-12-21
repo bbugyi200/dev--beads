@@ -20,10 +20,22 @@ requests-v2: Pin every agents requests path in sase-bob to schema 2, migrate suc
 ## Dependencies
 
 - **Depends on:** [dev-z.6.1.1](dev-z.6.1.1.md) ✓ · ⧖ 2026-12-21
-- **Blocks:** [dev-z.6.1.3](dev-z.6.1.3.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [dev-z.6.1.3](dev-z.6.1.3.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-z.6.1.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.2/README.md) | [dev-z.6.1.2](dev-z.6.1.2.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-z.6.1.2][1] | Need full description, notes, and DECISIONS | 6 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.2/README.md
+
+<!-- sase:referenced-by:end -->
