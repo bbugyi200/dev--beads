@@ -66,5 +66,5 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.dev-1e](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-1e.md) | [dev-1e](README.md) | 0 |
 | [bbugyi200.athena.dev-1e.1.1](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-1e.1.1.md) | [dev-1e.1.1](dev-1e.1.1.md) | 0 |
-| [bbugyi200.athena.dev-1e.1.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1e.1.2/README.md) | [dev-1e.1.2](dev-1e.1.2.md) | 0 |
+| [bbugyi200.athena.dev-1e.1.2](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-1e.1.2.md) | [dev-1e.1.2](dev-1e.1.2.md) | 0 |
 | [bbugyi200.athena.dev-1e.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1e.1.land/README.md) | [dev-1e.1](dev-1e.1.md) | 0 |

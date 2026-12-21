@@ -19,4 +19,4 @@ mac: Use the landed Bob responses in Mac Capture, preserve native undo and type-
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.dev-1e.1.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1e.1.2/README.md) | [dev-1e.1.2](dev-1e.1.2.md) | 0 |
+| [bbugyi200.athena.dev-1e.1.2](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-1e.1.2.md) | [dev-1e.1.2](dev-1e.1.2.md) | 0 |

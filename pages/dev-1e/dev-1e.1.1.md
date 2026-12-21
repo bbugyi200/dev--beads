@@ -28,3 +28,17 @@ bob: Have Bob identify the marker and validate one shared edit for typing and me
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-1e.1.1](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-1e.1.1.md) | [dev-1e.1.1](dev-1e.1.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-1e.1.1--1][1] | Need the phase scope, status, and notes after just check failed | 2 |
+| read-by | [agent:dev-1f.2][2] | Check whether the existing Bob CLI docs budget warning already has a tracking task | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-1e.1.1.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1f.2/README.md
+
+<!-- sase:referenced-by:end -->
