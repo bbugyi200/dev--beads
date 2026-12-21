@@ -13,7 +13,7 @@ guide-acceptance: Write the SASE recipes guide page and nav entry, reconcile key
 
 ## Dependencies
 
-- **Depends on:** [dev-z.5.1.5](dev-z.5.1.5.md) ◐ · ⧖ 2026-12-20
+- **Depends on:** [dev-z.5.1.5](dev-z.5.1.5.md) ✓ · ⧖ 2026-12-20
 - **Depends on:** [dev-z.5.1.6](dev-z.5.1.6.md) ◐ · ⧖ 2026-12-20
 
 ## Agents
