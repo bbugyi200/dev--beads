@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / dev-1j
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-1j` · **Size:** large
 **Created:** 2026-12-21 17:09:53 EST
 
 ## Description
@@ -49,5 +49,11 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["dev-1j: Why was this agent \"held”? [open]"]
+    n0["dev-1j: Why was this agent \"held”? [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-1j](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-1j.md) | [dev-1j](README.md) | 0 |
