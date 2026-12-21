@@ -1,0 +1,43 @@
+# Bead: dev-1f — Host-resolved links for agent evidence in Bob notes (v1)
+
+[Bead Pages](../README.md) / dev-1f
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.dev-1c.plan](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.research.dev-1c.plan.md) · **Assignee:** `dev-1f.land`
+**Created:** 2026-12-21 13:45:05 EST
+**Plan:** [202612/agent\_evidence\_links.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/agent_evidence_links.md)
+
+## Description
+
+Every SASE reference or commit in an agent note's Evidence list that the dispatch host can verify becomes a plain Markdown link stored in the note's bytes, so it is clickable in Live Preview and Reading view, with plugins off, and on every synced machine. Every other item keeps the agent's exact text and gets an honest status. A relink command backfills and repairs old notes.
+
+## Phases
+
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [dev-1f.1](dev-1f.1.md) | Read-only \`sase artifact resolve\` batch command (sase) | ◐ in_progress | medium | 2026-12-21 | 0 | 0 |
+| [dev-1f.2](dev-1f.2.md) | Renderer-owned evidence links in agent notes (bob-cli) | ◐ in_progress | medium | 2026-12-21 | 0 | 0 |
+| [dev-1f.3](dev-1f.3.md) | Enrich evidence at harvest and record time (sase-bob) | ◐ in_progress | medium | 2026-12-21 | 0 | 0 |
+| [dev-1f.4](dev-1f.4.md) | sase bob evidence relink for backfill and repair (sase-bob) | ◐ in_progress | small | 2026-12-21 | 0 | 0 |
+| [dev-1f.5](dev-1f.5.md) | Install gate, research links, and Bryan's check list (dev + docs) | ◐ in_progress | small | 2026-12-21 | 0 | 0 |
+
+## Lineage
+
+```mermaid
+flowchart TD
+    n0["dev-1f: Host-resolved links for agent evidence in Bob notes (v1) [in_progress]"]
+    n1["dev-1f.1: Read-only `sase artifact resolve` batch command (sase) [in_progress]"]
+    n2["dev-1f.2: Renderer-owned evidence links in agent notes (bob-cli) [in_progress]"]
+    n3["dev-1f.3: Enrich evidence at harvest and record time (sase-bob) [in_progress]"]
+    n4["dev-1f.4: sase bob evidence relink for backfill and repair (sase-bob) [in_progress]"]
+    n5["dev-1f.5: Install gate, research links, and Bryan's check list (dev + docs) [in_progress]"]
+    n0 --> n1
+    n0 --> n2
+    n0 --> n3
+    n0 --> n4
+    n0 --> n5
+    n1 -.-> n3
+    n2 -.-> n3
+    n3 -.-> n4
+    n4 -.-> n5
+```
