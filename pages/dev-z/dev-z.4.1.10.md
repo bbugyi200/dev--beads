@@ -25,4 +25,10 @@ snippets-sase: Lift bob-snippets code vetoes only inside direct-child sase paylo
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.dev-z.4.1.10](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.10.md) | [dev-z.4.1.10](dev-z.4.1.10.md) | 0 |
+| [bbugyi200.athena.dev-z.4.1.10](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.10.md) | [dev-z.4.1.10](dev-z.4.1.10.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| chezmoi | [`chezmoi@35e962f`](https://github.com/bbugyi200/dotfiles/commit/35e962f7d3fe06d55713b971f49e71045592de71) | fix(snipstop): correct forw and enable Tab for all 17 sase triggers | [dev-z.4.1.10](dev-z.4.1.10.md) | 2026-12-20 17:03:38 EST |

@@ -11,9 +11,33 @@
 
 migrate-and-retire: Deliver Phase 5 across the vault, bob-cli, chezmoi, bob-plugins, sase-bob, and sase — run a gated dry-run-first vault migration of open #agent_plan/#agent_research tasks preserving linker=true and history suppression, then replace both tags with teaching refusals and delete the legacy work_research.py regex rewriter.
 
+## Notes
+
+[2026-12-21T10:41:16Z · dev-z.4.1.land] LANDED dev-z.4.1 (Phase 4a obsidian-surfaces), reported by the dev-z.4.1 land agent on 2026-12-21.
+
+REVISIONS:
+- bob-plugins: 98d195ff, 2c805d75, 4aa58c4b, 1c65d6c6, c7bd28b6, d4be00e8, 2d72101f, 7b78824c, 17a5458d, 8f080785, 85d9bf18, plus the dev-z.4.1 landing commit "fix(bob-sase): keep vault suggestions out of task recipes (dev-z.4.1)".
+- chezmoi: 0deea0d7 (bob-sase in plugins.sync) and 35e962f7 (forw fix, Tab for all 17 sase triggers).
+- bob-cli: 79ac8daf (the #agent capsule contract). All 22 plugin fixture mirrors are byte-identical to bob-cli 12682e39; tests/fixtures is unchanged since 15cde8c1.
+- Vault: ce5925e2b ignores .obsidian/plugins/bob-sase/, untracks its 3 managed files and enables bob-sase.
+
+API SURFACE:
+- app.plugins.plugins["bob-sase"].api v1: fenceAt(view, pos), isRecipeOpener(view, line), effectiveProject(path, line), isCompletionOpen(view).
+- Twins: taskSaseFences(contents[, globalFilter]), taskSaseBlockSet(contents, taskLine, payload[, options]), taskSaseBlockSlot(contents, taskLine[, options]). taskLine is zero-based in all three.
+
+DELEGATE BEHAVIOR (delegate_presets = block_recipes):
+- `e` edits or inserts the Zone 3 fence.
+- Do arms #agent only.
+- Plan and Research arm #agent and merge #plan or #research_swarm. A Before/After confirmation appears whenever the merge would replace macro arguments or framing text.
+- Arming removes #agent_plan and #agent_research from the same task line, and new delegations never write the legacy tags.
+- Tags `g` toggles #agent and leaves the recipe intact.
+- While bob-sase is loaded, Obsidian's EditorSuggest (vault tags) stays closed inside direct-child sase payloads, so the recipe completion owns Esc, Enter, Tab and the arrow keys.
+
+EVIDENCE: npm run build:check and docs:check passed. npm test (BOB_SASE_INTEGRATION=1, BOB_CLI_DIR) passed 13,254 unit tests and 54/55 perf tests; the single failure is the known taskLinks p95 flake dev-19 (+1 recorded), which passed twice on retry. test:e2e:sase passed, and its new recipe-key assertion fails on the unfixed 85d9bf18 bundle. test:e2e:snippets passed 428 assertions. smoke:obsidian passed. The real-LSP smoke passed in both variants: real (escLoop 12/12 closed) and nosase. The land repro passed 4/4 loops per key with Vim and snippets both off and both on: Escape leaves '#' and keeps Vim insert mode, and Enter and Tab accept #actstat. Deployed to athena with bob plugins sync -p bob-sase (no -F), and the deployed-vault smoke passed.
+
 ## Dependencies
 
-- **Depends on:** [dev-z.4](dev-z.4.md) ◐ · ⧖ 2026-12-19
+- **Depends on:** [dev-z.4](dev-z.4.md) ✓ · ⧖ 2026-12-19
 - **Depends on:** [dev-z.5](dev-z.5.md) ◐ · ⧖ 2026-12-19
 
 ## Agents
