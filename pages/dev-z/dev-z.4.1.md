@@ -80,4 +80,10 @@ CLOSEOUT: sase bead epic-symbols lists no entries for dev-z.4.1 or dev-z.4. The 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.dev-z.4.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.land.md) | [dev-z.4.1](dev-z.4.1.md) | 0 |
+| [bbugyi200.athena.dev-z.4.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.4.1.land/README.md) | [dev-z.4.1](dev-z.4.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| dev--plans | [`dev--plans@4b179b3`](https://github.com/bbugyi200/dev--plans/commit/4b179b363ba32a8d41650684036bfa3f91a10809) | chore(plans): mark obsidian\_sase\_surfaces and dev\_z41\_landing done (dev-z.4.1) | [dev-z.4.1](dev-z.4.1.md) | 2026-12-21 05:43:00 EST |
