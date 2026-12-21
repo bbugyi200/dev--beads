@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/retire_bob_agent_tags.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/retire_bob_agent_tags.md
 
@@ -38,7 +38,9 @@ Review and apply the exact vault conversion without relaunching history. Accept 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-z.6.1.2][1] | Need epic DECISIONS and whether they authorize memory edits | 2 |
+| read-by | [agent:dev-z.6.1.3][2] | Need parent epic scope and final decisions for the intake phase | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.2/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.3/README.md
 
 <!-- sase:referenced-by:end -->

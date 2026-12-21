@@ -13,7 +13,7 @@ round-trip: Run the joined acceptance and final read-only vault checks on the la
 
 ## Dependencies
 
-- **Depends on:** [dev-z.6.1.6](dev-z.6.1.6.md) ◐ · ⧖ 2026-12-21
+- **Depends on:** [dev-z.6.1.6](dev-z.6.1.6.md) ✓ · ⧖ 2026-12-21
 - **Depends on:** [dev-z.6.1.8](dev-z.6.1.8.md) ◐ · ⧖ 2026-12-21
 - **Depends on:** [dev-z.6.1.9](dev-z.6.1.9.md) ◐ · ⧖ 2026-12-21
 
