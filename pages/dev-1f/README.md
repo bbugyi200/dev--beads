@@ -37,7 +37,7 @@ Every SASE reference or commit in an agent note's Evidence list that the dispatc
 | [dev-1f.2](dev-1f.2.md) | Renderer-owned evidence links in agent notes (bob-cli) | ✓ closed | medium | 2026-12-21 | 1 | 0 |
 | [dev-1f.3](dev-1f.3.md) | Enrich evidence at harvest and record time (sase-bob) | ✓ closed | medium | 2026-12-21 | 1 | 0 |
 | [dev-1f.4](dev-1f.4.md) | sase bob evidence relink for backfill and repair (sase-bob) | ✓ closed | small | 2026-12-21 | 1 | 0 |
-| [dev-1f.5](dev-1f.5.md) | Install gate, research links, and Bryan's check list (dev + docs) | ✓ closed | small | 2026-12-21 | 1 | 0 |
+| [dev-1f.5](dev-1f.5.md) | Install gate, research links, and Bryan's check list (dev + docs) | ✓ closed | small | 2026-12-21 | 1 | 1 |
 
 ## Lineage
 
@@ -68,8 +68,14 @@ flowchart TD
 | [bbugyi200.athena.dev-1f.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1f.2/README.md) | [dev-1f.2](dev-1f.2.md) | 0 |
 | [bbugyi200.athena.dev-1f.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1f.3/README.md) | [dev-1f.3](dev-1f.3.md) | 0 |
 | [bbugyi200.athena.dev-1f.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1f.4/README.md) | [dev-1f.4](dev-1f.4.md) | 0 |
-| [bbugyi200.athena.dev-1f.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1f.5/README.md) | [dev-1f.5](dev-1f.5.md) | 0 |
+| [bbugyi200.athena.dev-1f.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1f.5/README.md) | [dev-1f.5](dev-1f.5.md) | 1 |
 | [bbugyi200.athena.dev-1f.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1f.land/README.md) | [dev-1f](README.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| dev--research | [`dev--research@3941b8a`](https://github.com/bbugyi200/dev--research/commit/3941b8a00120738051c65d38da8a673b0743fe67) | docs(research): index evidence link study | [dev-1f.5](dev-1f.5.md) | 2026-12-21 17:03:15 EST |
 
 <!-- sase:referenced-by:start -->
 
