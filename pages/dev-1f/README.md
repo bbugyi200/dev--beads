@@ -37,7 +37,7 @@ Every SASE reference or commit in an agent note's Evidence list that the dispatc
 | [dev-1f.2](dev-1f.2.md) | Renderer-owned evidence links in agent notes (bob-cli) | ✓ closed | medium | 2026-12-21 | 1 | 0 |
 | [dev-1f.3](dev-1f.3.md) | Enrich evidence at harvest and record time (sase-bob) | ✓ closed | medium | 2026-12-21 | 1 | 0 |
 | [dev-1f.4](dev-1f.4.md) | sase bob evidence relink for backfill and repair (sase-bob) | ✓ closed | small | 2026-12-21 | 1 | 0 |
-| [dev-1f.5](dev-1f.5.md) | Install gate, research links, and Bryan's check list (dev + docs) | ◐ in_progress | small | 2026-12-21 | 1 | 0 |
+| [dev-1f.5](dev-1f.5.md) | Install gate, research links, and Bryan's check list (dev + docs) | ✓ closed | small | 2026-12-21 | 1 | 0 |
 
 ## Lineage
 
@@ -48,7 +48,7 @@ flowchart TD
     n2["dev-1f.2: Renderer-owned evidence links in agent notes (bob-cli) [closed]"]
     n3["dev-1f.3: Enrich evidence at harvest and record time (sase-bob) [closed]"]
     n4["dev-1f.4: sase bob evidence relink for backfill and repair (sase-bob) [closed]"]
-    n5["dev-1f.5: Install gate, research links, and Bryan's check list (dev + docs) [in_progress]"]
+    n5["dev-1f.5: Install gate, research links, and Bryan's check list (dev + docs) [closed]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
