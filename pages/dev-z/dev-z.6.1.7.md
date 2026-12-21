@@ -15,3 +15,9 @@ tag-config: Update chezmoi's capture.tags and comments, check the resulting cata
 
 - **Depends on:** [dev-z.6.1.5](dev-z.6.1.5.md) ◐ · ⧖ 2026-12-21
 - **Blocks:** [dev-z.6.1.8](dev-z.6.1.8.md) ◐ · ⧖ 2026-12-21
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-z.6.1.7](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.7/README.md) | [dev-z.6.1.7](dev-z.6.1.7.md) | 0 |

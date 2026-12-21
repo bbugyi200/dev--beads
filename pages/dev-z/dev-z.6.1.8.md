@@ -15,3 +15,9 @@ obsidian-tags: Confirm the committed config is applied, update bob-ledger-tools 
 
 - **Blocks:** [dev-z.6.1.10](dev-z.6.1.10.md) ◐ · ⧖ 2026-12-21
 - **Depends on:** [dev-z.6.1.7](dev-z.6.1.7.md) ◐ · ⧖ 2026-12-21
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-z.6.1.8](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.8/README.md) | [dev-z.6.1.8](dev-z.6.1.8.md) | 0 |

@@ -10,3 +10,9 @@
 ## Description
 
 Review and apply the exact vault conversion without relaunching history. Accept only #agent for new requests, teach the recipe replacements for #agent_plan and #agent_research, and verify declarative dispatch end to end.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-z.6.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.land/README.md) | [dev-z.6.1](dev-z.6.1.md) | 0 |

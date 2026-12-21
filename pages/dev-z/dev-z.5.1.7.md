@@ -126,7 +126,9 @@ All 31 lanes, n=60 per arm
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-z.5.1.7][1] | Need phase notes, remaining work, and acceptance context | 2 |
+| read-by | [agent:dev-z.5.1.land--code][2] | Need notes 5-7 latency summary for epic close note | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.5.1.7.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.5.1.land.md
 
 <!-- sase:referenced-by:end -->

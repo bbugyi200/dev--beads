@@ -44,7 +44,7 @@ EVIDENCE: npm run build:check and docs:check passed. npm test (BOB_SASE_INTEGRAT
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.dev-z.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6/README.md) | [dev-z.6](dev-z.6.md) | 0 |
+| [bbugyi200.athena.dev-z.6](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.6.md) | [dev-z.6](dev-z.6.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

@@ -13,6 +13,12 @@ retire-intake: Remove live legacy mode selection from sase-bob, keep recipe mode
 
 ## Dependencies
 
-- **Depends on:** [dev-z.6.1.2](dev-z.6.1.2.md) ◐ · ⧖ 2026-12-21
+- **Depends on:** [dev-z.6.1.2](dev-z.6.1.2.md) ✓ · ⧖ 2026-12-21
 - **Blocks:** [dev-z.6.1.4](dev-z.6.1.4.md) ◐ · ⧖ 2026-12-21
 - **Blocks:** [dev-z.6.1.6](dev-z.6.1.6.md) ◐ · ⧖ 2026-12-21
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-z.6.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.3/README.md) | [dev-z.6.1.3](dev-z.6.1.3.md) | 0 |

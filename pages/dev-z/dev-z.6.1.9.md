@@ -15,3 +15,9 @@ mac-capture: Update the current Mac task-tag examples and add coverage from the 
 
 - **Blocks:** [dev-z.6.1.10](dev-z.6.1.10.md) ◐ · ⧖ 2026-12-21
 - **Depends on:** [dev-z.6.1.5](dev-z.6.1.5.md) ◐ · ⧖ 2026-12-21
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-z.6.1.9](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.9/README.md) | [dev-z.6.1.9](dev-z.6.1.9.md) | 0 |

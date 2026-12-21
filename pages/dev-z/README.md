@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/sase_macro_code_blocks.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 11 automatic references — see [Referenced By](#referenced-by)._
+_Plus 12 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/sase_macro_code_blocks.md
 
@@ -77,7 +77,18 @@ Retire #agent_plan and #agent_research in favor of plain #agent plus a reusable 
 | [bbugyi200.athena.dev-z.5.1.6](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.5.1.6.md) | [dev-z.5.1.6](dev-z.5.1.6.md) | 0 |
 | [bbugyi200.athena.dev-z.5.1.7](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.5.1.7.md) | [dev-z.5.1.7](dev-z.5.1.7.md) | 0 |
 | [bbugyi200.athena.dev-z.5.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.5.1.land.md) | [dev-z.5.1](dev-z.5.1.md) | 1 |
-| [bbugyi200.athena.dev-z.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6/README.md) | [dev-z.6](dev-z.6.md) | 0 |
+| [bbugyi200.athena.dev-z.6](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.6.md) | [dev-z.6](dev-z.6.md) | 0 |
+| [bbugyi200.athena.dev-z.6.1.1](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.6.1.1.md) | [dev-z.6.1.1](dev-z.6.1.1.md) | 0 |
+| [bbugyi200.athena.dev-z.6.1.10](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.10/README.md) | [dev-z.6.1.10](dev-z.6.1.10.md) | 0 |
+| [bbugyi200.athena.dev-z.6.1.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.2/README.md) | [dev-z.6.1.2](dev-z.6.1.2.md) | 0 |
+| [bbugyi200.athena.dev-z.6.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.3/README.md) | [dev-z.6.1.3](dev-z.6.1.3.md) | 0 |
+| [bbugyi200.athena.dev-z.6.1.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.4/README.md) | [dev-z.6.1.4](dev-z.6.1.4.md) | 0 |
+| [bbugyi200.athena.dev-z.6.1.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.5/README.md) | [dev-z.6.1.5](dev-z.6.1.5.md) | 0 |
+| [bbugyi200.athena.dev-z.6.1.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.6/README.md) | [dev-z.6.1.6](dev-z.6.1.6.md) | 0 |
+| [bbugyi200.athena.dev-z.6.1.7](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.7/README.md) | [dev-z.6.1.7](dev-z.6.1.7.md) | 0 |
+| [bbugyi200.athena.dev-z.6.1.8](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.8/README.md) | [dev-z.6.1.8](dev-z.6.1.8.md) | 0 |
+| [bbugyi200.athena.dev-z.6.1.9](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.9/README.md) | [dev-z.6.1.9](dev-z.6.1.9.md) | 0 |
+| [bbugyi200.athena.dev-z.6.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.land/README.md) | [dev-z.6.1](dev-z.6.1.md) | 0 |
 | [bbugyi200.athena.dev-z.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.land/README.md) | [dev-z](README.md) | 0 |
 
 ## Commits
@@ -105,8 +116,9 @@ Retire #agent_plan and #agent_research in favor of plain #agent plus a reusable 
 | read-by | [agent:dev-z.2.1.9][7] | Check root epic DECISIONS | 1 |
 | read-by | [agent:dev-z.2.1.land--code][8] | Confirm legend epic remains open and untouched | 1 |
 | read-by | [agent:dev-z.4.1.land][9] | Confirm the glyph DISCOVERED ISSUE note from the dev-z.4.1 landing | 1 |
-| read-by | [agent:k5][10] | Context for researching sase blocks user guide | 1 |
-| read-by | [agent:k5--review][10] | Verify rollout status, migration and current Mac preload issue for the public user guide | 1 |
+| read-by | [agent:dev-z.5.1.land--code][10] | Confirm legend was not closed by the epic close | 1 |
+| read-by | [agent:k5][11] | Context for researching sase blocks user guide | 1 |
+| read-by | [agent:k5--review][11] | Verify rollout status, migration and current Mac preload issue for the public user guide | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.1p7/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.11.land/README.md
@@ -117,6 +129,7 @@ Retire #agent_plan and #agent_research in favor of plain #agent plus a reusable 
 [7]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.9/README.md
 [8]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.2.1.land.md
 [9]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.land.md
-[10]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.k5.md
+[10]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.5.1.land.md
+[11]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.k5.md
 
 <!-- sase:referenced-by:end -->

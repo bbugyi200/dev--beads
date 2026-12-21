@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/mac_capture_sase_blocks.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/mac_capture_sase_blocks.md
 
 <!-- sase:links:end -->
@@ -49,3 +51,15 @@ INTEGRATION: no non-epic commits landed on bob-mac-capture (44d257aa..28d9bff1 a
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | dev--plans | [`dev--plans@b33726e`](https://github.com/bbugyi200/dev--plans/commit/b33726e66205e95e4450ff446a1fe24df0406721) | chore(plans): mark mac\_capture\_sase\_blocks done (dev-z.5.1) | [dev-z.5.1](dev-z.5.1.md) | 2026-12-21 07:20:09 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-z.5.1.land--code][1] | Confirm epic closed with the intended close note | 2 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.5.1.land.md
+
+<!-- sase:referenced-by:end -->
