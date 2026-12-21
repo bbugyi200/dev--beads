@@ -14,3 +14,9 @@ note-links: `--evidence-json` items may be {text, link} objects. bob checks the 
 ## Dependencies
 
 - **Blocks:** [dev-1f.3](dev-1f.3.md) ◐ · ⧖ 2026-12-21
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-1f.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1f.2/README.md) | [dev-1f.2](dev-1f.2.md) | 0 |

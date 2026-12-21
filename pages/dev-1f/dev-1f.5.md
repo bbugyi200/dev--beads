@@ -14,3 +14,9 @@ rollout: propose the human-only sase and sase-bob reinstalls through /sase_gate,
 ## Dependencies
 
 - **Depends on:** [dev-1f.4](dev-1f.4.md) ◐ · ⧖ 2026-12-21
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-1f.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1f.5/README.md) | [dev-1f.5](dev-1f.5.md) | 0 |

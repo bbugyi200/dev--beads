@@ -15,3 +15,9 @@ relink: add `sase bob evidence relink (-a STEM | -A) [-n] [-j]`. It re-resolves 
 
 - **Depends on:** [dev-1f.3](dev-1f.3.md) ◐ · ⧖ 2026-12-21
 - **Blocks:** [dev-1f.5](dev-1f.5.md) ◐ · ⧖ 2026-12-21
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-1f.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1f.4/README.md) | [dev-1f.4](dev-1f.4.md) | 0 |
