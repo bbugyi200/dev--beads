@@ -18,10 +18,22 @@ request-safety: Keep retired spellings visible to the v2 reader for refusal, gua
 ## Dependencies
 
 - **Depends on:** [dev-z.6.1.3](dev-z.6.1.3.md) ✓ · ⧖ 2026-12-21
-- **Blocks:** [dev-z.6.1.5](dev-z.6.1.5.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [dev-z.6.1.5](dev-z.6.1.5.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-z.6.1.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.4/README.md) | [dev-z.6.1.4](dev-z.6.1.4.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-z.6.1.4][1] | Need the phase scope and design file | 6 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.4/README.md
+
+<!-- sase:referenced-by:end -->

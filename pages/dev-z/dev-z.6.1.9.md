@@ -14,7 +14,7 @@ mac-capture: Update the current Mac task-tag examples and add coverage from the 
 ## Dependencies
 
 - **Blocks:** [dev-z.6.1.10](dev-z.6.1.10.md) ◐ · ⧖ 2026-12-21
-- **Depends on:** [dev-z.6.1.5](dev-z.6.1.5.md) ◐ · ⧖ 2026-12-21
+- **Depends on:** [dev-z.6.1.5](dev-z.6.1.5.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 
