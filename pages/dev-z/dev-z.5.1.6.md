@@ -35,6 +35,7 @@ snippets-sase: Load a cached snipstop export --scope sase snapshot, lift the cod
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-z.5.1.6--2][1] | Review the phase status and preserve all existing follow-up notes while repairing verification | 1 |
+| read-by | [agent:dev-z.5.1.6--4][1] | Review the requested phase, its scope, and preserve its existing follow-up notes before closure | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.5.1.6.md
 
