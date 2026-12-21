@@ -23,13 +23,17 @@
 
 Every SASE reference or commit in an agent note's Evidence list that the dispatch host can verify becomes a plain Markdown link stored in the note's bytes, so it is clickable in Live Preview and Reading view, with plugins off, and on every synced machine. Every other item keeps the agent's exact text and gets an honest status. A relink command backfills and repairs old notes.
 
+## Notes
+
+[2026-12-21T21:23:57Z · sase-21z.land] DISCOVERED ISSUE (sase-21z.land): just _lint-symvision on master 0e140835f4 (sase tool run 282a443abf23a55645deb7fcc79049a0) reports unused public EvidenceResolver (src/sase/sdd/evidence_resolution.py) and default_tracking_tip / path_at_tip (src/sase/sdd/evidence_resolution_documents.py), introduced by 0e140835f4 (dev-1f.1). They are used only in their defining files and/or tests, so just check stops at lint before docs-lint and its test lane. Likely fix: privatize them, wire up a real cross-module consumer, or re-key an --epic-symbol entry to an open dev-1f phase that still needs them.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [dev-1f.1](dev-1f.1.md) | Read-only \`sase artifact resolve\` batch command (sase) | ✓ closed | medium | 2026-12-21 | 1 | 0 |
 | [dev-1f.2](dev-1f.2.md) | Renderer-owned evidence links in agent notes (bob-cli) | ✓ closed | medium | 2026-12-21 | 1 | 0 |
-| [dev-1f.3](dev-1f.3.md) | Enrich evidence at harvest and record time (sase-bob) | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
+| [dev-1f.3](dev-1f.3.md) | Enrich evidence at harvest and record time (sase-bob) | ✓ closed | medium | 2026-12-21 | 1 | 0 |
 | [dev-1f.4](dev-1f.4.md) | sase bob evidence relink for backfill and repair (sase-bob) | ◐ in_progress | small | 2026-12-21 | 1 | 0 |
 | [dev-1f.5](dev-1f.5.md) | Install gate, research links, and Bryan's check list (dev + docs) | ◐ in_progress | small | 2026-12-21 | 1 | 0 |
 
@@ -40,7 +44,7 @@ flowchart TD
     n0["dev-1f: Host-resolved links for agent evidence in Bob notes (v1) [in_progress]"]
     n1["dev-1f.1: Read-only `sase artifact resolve` batch command (sase) [closed]"]
     n2["dev-1f.2: Renderer-owned evidence links in agent notes (bob-cli) [closed]"]
-    n3["dev-1f.3: Enrich evidence at harvest and record time (sase-bob) [in_progress]"]
+    n3["dev-1f.3: Enrich evidence at harvest and record time (sase-bob) [closed]"]
     n4["dev-1f.4: sase bob evidence relink for backfill and repair (sase-bob) [in_progress]"]
     n5["dev-1f.5: Install gate, research links, and Bryan's check list (dev + docs) [in_progress]"]
     n0 --> n1

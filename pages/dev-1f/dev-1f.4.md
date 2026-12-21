@@ -13,7 +13,7 @@ relink: add `sase bob evidence relink (-a STEM | -A) [-n] [-j]`. It re-resolves 
 
 ## Dependencies
 
-- **Depends on:** [dev-1f.3](dev-1f.3.md) ◐ · ⧖ 2026-12-21
+- **Depends on:** [dev-1f.3](dev-1f.3.md) ✓ · ⧖ 2026-12-21
 - **Blocks:** [dev-1f.5](dev-1f.5.md) ◐ · ⧖ 2026-12-21
 
 ## Agents

@@ -19,7 +19,7 @@ resolve-cli: add `sase artifact resolve -p <project> -j -- <item>...`, which tur
 
 ## Dependencies
 
-- **Blocks:** [dev-1f.3](dev-1f.3.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [dev-1f.3](dev-1f.3.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 
