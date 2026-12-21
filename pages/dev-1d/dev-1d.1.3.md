@@ -13,7 +13,7 @@ reading: render marks in Reading view, embeds, popovers, and Tasks or Dataview q
 
 ## Dependencies
 
-- **Depends on:** [dev-1d.1.2](dev-1d.1.2.md) ◐ · ⧖ 2026-12-21
+- **Depends on:** [dev-1d.1.2](dev-1d.1.2.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 

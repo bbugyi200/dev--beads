@@ -41,7 +41,7 @@ flowchart TD
     n0["dev-1d: Start showing some kind of robot head (or another appropriate icon) next to task links that have running sase agents associated with them! [in_progress]"]
     n1["dev-1d.1: Agent marks on Bob task links [in_progress]"]
     n2["dev-1d.1.1: Display contract, pure core, resolver facts, and glyph family [closed]"]
-    n3["dev-1d.1.2: Live Preview marks, interaction, and liveness [in_progress]"]
+    n3["dev-1d.1.2: Live Preview marks, interaction, and liveness [closed]"]
     n4["dev-1d.1.3: Reading view, query rows, docs cross-links, and rollout [in_progress]"]
     n0 --> n1
     n1 --> n2

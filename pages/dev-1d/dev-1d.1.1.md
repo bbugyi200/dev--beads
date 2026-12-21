@@ -21,7 +21,7 @@ contract: write the authoritative agent-mark contract and conformance vectors in
 
 ## Dependencies
 
-- **Blocks:** [dev-1d.1.2](dev-1d.1.2.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [dev-1d.1.2](dev-1d.1.2.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 
@@ -36,6 +36,7 @@ contract: write the authoritative agent-mark contract and conformance vectors in
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-1d.1.1][1] | Need the phase scope, design file, decisions, and prior notes before completing this bead | 2 |
+| read-by | [agent:dev-1d.1.1--esc][1] | Need the phase scope and design file, prior notes and deployment decisions to review the withheld overwrite | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-1d.1.1.md
 
