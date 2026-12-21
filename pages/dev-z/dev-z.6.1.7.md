@@ -24,13 +24,7 @@ tag-config: Update chezmoi's capture.tags and comments, check the resulting cata
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.dev-z.6.1.7](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.7/README.md) | [dev-z.6.1.7](dev-z.6.1.7.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| chezmoi | [`chezmoi@0c9bd31`](https://github.com/bbugyi200/dotfiles/commit/0c9bd315d71cb8635cdc067dd55aa178466a5e86) | feat(bob): drop retired agent\_plan and agent\_research capture tags | [dev-z.6.1.7](dev-z.6.1.7.md) | 2026-12-21 13:19:00 EST |
+| [bbugyi200.athena.dev-z.6.1.7](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.7/README.md) | [dev-z.6.1.7](dev-z.6.1.7.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
@@ -39,7 +33,9 @@ tag-config: Update chezmoi's capture.tags and comments, check the resulting cata
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-z.6.1.7][1] | Need the phase scope and design file | 5 |
+| read-by | [agent:dev-z.6.1.8][2] | Need tag-config results and post-commit apply status | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.7/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.8/README.md
 
 <!-- sase:referenced-by:end -->
