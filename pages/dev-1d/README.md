@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / dev-1d
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-1d` · **Size:** large
-**Created:** 2026-12-21 12:52:42 EST
+**Created:** 2026-12-21 12:52:42 EST · **Closed:** 2026-12-21 17:42:56 EST
 
 ## Description
 
@@ -38,8 +38,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["dev-1d: Start showing some kind of robot head (or another appropriate icon) next to task links that have running sase agents associated with them! [in_progress]"]
-    n1["dev-1d.1: Agent marks on Bob task links [in_progress]"]
+    n0["dev-1d: Start showing some kind of robot head (or another appropriate icon) next to task links that have running sase agents associated with them! [closed]"]
+    n1["dev-1d.1: Agent marks on Bob task links [closed]"]
     n2["dev-1d.1.1: Display contract, pure core, resolver facts, and glyph family [closed]"]
     n3["dev-1d.1.2: Live Preview marks, interaction, and liveness [closed]"]
     n4["dev-1d.1.3: Reading view, query rows, docs cross-links, and rollout [closed]"]
@@ -59,4 +59,4 @@ flowchart TD
 | [bbugyi200.athena.dev-1d.1.1](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-1d.1.1.md) | [dev-1d.1.1](dev-1d.1.1.md) | 0 |
 | [bbugyi200.athena.dev-1d.1.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1d.1.2/README.md) | [dev-1d.1.2](dev-1d.1.2.md) | 0 |
 | [bbugyi200.athena.dev-1d.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1d.1.3/README.md) | [dev-1d.1.3](dev-1d.1.3.md) | 0 |
-| [bbugyi200.athena.dev-1d.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1d.1.land/README.md) | [dev-1d.1](dev-1d.1.md) | 0 |
+| [bbugyi200.athena.dev-1d.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-1d.1.land.md) | [dev-1d.1](dev-1d.1.md) | 0 |

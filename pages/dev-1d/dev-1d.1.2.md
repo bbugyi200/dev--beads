@@ -35,7 +35,9 @@ live: render marks in Live Preview after prose links and ledger rows, wire click
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-1d.1.2][1] | Need the phase scope and design file | 3 |
+| read-by | [agent:dev-1d.1.3][2] | Need live-phase landing status before reading work | 2 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1d.1.2/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1d.1.3/README.md
 
 <!-- sase:referenced-by:end -->
