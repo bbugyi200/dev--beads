@@ -14,3 +14,9 @@ reading: render marks in Reading view, embeds, popovers, and Tasks or Dataview q
 ## Dependencies
 
 - **Depends on:** [dev-1d.1.2](dev-1d.1.2.md) ◐ · ⧖ 2026-12-21
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-1d.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1d.1.3/README.md) | [dev-1d.1.3](dev-1d.1.3.md) | 0 |
