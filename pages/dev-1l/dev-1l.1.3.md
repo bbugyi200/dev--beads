@@ -34,3 +34,15 @@ bridge: make sase-bob harvest show Queued while the host will resume a launch, a
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-1l.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1l.1.3/README.md) | [dev-1l.1.3](dev-1l.1.3.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-1l.1.3][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1l.1.3/README.md
+
+<!-- sase:referenced-by:end -->

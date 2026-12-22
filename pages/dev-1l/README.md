@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / dev-1l
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-1l` · **Size:** large
-**Created:** 2026-12-21 22:40:18 EST
+**Created:** 2026-12-21 22:40:18 EST · **Closed:** 2026-12-22 02:44:11 EST
 
 ## Description
 
@@ -35,8 +35,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["dev-1l: Fix `Launch of bob-cli-12d was unproven` error that just showed on apollo! [in_progress]"]
-    n1["dev-1l.1: Finish approved launches that a scheduler restart interrupts [in_progress]"]
+    n0["dev-1l: Fix `Launch of bob-cli-12d was unproven` error that just showed on apollo! [closed]"]
+    n1["dev-1l.1: Finish approved launches that a scheduler restart interrupts [closed]"]
     n2["dev-1l.1.1: Record submit progress and admit resumable reservations [closed]"]
     n3["dev-1l.1.2: Mark the submit attempt and resume interrupted launches [closed]"]
     n4["dev-1l.1.3: Keep resumable launches Queued in Bob [closed]"]
@@ -56,7 +56,13 @@ flowchart TD
 | [bbugyi200.athena.dev-1l.1.1](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1l.1.1/README.md) | [dev-1l.1.1](dev-1l.1.1.md) | 0 |
 | [bbugyi200.athena.dev-1l.1.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1l.1.2/README.md) | [dev-1l.1.2](dev-1l.1.2.md) | 0 |
 | [bbugyi200.athena.dev-1l.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1l.1.3/README.md) | [dev-1l.1.3](dev-1l.1.3.md) | 0 |
-| [bbugyi200.athena.dev-1l.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1l.1.land/README.md) | [dev-1l.1](dev-1l.1.md) | 0 |
+| [bbugyi200.athena.dev-1l.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1l.1.land/README.md) | [dev-1l.1](dev-1l.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| dev--plans | [`dev--plans@fc863d4`](https://github.com/bbugyi200/dev--plans/commit/fc863d4cd9f6615927b1557a983209281b6e9fd2) | chore(plans): mark interrupted launch recovery done after dev-1l.1 landing | [dev-1l.1](dev-1l.1.md) | 2026-12-22 02:45:46 EST |
 
 <!-- sase:referenced-by:start -->
 
