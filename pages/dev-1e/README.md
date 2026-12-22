@@ -54,10 +54,17 @@ flowchart TD
     n1["dev-1e.1: Highlight and complete the SASE recipe directive in Bob Mac Capture [in_progress]"]
     n2["dev-1e.1.1: Author SASE marker spans and the safe edit in bob-cli [closed]"]
     n3["dev-1e.1.2: Apply the edit in the Mac capture panel [closed]"]
+    n4["dev-1e.1.3: Repair SASE shortcut eligibility and Mac editing across machine configurations [in_progress]"]
+    n5["dev-1e.1.3.1: Make Bob prove the actual caret and target before expanding [closed]"]
+    n6["dev-1e.1.3.2: Apply both separator edits and preserve full spelling anywhere in a draft [in_progress]"]
     n0 --> n1
     n1 --> n2
     n1 --> n3
+    n1 --> n4
+    n4 --> n5
+    n4 --> n6
     n2 -.-> n3
+    n5 -.-> n6
 ```
 
 ## Agents
@@ -67,4 +74,7 @@ flowchart TD
 | [bbugyi200.athena.dev-1e](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-1e.md) | [dev-1e](README.md) | 0 |
 | [bbugyi200.athena.dev-1e.1.1](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-1e.1.1.md) | [dev-1e.1.1](dev-1e.1.1.md) | 0 |
 | [bbugyi200.athena.dev-1e.1.2](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-1e.1.2.md) | [dev-1e.1.2](dev-1e.1.2.md) | 0 |
-| [bbugyi200.athena.dev-1e.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1e.1.land/README.md) | [dev-1e.1](dev-1e.1.md) | 0 |
+| [bbugyi200.athena.dev-1e.1.3.1](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1e.1.3.1/README.md) | [dev-1e.1.3.1](dev-1e.1.3.1.md) | 0 |
+| [bbugyi200.athena.dev-1e.1.3.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1e.1.3.2/README.md) | [dev-1e.1.3.2](dev-1e.1.3.2.md) | 0 |
+| [bbugyi200.athena.dev-1e.1.3.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1e.1.3.land/README.md) | [dev-1e.1.3](dev-1e.1.3.md) | 0 |
+| [bbugyi200.athena.dev-1e.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-1e.1.land.md) | [dev-1e.1](dev-1e.1.md) | 0 |

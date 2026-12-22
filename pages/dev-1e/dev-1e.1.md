@@ -23,8 +23,14 @@
 
 Typing %sa on an eligible task line inserts %sase: followed by one space, highlights the marker and leaves the caret ready for a recipe. Schedule, clear, undo and recipe editing keep working.
 
+## Notes
+
+[2026-12-22T04:31:42Z · dev-1e.1.land] Follow-up triage for interrupted landing: dev-1e.1.1 #1 was the only PROPOSED FOLLOW-UP. With bob-cli 7195231d count_words/check_budget and bob-plugins 58aabc22, I verified 6026/6000 on bob-navigation-hotkeys.md (error, 5996 before bob-cli-11y.3 commit 36acd181) and 10737/8000 on plugin-apis.md (pre-existing warning). Corroborated dev-b for both and bob-cli-rs for navigation, and attached the regression to active bob-cli-11y for its docs pass. No new task or decline. The Mac page at cc531abc is 5953/6000. No NO COMMIT entries. No whitelist entries found. Include these outcomes in final close.
+
+[2026-12-22T04:31:45Z · dev-1e.1.land] Landing review, keep open. Read the plan, both closed phases, all 4 notes and history. Bob 83d9079f inherited grammar 53 from ba5652bd, Mac 94f719df/acad9c1d/cc531abc uses genuine 08889b4e fixtures. Reviewed drift including shared Mac fixes ed34dbaa and 9700d631, picker/peek changes, Bob draft refs, projects, and grammar 54 machine routing ebf4c6ef/f466f6f7. On isolated 42dfd969 the pictured two-line edit is [27,27) to cursor 31, directive [24,30), empty payload [31,31). Schedule, explicit clear, preload dry run and duplicate rejection checked. But a dev_tools notebook wrongly expands despite empty completion, @work+ %sa still needs task, Fix %s|a offers SASE mid-token. Rechecked code at f466f6f7. On Linux Swift with cc531abc model methods and Bob replies the reused-space se: edit is rejected, and se: or se! above a note passes through instead of reconciling. The new two-machine colon stop also needs integration with bob-cli-122.10. No paired Mac p95 evidence in phase notes. The noted green 2212269e run does not prove cc531abc (push run 50970567794, recheck). No done return yet. Parent dev-1e has both close flags. The resuming lander must verify the fixes and current CI, record dev-1e return with both actual landed SHAs BEFORE closing dev-1e.1, then verify delegated closure.
+
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.dev-1e.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1e.1.land/README.md) | [dev-1e.1](dev-1e.1.md) | 0 |
+| [bbugyi200.athena.dev-1e.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-1e.1.land.md) | [dev-1e.1](dev-1e.1.md) | 0 |

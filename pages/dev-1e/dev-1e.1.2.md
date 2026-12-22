@@ -32,6 +32,7 @@ mac: Use the landed Bob responses in Mac Capture, preserve native undo and type-
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-1e.1.2--6][1] | Review phase scope and evidence required before closeout | 1 |
+| read-by | [agent:dev-1e.1.2--d][1] | Confirm completed scope and verification before closing the assigned bead | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-1e.1.2.md
 
