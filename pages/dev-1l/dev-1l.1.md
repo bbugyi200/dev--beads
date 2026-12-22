@@ -10,3 +10,9 @@
 ## Description
 
 An approved Bob launch that is killed before its proc is submitted starts by itself on a later scheduler pass, exactly once, and Bryan is alerted only when a launch is truly uncertain.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-1l.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1l.1.land/README.md) | [dev-1l.1](dev-1l.1.md) | 0 |
