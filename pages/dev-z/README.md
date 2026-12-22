@@ -124,7 +124,7 @@ Deployed both plugins to the athena vault with no -F. The mark changes after Obs
 | [bbugyi200.athena.dev-z.6.1.8](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.8/README.md) | [dev-z.6.1.8](dev-z.6.1.8.md) | 0 |
 | [bbugyi200.athena.dev-z.6.1.9](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.6.1.9.md) | [dev-z.6.1.9](dev-z.6.1.9.md) | 0 |
 | [bbugyi200.athena.dev-z.6.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.land/README.md) | [dev-z.6.1](dev-z.6.1.md) | 1 |
-| [bbugyi200.athena.dev-z.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.land.md) | [dev-z](README.md) | 1 |
+| [bbugyi200.athena.dev-z.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.land.md) | [dev-z](README.md) | 2 |
 
 ## Commits
 
@@ -140,6 +140,7 @@ Deployed both plugins to the athena vault with no -F. The mark changes after Obs
 | chezmoi | [`chezmoi@0c9bd31`](https://github.com/bbugyi200/dotfiles/commit/0c9bd315d71cb8635cdc067dd55aa178466a5e86) | feat(bob): drop retired agent\_plan and agent\_research capture tags | [dev-z.6.1.7](dev-z.6.1.7.md) | 2026-12-21 13:19:00 EST |
 | dev--plans | [`dev--plans@b278d4d`](https://github.com/bbugyi200/dev--plans/commit/b278d4df49ed744b28c5e93e493f97583365d21a) | chore(plans): mark retire\_bob\_agent\_tags done after dev-z.6.1 landing | [dev-z.6.1](dev-z.6.1.md) | 2026-12-22 00:38:25 EST |
 | dev--research | [`dev--research@0e5dcf2`](https://github.com/bbugyi200/dev--research/commit/0e5dcf2c13cbac1dfe507740dc830c1bc761af89) | docs(research): update the SASE block guide for the retired agent tags (dev-z) | [dev-z](README.md) | 2026-12-22 01:06:29 EST |
+| dev--plans | [`dev--plans@159e428`](https://github.com/bbugyi200/dev--plans/commit/159e4281b8471d36080df3f2f0f727f4c0e02fc1) | chore(plans): mark the SASE macro code blocks plan done | [dev-z](README.md) | 2026-12-22 01:27:20 EST |
 
 <!-- sase:referenced-by:start -->
 
