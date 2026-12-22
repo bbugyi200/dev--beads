@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [dev-1e.1.3](dev-1e.1.3.md) / dev-1e.1.3.2
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.dev-1e.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-1e.1.land.md) · **Assignee:** `dev-1e.1.3.2` · **Size:** medium
-**Created:** 2026-12-21 23:34:51 EST
+**Created:** 2026-12-21 23:34:51 EST · **Closed:** 2026-12-22 05:48:37 EST
 **Plan:** [202612/capture\_shortcut\_repairs.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/capture_shortcut_repairs.md)
 
 ## Description
@@ -27,6 +27,10 @@ editor: Record fixtures from the repaired Bob commit, fix the Mac shortcut and u
 
 [2026-12-22T09:07:55Z · dev-1e.1.3.2--1] macOS CI passed on the exact files being landed: tree 810aba6c, run https://github.com/bobs-org/bob-mac-capture/actions/runs/51004900532 (job macOS 26 SwiftPM: lint, build, test, bundle, launch smoke, install). This is the first run of these tests under real XCTest, so it settles the stand-in caveat in note 3. bob-cli-122.10 landed as a78a96f8 with exactly the files of the snapshot base, so the change applied to master without conflicts and gives the same tree hash. Next: land it, then watch the macOS run of the landed SHA before closing.
 
+[2026-12-22T09:57:39Z · dev-1e.1.3.2--2] Landed on bob-mac-capture master as 7381c60f: 38 files, tree 810aba6c, the same tree that passed macOS CI in run 51004900532 before landing; no machine menu files. The landed SHA's own run 51018535496 did not test anything on attempt 1: GitHub cancelled the job with no steps after 44 minutes (annotation: not acquired by Runner of type hosted). macos-ci-check refused to rerun it because master had moved to 64eb0e17, so I requested attempt 2 with gh run rerun; it is queued on the same SHA. A monitor watches it and allows one more rerun if no runner appears again. Local scratch branches and the scratch worktree are removed; everything in them is landed. Remaining: exact-SHA green, then close.
+
+[2026-12-22T10:48:37Z · dev-1e.1.3.2--3] Landed on bob-mac-capture master as 7381c60f2e6db39869bf090ee6455a25c630aa99 (38 files, tree 810aba6c). macOS CI passed on that tree before landing (run 51004900532) and on the landed SHA itself: run 51018535496, attempt 2, success, with lint, build, test, bundle, signature, launch smoke and install all passing. Attempt 1 of that run got no hosted runner and was cancelled before any step. epic-symbols is empty for this bead.
+
 ## Dependencies
 
 - **Depends on:** [dev-1e.1.3.1](dev-1e.1.3.1.md) ✓ · ⧖ 2026-12-21
@@ -44,7 +48,9 @@ editor: Record fixtures from the repaired Bob commit, fix the Mac shortcut and u
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-1e.1.3.1][1] | See what the dependent editor phase needs from this commit | 1 |
+| read-by | [agent:dev-1e.1.3.2--1][2] | Resume after monitor: need notes and evidence so far | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1e.1.3.1/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-1e.1.3.2.md
 
 <!-- sase:referenced-by:end -->

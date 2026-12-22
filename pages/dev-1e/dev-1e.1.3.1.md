@@ -30,7 +30,7 @@ MAC, installed older bob d68ca211 (NOT this change), n=40, quiet machine, p95 ms
 
 ## Dependencies
 
-- **Blocks:** [dev-1e.1.3.2](dev-1e.1.3.2.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [dev-1e.1.3.2](dev-1e.1.3.2.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / dev-1e
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-1e` · **Size:** large
-**Created:** 2026-12-21 12:52:52 EST
+**Created:** 2026-12-21 12:52:52 EST · **Closed:** 2026-12-22 10:44:50 EST
 
 ## Description
 
@@ -50,13 +50,13 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["dev-1e: Add syntax highlighting and auto-completion for `%sase` capture directive! [in_progress]"]
-    n1["dev-1e.1: Highlight and complete the SASE recipe directive in Bob Mac Capture [in_progress]"]
+    n0["dev-1e: Add syntax highlighting and auto-completion for `%sase` capture directive! [closed]"]
+    n1["dev-1e.1: Highlight and complete the SASE recipe directive in Bob Mac Capture [closed]"]
     n2["dev-1e.1.1: Author SASE marker spans and the safe edit in bob-cli [closed]"]
     n3["dev-1e.1.2: Apply the edit in the Mac capture panel [closed]"]
-    n4["dev-1e.1.3: Repair SASE shortcut eligibility and Mac editing across machine configurations [in_progress]"]
+    n4["dev-1e.1.3: Repair SASE shortcut eligibility and Mac editing across machine configurations [closed]"]
     n5["dev-1e.1.3.1: Make Bob prove the actual caret and target before expanding [closed]"]
-    n6["dev-1e.1.3.2: Apply both separator edits and preserve full spelling anywhere in a draft [in_progress]"]
+    n6["dev-1e.1.3.2: Apply both separator edits and preserve full spelling anywhere in a draft [closed]"]
     n0 --> n1
     n1 --> n2
     n1 --> n3
@@ -76,5 +76,5 @@ flowchart TD
 | [bbugyi200.athena.dev-1e.1.2](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-1e.1.2.md) | [dev-1e.1.2](dev-1e.1.2.md) | 0 |
 | [bbugyi200.athena.dev-1e.1.3.1](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1e.1.3.1/README.md) | [dev-1e.1.3.1](dev-1e.1.3.1.md) | 0 |
 | [bbugyi200.athena.dev-1e.1.3.2](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-1e.1.3.2.md) | [dev-1e.1.3.2](dev-1e.1.3.2.md) | 0 |
-| [bbugyi200.athena.dev-1e.1.3.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1e.1.3.land/README.md) | [dev-1e.1.3](dev-1e.1.3.md) | 0 |
+| [bbugyi200.athena.dev-1e.1.3.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-1e.1.3.land.md) | [dev-1e.1.3](dev-1e.1.3.md) | 0 |
 | [bbugyi200.athena.dev-1e.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-1e.1.land.md) | [dev-1e.1](dev-1e.1.md) | 0 |
