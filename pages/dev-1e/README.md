@@ -53,7 +53,7 @@ flowchart TD
     n0["dev-1e: Add syntax highlighting and auto-completion for `%sase` capture directive! [in_progress]"]
     n1["dev-1e.1: Highlight and complete the SASE recipe directive in Bob Mac Capture [in_progress]"]
     n2["dev-1e.1.1: Author SASE marker spans and the safe edit in bob-cli [closed]"]
-    n3["dev-1e.1.2: Apply the edit in the Mac capture panel [in_progress]"]
+    n3["dev-1e.1.2: Apply the edit in the Mac capture panel [closed]"]
     n0 --> n1
     n1 --> n2
     n1 --> n3

@@ -21,7 +21,7 @@ bob: Have Bob identify the marker and validate one shared edit for typing and me
 
 ## Dependencies
 
-- **Blocks:** [dev-1e.1.2](dev-1e.1.2.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [dev-1e.1.2](dev-1e.1.2.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 
