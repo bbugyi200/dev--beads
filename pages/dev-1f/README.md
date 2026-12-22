@@ -16,7 +16,7 @@
 | implemented-by | [plan:202612/agent_evidence_links.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | [bead:dev-1k][2] | Proposed by dev-1f.2 and triaged by the dev-1f land agent |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/agent_evidence_links.md
 [2]: https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-1k/README.md
@@ -94,9 +94,11 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-1f.3][1] | need epic context for phase 1f.3 | 1 |
-| read-by | [agent:dev-1g--esc_7c7d4920][2] | Does this epic own deploying the sase-bob plugin that also carries dev-1g? | 1 |
+| read-by | [agent:dev-1f.land--1][2] | Need plan path and status before closing epic | 1 |
+| read-by | [agent:dev-1g--esc_7c7d4920][3] | Does this epic own deploying the sase-bob plugin that also carries dev-1g? | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1f.3/README.md
-[2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-1g.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-1f.land.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-1g.md
 
 <!-- sase:referenced-by:end -->
