@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/retire_bob_agent_tags.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 9 automatic references — see [Referenced By](#referenced-by)._
+_Plus 10 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/retire_bob_agent_tags.md
 
@@ -78,6 +78,7 @@ FOLLOW-UPS:
 | read-by | [agent:dev-z.6.1.6][7] | need epic decisions and scope | 1 |
 | read-by | [agent:dev-z.6.1.7][8] | Need parent epic DECISIONS and phase design | 2 |
 | read-by | [agent:dev-z.6.1.8][9] | Need epic decisions and scope | 1 |
+| read-by | [agent:dev-z.6.1.land][10] | Confirm the close and re-read the parent link | 2 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-1g.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.10/README.md
@@ -88,5 +89,6 @@ FOLLOW-UPS:
 [7]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.6/README.md
 [8]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.7/README.md
 [9]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.8/README.md
+[10]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.land/README.md
 
 <!-- sase:referenced-by:end -->

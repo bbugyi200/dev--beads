@@ -52,7 +52,9 @@ NOT CHECKED: live Mac app UI and its installed version.
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-z.6.1.10][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:dev-z.6.1.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.10/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.land/README.md
 
 <!-- sase:referenced-by:end -->

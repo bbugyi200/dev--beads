@@ -34,8 +34,10 @@ request-safety: Keep retired spellings visible to the v2 reader for refusal, gua
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-z.6.1.10][1] | Need landed evidence and notes for the round-trip matrix | 1 |
 | read-by | [agent:dev-z.6.1.4][2] | Need the phase scope and design file | 6 |
+| read-by | [agent:dev-z.6.1.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.10/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.4/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/sase_macro_code_blocks.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 12 automatic references — see [Referenced By](#referenced-by)._
+_Plus 13 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/sase_macro_code_blocks.md
 
@@ -30,6 +30,27 @@ Retire #agent_plan and #agent_research in favor of plain #agent plus a reusable 
 [2026-12-20T11:00:54Z · dev-z.2.1.land] DISCOVERED ISSUE: Refresh all 9 bob-plugins vector mirrors updated by dev-z.2.1 (proposed by dev-z.2.1.2 #1) — all four req_instants and task_reqs copies in block-id-prompt, bob-ledger-tools, bob-navigation-hotkeys, and task-status-cycler, plus the bob-ledger-tools task_anatomy copy, matched pre-epic bob-cli 8dd9c34d byte for byte before dev-z.2.1 updated tests/fixtures/req_instants/vectors.json (RF2), tests/fixtures/task_reqs/{vectors,layout,writes}.json (RQ6, RQ29-31, RL76-86, RW100-108), and tests/fixtures/task_anatomy/vectors.json (TA13, TA25-30) in bob-cli@050bd1a0. Phase 4a (dev-z.4) must refresh all nine mirrors from landed bob-cli@050bd1a0 and run the JavaScript tests across all four plugins alongside the plugin scanner/anatomy updates.
 
 [2026-12-20T23:02:10Z · dev-z.4.1.land] DISCOVERED ISSUE: the canonical Zone 3 code-bracket glyph path does not draw a separated < >. It came from dev-z.2 (bob-cli-foundation) and is handed off in the dev-z.4 note: M10 3.5 5.5 8l4.5 4.5 M6 3.5l4.5 4.5L6 12.5. Its '<' spans x=5.5-10 and its '>' spans x=6-10.5 in the 16-unit viewBox, so the strokes cross and look like a diamond at 0.95em in real Obsidian. Proposed by dev-z.4.1.3 (note 1); the dev-z.4.1 land agent rechecked the geometry from the path. bob-ledger-tools renders the exact prescribed path with stroke-width 1.75, and bob-cli docs carry the same path as the contract. A fix should update the bob-cli contract and every consumer together (bob-ledger-tools anatomy marks, and bob-sase card header plus Bob Mac Capture dev-z.5 if they adopt it). Left for the dev-z land agent and design owner.
+
+[2026-12-22T06:05:06Z · dev-z.land] LANDING AUDIT (dev-z.land). One epic-caused defect remains, the bracket glyph from note 2. A tale fixes it and closes this epic.
+
+VERIFIED
+- Read all 6 phases, their 6 child epics and the 54 phases below them, plus nested epic dev-z.1.1.11. All are closed.
+- One NO COMMIT note exists: dev-z.1.1.1, incomplete. Its rerun committed sase-core 98f2474e, so it is settled.
+- Source matches the phase text: analyze_sase_block and task_dispatch in sase-core and sase, no work_research.py, Zone 3 and the retired-tag refusals in bob-cli, block checks in sase-bob, bob-sase, the Mac preload code, and chezmoi's sync entry and forw fix.
+- Decisions hold: bare fences, sase-scoped snippets, inline short cards, individual gates for $(...), and both bob-cli decision records.
+- Note 1 is resolved. All 14 req_instants, task_reqs, task_anatomy and task_line_tags mirrors in bob-plugins are byte-identical to bob-cli a82ee82e.
+- bob-plugins 5b6fb996, which the dev-z.6.1 lander had not run: 13,389 unit tests pass and 1 fails; 55 of 56 perf tests pass. Both failures start at d838d338 (bob-cli-122.4), not here.
+- sase-bob CI at 8241452 has the same 24 failures as at 4061216, so the newest dispatch commit added none. dev-15 and dev-1m cover the causes the dev-z.6.1 lander attributed. sase Master Gate is green at ea3c6208.
+- No epic-symbol entries and no parent bead.
+
+INTEGRATION
+- Reviewed commits since the epic started in all eight repositories. The only conflict was the public guide 202612/sase_blocks_user_guide.md. It still said the old tags work, described a fixed Mac hint bug, and listed the old refusal code, requests schema and %dispatch. Corrected in this turn.
+
+FOLLOW-UPS
+- dev-z.2 note 1, two parts, both reproduced: dev-1o (false overlap between strands of one web, small bug) and dev-1p (memory decisions for another repository, large feature).
+- New dev-1q: cabinets fallback paint test flakes under load. It predates this epic.
+- bob-sase bundle ceiling and the task-structure perf case: declined here. bob-cli-122.9 already proposed both, and my bisect is on bob-cli-122.
+- Every other proposal was settled by its child epic's lander. I checked those outcomes and changed none.
 
 ## Phases
 
@@ -89,7 +110,7 @@ Retire #agent_plan and #agent_research in favor of plain #agent plus a reusable 
 | [bbugyi200.athena.dev-z.6.1.8](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.8/README.md) | [dev-z.6.1.8](dev-z.6.1.8.md) | 0 |
 | [bbugyi200.athena.dev-z.6.1.9](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.6.1.9.md) | [dev-z.6.1.9](dev-z.6.1.9.md) | 0 |
 | [bbugyi200.athena.dev-z.6.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.land/README.md) | [dev-z.6.1](dev-z.6.1.md) | 1 |
-| [bbugyi200.athena.dev-z.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.land/README.md) | [dev-z](README.md) | 0 |
+| [bbugyi200.athena.dev-z.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.land/README.md) | [dev-z](README.md) | 1 |
 
 ## Commits
 
@@ -104,6 +125,7 @@ Retire #agent_plan and #agent_research in favor of plain #agent plus a reusable 
 | dev--plans | [`dev--plans@b33726e`](https://github.com/bbugyi200/dev--plans/commit/b33726e66205e95e4450ff446a1fe24df0406721) | chore(plans): mark mac\_capture\_sase\_blocks done (dev-z.5.1) | [dev-z.5.1](dev-z.5.1.md) | 2026-12-21 07:20:09 EST |
 | chezmoi | [`chezmoi@0c9bd31`](https://github.com/bbugyi200/dotfiles/commit/0c9bd315d71cb8635cdc067dd55aa178466a5e86) | feat(bob): drop retired agent\_plan and agent\_research capture tags | [dev-z.6.1.7](dev-z.6.1.7.md) | 2026-12-21 13:19:00 EST |
 | dev--plans | [`dev--plans@b278d4d`](https://github.com/bbugyi200/dev--plans/commit/b278d4df49ed744b28c5e93e493f97583365d21a) | chore(plans): mark retire\_bob\_agent\_tags done after dev-z.6.1 landing | [dev-z.6.1](dev-z.6.1.md) | 2026-12-22 00:38:25 EST |
+| dev--research | [`dev--research@0e5dcf2`](https://github.com/bbugyi200/dev--research/commit/0e5dcf2c13cbac1dfe507740dc830c1bc761af89) | docs(research): update the SASE block guide for the retired agent tags (dev-z) | [dev-z](README.md) | 2026-12-22 01:06:29 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -121,8 +143,9 @@ Retire #agent_plan and #agent_research in favor of plain #agent plus a reusable 
 | read-by | [agent:dev-z.2.1.land--code][8] | Confirm legend epic remains open and untouched | 1 |
 | read-by | [agent:dev-z.4.1.land][9] | Confirm the glyph DISCOVERED ISSUE note from the dev-z.4.1 landing | 1 |
 | read-by | [agent:dev-z.5.1.land--code][10] | Confirm legend was not closed by the epic close | 1 |
-| read-by | [agent:k5][11] | Context for researching sase blocks user guide | 1 |
-| read-by | [agent:k5--review][11] | Verify rollout status, migration and current Mac preload issue for the public user guide | 1 |
+| read-by | [agent:dev-z.6.1.land][11] | Need the parent epic decisions and open children | 1 |
+| read-by | [agent:k5][12] | Context for researching sase blocks user guide | 1 |
+| read-by | [agent:k5--review][12] | Verify rollout status, migration and current Mac preload issue for the public user guide | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.1p7/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.11.land/README.md
@@ -134,6 +157,7 @@ Retire #agent_plan and #agent_research in favor of plain #agent plus a reusable 
 [8]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.2.1.land.md
 [9]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.land.md
 [10]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.5.1.land.md
-[11]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.k5.md
+[11]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.land/README.md
+[12]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.k5.md
 
 <!-- sase:referenced-by:end -->

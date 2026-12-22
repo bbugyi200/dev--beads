@@ -37,9 +37,11 @@ declarative-swarms: Remove work_research.py's legacy launch path, keep shared sw
 | read-by | [agent:dev-1g--esc_7c7d4920][1] | Check the phase that removed work_research.py | 1 |
 | read-by | [agent:dev-z.6.1.10][2] | Need epic decisions and predecessor evidence for the round-trip phase | 1 |
 | read-by | [agent:dev-z.6.1.6][3] | check landed work and notes | 3 |
+| read-by | [agent:dev-z.6.1.land][4] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-1g.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.10/README.md
 [3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.6/README.md
+[4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.land/README.md
 
 <!-- sase:referenced-by:end -->

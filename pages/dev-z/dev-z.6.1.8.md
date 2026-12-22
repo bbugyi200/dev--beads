@@ -36,8 +36,10 @@ obsidian-tags: Confirm the committed config is applied, update bob-ledger-tools 
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-z.6.1.10][1] | Need epic decisions and predecessor evidence for the round-trip phase | 1 |
 | read-by | [agent:dev-z.6.1.8][2] | Need full details including notes | 2 |
+| read-by | [agent:dev-z.6.1.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.10/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.8/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.land/README.md
 
 <!-- sase:referenced-by:end -->

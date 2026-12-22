@@ -60,8 +60,9 @@ EVIDENCE: npm run build:check and docs:check passed. npm test (BOB_SASE_INTEGRAT
 | read-by | [agent:dev-z.6.1.10][4] | Need epic decisions and predecessor evidence for the round-trip phase | 1 |
 | read-by | [agent:dev-z.6.1.3][5] | Need ancestor epic decisions governing retired Bob tags | 1 |
 | read-by | [agent:dev-z.6.1.5][6] | Need the ancestor epic's DECISIONS governing this capture phase | 1 |
-| read-by | [agent:k5][7] | Determine which sase block user surfaces have landed | 2 |
-| read-by | [agent:k5--review][7] | Verify the stage of retirement and migration against the still dual-read sources | 1 |
+| read-by | [agent:dev-z.6.1.land][7] | Need the parent phase scope and notes | 2 |
+| read-by | [agent:k5][8] | Determine which sase block user surfaces have landed | 2 |
+| read-by | [agent:k5--review][8] | Verify the stage of retirement and migration against the still dual-read sources | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.1p7/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-1g.md
@@ -69,6 +70,7 @@ EVIDENCE: npm run build:check and docs:check passed. npm test (BOB_SASE_INTEGRAT
 [4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.10/README.md
 [5]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.3/README.md
 [6]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.5/README.md
-[7]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.k5.md
+[7]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.land/README.md
+[8]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.k5.md
 
 <!-- sase:referenced-by:end -->
