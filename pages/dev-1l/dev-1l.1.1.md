@@ -40,7 +40,9 @@ core: record in the sase-core journal whether a submit was attempted, and admit 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-1l.1.1][1] | Confirm the close and notes were recorded | 2 |
+| read-by | [agent:dev-1l.1.2][2] | Need what phase 1 landed | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1l.1.1/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1l.1.2/README.md
 
 <!-- sase:referenced-by:end -->
