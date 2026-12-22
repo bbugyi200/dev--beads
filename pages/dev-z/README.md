@@ -40,7 +40,7 @@ Retire #agent_plan and #agent_research in favor of plain #agent plus a reusable 
 | [dev-z.3](dev-z.3.md) | sase-bob reader, static +project/exposure checks, $(...) policy, and dual-read rollout | ✓ closed | large | 2026-12-19 | 1 | 0 |
 | [dev-z.4](dev-z.4.md) | Obsidian bob-sase LSP plugin, #agent capsule mark, bob-snippets sase scope, and chezmoi config | ✓ closed | xlarge | 2026-12-19 | 1 | 0 |
 | [dev-z.5](dev-z.5.md) | Bob Mac Capture resident sase lsp, preload/diff UX, and sase-scope Snipstop | ✓ closed | xlarge | 2026-12-19 | 1 | 0 |
-| [dev-z.6](dev-z.6.md) | Dry-run vault migration and hard retirement of #agent\_plan and #agent\_research | ◐ in_progress | large | 2026-12-19 | 1 | 0 |
+| [dev-z.6](dev-z.6.md) | Dry-run vault migration and hard retirement of #agent\_plan and #agent\_research | ✓ closed | large | 2026-12-19 | 1 | 0 |
 
 ## Agents
 
@@ -88,7 +88,7 @@ Retire #agent_plan and #agent_research in favor of plain #agent plus a reusable 
 | [bbugyi200.athena.dev-z.6.1.7](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.7/README.md) | [dev-z.6.1.7](dev-z.6.1.7.md) | 1 |
 | [bbugyi200.athena.dev-z.6.1.8](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.8/README.md) | [dev-z.6.1.8](dev-z.6.1.8.md) | 0 |
 | [bbugyi200.athena.dev-z.6.1.9](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.6.1.9.md) | [dev-z.6.1.9](dev-z.6.1.9.md) | 0 |
-| [bbugyi200.athena.dev-z.6.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.land/README.md) | [dev-z.6.1](dev-z.6.1.md) | 0 |
+| [bbugyi200.athena.dev-z.6.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.land/README.md) | [dev-z.6.1](dev-z.6.1.md) | 1 |
 | [bbugyi200.athena.dev-z.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.land/README.md) | [dev-z](README.md) | 0 |
 
 ## Commits
@@ -103,6 +103,7 @@ Retire #agent_plan and #agent_research in favor of plain #agent plus a reusable 
 | dev--plans | [`dev--plans@4b179b3`](https://github.com/bbugyi200/dev--plans/commit/4b179b363ba32a8d41650684036bfa3f91a10809) | chore(plans): mark obsidian\_sase\_surfaces and dev\_z41\_landing done (dev-z.4.1) | [dev-z.4.1](dev-z.4.1.md) | 2026-12-21 05:43:00 EST |
 | dev--plans | [`dev--plans@b33726e`](https://github.com/bbugyi200/dev--plans/commit/b33726e66205e95e4450ff446a1fe24df0406721) | chore(plans): mark mac\_capture\_sase\_blocks done (dev-z.5.1) | [dev-z.5.1](dev-z.5.1.md) | 2026-12-21 07:20:09 EST |
 | chezmoi | [`chezmoi@0c9bd31`](https://github.com/bbugyi200/dotfiles/commit/0c9bd315d71cb8635cdc067dd55aa178466a5e86) | feat(bob): drop retired agent\_plan and agent\_research capture tags | [dev-z.6.1.7](dev-z.6.1.7.md) | 2026-12-21 13:19:00 EST |
+| dev--plans | [`dev--plans@b278d4d`](https://github.com/bbugyi200/dev--plans/commit/b278d4df49ed744b28c5e93e493f97583365d21a) | chore(plans): mark retire\_bob\_agent\_tags done after dev-z.6.1 landing | [dev-z.6.1](dev-z.6.1.md) | 2026-12-22 00:38:25 EST |
 
 <!-- sase:referenced-by:start -->
 

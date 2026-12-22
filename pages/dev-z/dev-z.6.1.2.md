@@ -34,8 +34,10 @@ requests-v2: Pin every agents requests path in sase-bob to schema 2, migrate suc
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:dev-z.6.1.2][1] | Need full description, notes, and DECISIONS | 6 |
+| read-by | [agent:dev-z.6.1.10][1] | Need landed evidence and notes for the round-trip matrix | 1 |
+| read-by | [agent:dev-z.6.1.2][2] | Need full description, notes, and DECISIONS | 6 |
 
-[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.2/README.md
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.10/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.2/README.md
 
 <!-- sase:referenced-by:end -->

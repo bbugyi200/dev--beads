@@ -38,7 +38,7 @@ Rollback: reinstall from 44d257aa.
 ## Dependencies
 
 - **Depends on:** [dev-z.3](dev-z.3.md) ✓ · ⧖ 2026-12-19
-- **Blocks:** [dev-z.6](dev-z.6.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [dev-z.6](dev-z.6.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 

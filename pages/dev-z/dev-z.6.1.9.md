@@ -45,10 +45,12 @@ mac-capture: Update the current Mac task-tag examples and add coverage from the 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-1f.2][1] | Check whether the existing docs budget warning already has a tracking task | 1 |
-| read-by | [agent:dev-z.6.1.9--3][2] | Need phase scope and notes before staging post-commit CI watch and keep-bead commit | 1 |
-| read-by | [agent:dev-z.6.1.9--8][2] | Continue assigned bead after macos-ci-check; inspect status, notes, leftovers before close-or-keep | 1 |
+| read-by | [agent:dev-z.6.1.10][2] | Need epic decisions and predecessor evidence for the round-trip phase | 1 |
+| read-by | [agent:dev-z.6.1.9--3][3] | Need phase scope and notes before staging post-commit CI watch and keep-bead commit | 1 |
+| read-by | [agent:dev-z.6.1.9--8][3] | Continue assigned bead after macos-ci-check; inspect status, notes, leftovers before close-or-keep | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1f.2/README.md
-[2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.6.1.9.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.10/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.6.1.9.md
 
 <!-- sase:referenced-by:end -->
