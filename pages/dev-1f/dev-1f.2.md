@@ -36,7 +36,9 @@ note-links: `--evidence-json` items may be {text, link} objects. bob checks the 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-1f.2][1] | Need phase notes check after implementation progress | 3 |
+| read-by | [agent:dev-1f.4][2] | Check dependency phase statuses for relink | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1f.2/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1f.4/README.md
 
 <!-- sase:referenced-by:end -->

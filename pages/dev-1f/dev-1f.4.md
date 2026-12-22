@@ -34,8 +34,10 @@ relink: add `sase bob evidence relink (-a STEM | -A) [-n] [-j]`. It re-resolves 
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:dev-1g--esc_7c7d4920][1] | Coordinate dev-1g rollout with the dev-1f install gate | 1 |
+| read-by | [agent:dev-1f.4][1] | check notes and remaining work | 3 |
+| read-by | [agent:dev-1g--esc_7c7d4920][2] | Coordinate dev-1g rollout with the dev-1f install gate | 1 |
 
-[1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-1g.md
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1f.4/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-1g.md
 
 <!-- sase:referenced-by:end -->

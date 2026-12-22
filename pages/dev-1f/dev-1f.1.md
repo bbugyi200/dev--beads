@@ -34,7 +34,9 @@ resolve-cli: add `sase artifact resolve -p <project> -j -- <item>...`, which tur
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-1f.1][1] | Need notes, remaining work, and design file path | 5 |
+| read-by | [agent:dev-1f.4][2] | Check dependency phase statuses for relink | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1f.1/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1f.4/README.md
 
 <!-- sase:referenced-by:end -->
