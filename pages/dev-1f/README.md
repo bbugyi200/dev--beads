@@ -78,7 +78,7 @@ flowchart TD
 | [bbugyi200.athena.dev-1f.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1f.3/README.md) | [dev-1f.3](dev-1f.3.md) | 0 |
 | [bbugyi200.athena.dev-1f.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1f.4/README.md) | [dev-1f.4](dev-1f.4.md) | 0 |
 | [bbugyi200.athena.dev-1f.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1f.5/README.md) | [dev-1f.5](dev-1f.5.md) | 1 |
-| [bbugyi200.athena.dev-1f.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-1f.land.md) | [dev-1f](README.md) | 1 |
+| [bbugyi200.athena.dev-1f.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-1f.land.md) | [dev-1f](README.md) | 2 |
 
 ## Commits
 
@@ -86,6 +86,7 @@ flowchart TD
 |---|---|---|---|---|
 | dev--research | [`dev--research@3941b8a`](https://github.com/bbugyi200/dev--research/commit/3941b8a00120738051c65d38da8a673b0743fe67) | docs(research): index evidence link study | [dev-1f.5](dev-1f.5.md) | 2026-12-21 17:03:15 EST |
 | dev | [`06bf311`](https://github.com/bbugyi200/dev/commit/06bf31181eeb9cfb25bf2a5d336c79e41420df43) | docs(readme): link public research index headings for bob-cli and sase-bob | [dev-1f](README.md) | 2026-12-21 20:07:30 EST |
+| dev--plans | [`dev--plans@8f7d4e1`](https://github.com/bbugyi200/dev--plans/commit/8f7d4e1fb17fbcd9a716f880c0a127999cba0bed) | chore(plans): mark agent\_evidence\_links done after dev-1f landing | [dev-1f](README.md) | 2026-12-21 20:11:23 EST |
 
 <!-- sase:referenced-by:start -->
 
