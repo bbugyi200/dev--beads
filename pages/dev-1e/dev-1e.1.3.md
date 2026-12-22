@@ -47,7 +47,13 @@ Triage: no NO COMMIT entries and no new proposals. The one inherited proposal, d
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.dev-1e.1.3.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-1e.1.3.land.md) | [dev-1e.1.3](dev-1e.1.3.md) | 0 |
+| [bbugyi200.athena.dev-1e.1.3.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-1e.1.3.land.md) | [dev-1e.1.3](dev-1e.1.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| dev--plans | [`dev--plans@ef4815a`](https://github.com/bbugyi200/dev--plans/commit/ef4815afca23ac9e41d6e4ba9b94115379431682) | docs(plans): mark the SASE capture directive and shortcut repair plans done | [dev-1e.1.3](dev-1e.1.3.md) | 2026-12-22 13:28:51 EST |
 
 <!-- sase:referenced-by:start -->
 
