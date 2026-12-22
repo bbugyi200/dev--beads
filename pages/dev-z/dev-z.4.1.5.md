@@ -16,7 +16,7 @@
 | related | file:explicit:e1145ce0c6c7c43d1ad5f660 | attached via sase artifact create --bead |
 | related | file:explicit:e48ea977860b8f3e1043f030 | attached via sase artifact create --bead |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -67,10 +67,12 @@ sase bead epic-symbols dev-z.4.1.5 returned zero entries. Confirmed the warning 
 | read-by | [agent:dev-z.4.1.4--1][2] | Check whether deployment tracking warnings for bob-sase are already noted by the owning phase | 1 |
 | read-by | [agent:dev-z.4.1.5--1][3] | Need the phase scope and design file | 1 |
 | read-by | [agent:dev-z.4.1.land][4] | Need the child scope and notes | 1 |
+| read-by | [agent:dev-z.land][5] | Legend landing: audit grandchild notes for follow-ups and NO COMMIT entries | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.2.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.4.md
 [3]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.5.md
 [4]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.land.md
+[5]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.land.md
 
 <!-- sase:referenced-by:end -->

@@ -21,7 +21,7 @@
 | related | file:explicit:6d803158700c84870b2c2b10 | attached via sase artifact create --bead |
 | related | file:explicit:9bb370c887ba4cbcafc49f8a | attached via sase artifact create --bead |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/obsidian_sase_surfaces.md
 [2]: https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-17/README.md
@@ -97,7 +97,9 @@ CLOSEOUT: sase bead epic-symbols lists no entries for dev-z.4.1 or dev-z.4. The 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-z.4.1.land][1] | Need the epic scope, children, and linked plan file | 1 |
+| read-by | [agent:dev-z.land][2] | Need the child epic notes and close evidence | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.land.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.land.md
 
 <!-- sase:referenced-by:end -->

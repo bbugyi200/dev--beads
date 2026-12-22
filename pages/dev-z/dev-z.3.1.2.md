@@ -37,9 +37,11 @@ sase-bob-static-analysis-and-routing: Add bob_sase.sase_block two-pass static an
 | read-by | [agent:dev-z.3.1.1][1] | See sibling scope | 1 |
 | read-by | [agent:dev-z.3.1.2][2] | Need the phase scope and design file | 4 |
 | read-by | [agent:dev-z.3.1.land][3] | Need the child scope and notes | 1 |
+| read-by | [agent:dev-z.land][4] | Legend landing: audit grandchild notes for follow-ups and NO COMMIT entries | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.3.1.1/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.3.1.2/README.md
 [3]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.3.1.land.md
+[4]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.land.md
 
 <!-- sase:referenced-by:end -->

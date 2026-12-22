@@ -33,7 +33,9 @@ preload-diff: Show a resolved @route+id target's existing highlighted sase block
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-z.5.1.5][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:dev-z.land][2] | Legend landing: audit grandchild notes for follow-ups and NO COMMIT entries | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.5.1.5/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.land.md
 
 <!-- sase:referenced-by:end -->

@@ -29,8 +29,10 @@ dispatch-schema: Validate task_dispatch against macro inputs, expose its schema 
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-z.1.1.11.land][1] | Review parent epic dev-z.1.1 descendants before resumed landing | 1 |
 | read-by | [agent:dev-z.1.1.2][2] | Need the phase scope and design file | 3 |
+| read-by | [agent:dev-z.land][3] | Legend landing: audit grandchild notes for follow-ups and NO COMMIT entries | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.11.land/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.2/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.land.md
 
 <!-- sase:referenced-by:end -->

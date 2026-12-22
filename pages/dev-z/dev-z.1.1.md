@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/task_block_dispatch.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 8 automatic references — see [Referenced By](#referenced-by)._
+_Plus 9 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/task_block_dispatch.md
 
@@ -87,6 +87,7 @@ For the resumed landing: after the child epic lands, recheck pins and checks. Th
 | read-by | [agent:dev-z.1.1.6][6] | Check parent epic DECISIONS and context | 1 |
 | read-by | [agent:dev-z.1.1.8][7] | Need epic DECISIONS that bind swarm-template work | 1 |
 | read-by | [agent:dev-z.1.1.9][8] | Need parent epic DECISIONS and status | 2 |
+| read-by | [agent:dev-z.land][9] | Need the child epic notes and close evidence | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.10/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.11.land/README.md
@@ -96,5 +97,6 @@ For the resumed landing: after the child epic lands, recheck pins and checks. Th
 [6]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.6/README.md
 [7]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.8/README.md
 [8]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.9/README.md
+[9]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.land.md
 
 <!-- sase:referenced-by:end -->

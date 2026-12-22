@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / dev-z
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.7c.plan](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.research.7c.plan.md) · **Assignee:** `dev-z.land`
-**Created:** 2026-12-19 15:50:05 EST
+**Created:** 2026-12-19 15:50:05 EST · **Closed:** 2026-12-22 01:25:43 EST
 **Plan:** [202612/sase\_macro\_code\_blocks.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/sase_macro_code_blocks.md)
 
 <!-- sase:links:start -->
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/sase_macro_code_blocks.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 13 automatic references — see [Referenced By](#referenced-by)._
+_Plus 14 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/sase_macro_code_blocks.md
 
@@ -51,6 +51,20 @@ FOLLOW-UPS
 - New dev-1q: cabinets fallback paint test flakes under load. It predates this epic.
 - bob-sase bundle ceiling and the task-structure perf case: declined here. bob-cli-122.9 already proposed both, and my bisect is on bob-cli-122.
 - Every other proposal was settled by its child epic's lander. I checked those outcomes and changed none.
+
+[2026-12-22T06:25:43Z · dev-z.land--code] Landed. Note 1 (vector mirrors) was verified by the lander in note 3. Note 2 (glyph) is fixed here: the bracket path is now M6 3.5 1.5 8l4.5 4.5 M10 3.5l4.5 4.5L10 12.5 in bob-cli docs/task-anatomy.md and the task-owned-sase-blocks decision record, in Ledger Tools 1.190.1, and in the bob-sase 0.2.2 card, which now draws it as one path.
+
+New tests: the two brackets must not touch, and the card must match the stylesheet. Both fail on the old path.
+
+Ran:
+- bob-plugins unit suite: 13,376 pass, 1 fails (the known bob-sase bundle ceiling, now 92,976 bytes). test-ledger-tools-task-tags ran separately: 17 pass.
+- Perf suite: 55 of 56 pass. The failure is the known task-structure providers case.
+- build:check, docs:check, bob-cli just docs-check and git diff --check: pass.
+- test:e2e:sase in real Obsidian: pass.
+- Task-anatomy e2e: Reading view passes. The four Live Preview anatomy cases time out, and the two in the look group also do on unmodified 5b6fb996. The cause is d838d338, recorded on bob-cli-122 note 8. With that one line fixed in a scratch copy, all 12 cases pass.
+- Looked at light and dark screenshots in both views (Live Preview from the scratch copy): the mark reads as < >.
+
+Deployed both plugins to the athena vault with no -F. The mark changes after Obsidian restarts.
 
 ## Phases
 
@@ -110,7 +124,7 @@ FOLLOW-UPS
 | [bbugyi200.athena.dev-z.6.1.8](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.8/README.md) | [dev-z.6.1.8](dev-z.6.1.8.md) | 0 |
 | [bbugyi200.athena.dev-z.6.1.9](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.6.1.9.md) | [dev-z.6.1.9](dev-z.6.1.9.md) | 0 |
 | [bbugyi200.athena.dev-z.6.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.land/README.md) | [dev-z.6.1](dev-z.6.1.md) | 1 |
-| [bbugyi200.athena.dev-z.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.land/README.md) | [dev-z](README.md) | 1 |
+| [bbugyi200.athena.dev-z.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.land.md) | [dev-z](README.md) | 1 |
 
 ## Commits
 
@@ -144,8 +158,9 @@ FOLLOW-UPS
 | read-by | [agent:dev-z.4.1.land][9] | Confirm the glyph DISCOVERED ISSUE note from the dev-z.4.1 landing | 1 |
 | read-by | [agent:dev-z.5.1.land--code][10] | Confirm legend was not closed by the epic close | 1 |
 | read-by | [agent:dev-z.6.1.land][11] | Need the parent epic decisions and open children | 1 |
-| read-by | [agent:k5][12] | Context for researching sase blocks user guide | 1 |
-| read-by | [agent:k5--review][12] | Verify rollout status, migration and current Mac preload issue for the public user guide | 1 |
+| read-by | [agent:dev-z.land][12] | Need the epic scope, children, and linked plan file | 1 |
+| read-by | [agent:k5][13] | Context for researching sase blocks user guide | 1 |
+| read-by | [agent:k5--review][13] | Verify rollout status, migration and current Mac preload issue for the public user guide | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.1p7/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.11.land/README.md
@@ -158,6 +173,7 @@ FOLLOW-UPS
 [9]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.land.md
 [10]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.5.1.land.md
 [11]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.land/README.md
-[12]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.k5.md
+[12]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.land.md
+[13]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.k5.md
 
 <!-- sase:referenced-by:end -->

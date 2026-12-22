@@ -30,9 +30,11 @@ zone-writers: Provide one lossless Zone 3 set, replace and clear operation for l
 | read-by | [agent:dev-z.2.1.10][1] | Check prerequisite zone-writers details | 1 |
 | read-by | [agent:dev-z.2.1.6][2] | Confirm the phase stayed closed after the keep declaration | 6 |
 | read-by | [agent:dev-z.2.1.9][3] | Check sibling phase notes for any clean-base test or lint issues | 1 |
+| read-by | [agent:dev-z.land][4] | Legend landing: audit grandchild notes for follow-ups and NO COMMIT entries | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.10/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.6/README.md
 [3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.9/README.md
+[4]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.land.md
 
 <!-- sase:referenced-by:end -->

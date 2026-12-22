@@ -37,10 +37,12 @@ retire-intake: Remove live legacy mode selection from sase-bob, keep recipe mode
 | read-by | [agent:dev-z.6.1.3][2] | Need the phase scope, prior notes, and design file before completing assigned work | 1 |
 | read-by | [agent:dev-z.6.1.4][3] | Need closed retire-intake notes to see what already landed | 1 |
 | read-by | [agent:dev-z.6.1.land][4] | Need the child scope and notes | 1 |
+| read-by | [agent:dev-z.land][5] | Legend landing: audit grandchild notes for follow-ups and NO COMMIT entries | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.10/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.3/README.md
 [3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.4/README.md
 [4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.land/README.md
+[5]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.land.md
 
 <!-- sase:referenced-by:end -->

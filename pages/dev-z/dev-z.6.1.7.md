@@ -42,10 +42,12 @@ tag-config: Update chezmoi's capture.tags and comments, check the resulting cata
 | read-by | [agent:dev-z.6.1.7][2] | Need the phase scope and design file | 5 |
 | read-by | [agent:dev-z.6.1.8][3] | Need tag-config results and post-commit apply status | 1 |
 | read-by | [agent:dev-z.6.1.land][4] | Need the child scope and notes | 1 |
+| read-by | [agent:dev-z.land][5] | Legend landing: audit grandchild notes for follow-ups and NO COMMIT entries | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.10/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.7/README.md
 [3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.8/README.md
 [4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.land/README.md
+[5]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.land.md
 
 <!-- sase:referenced-by:end -->

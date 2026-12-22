@@ -30,10 +30,12 @@ swarm-template: Declare task_dispatch and append optional bead_id in sase-resear
 | read-by | [agent:dev-z.1.1.11.land][2] | Review parent epic dev-z.1.1 descendants before resumed landing | 1 |
 | read-by | [agent:dev-z.1.1.8][3] | Need current status, notes, and whether earlier work already closed this phase | 5 |
 | read-by | [agent:dev-z.1.1.9][4] | Check sibling phase notes for interface alignment | 1 |
+| read-by | [agent:dev-z.land][5] | Legend landing: audit grandchild notes for follow-ups and NO COMMIT entries | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.10/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.11.land/README.md
 [3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.8/README.md
 [4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.9/README.md
+[5]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.land.md
 
 <!-- sase:referenced-by:end -->

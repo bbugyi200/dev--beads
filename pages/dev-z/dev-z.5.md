@@ -55,12 +55,14 @@ Rollback: reinstall from 44d257aa.
 | read-by | [agent:1p7][1] | Check phase progress for dev-z vs bob-cli-11d conflict analysis | 1 |
 | read-by | [agent:dev-z.2.1.land--code][2] | Need current Phase 5 status before appending capture-client handoff note | 1 |
 | read-by | [agent:dev-z.5.1.land--code][3] | Confirm whether parent phase auto-closed and if legend stayed open | 2 |
-| read-by | [agent:k5][4] | Determine which sase block user surfaces have landed | 2 |
-| read-by | [agent:k5--review][4] | Verify conditions for the bare-target Mac Capture hint and preload workaround | 1 |
+| read-by | [agent:dev-z.land][4] | Need the child scope and notes | 1 |
+| read-by | [agent:k5][5] | Determine which sase block user surfaces have landed | 2 |
+| read-by | [agent:k5--review][5] | Verify conditions for the bare-target Mac Capture hint and preload workaround | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.1p7/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.2.1.land.md
 [3]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.5.1.land.md
-[4]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.k5.md
+[4]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.land.md
+[5]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.k5.md
 
 <!-- sase:referenced-by:end -->

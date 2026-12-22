@@ -31,8 +31,10 @@ masked-readers: Share the raw-line index across note tasks, IDs, requirements, d
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-z.2.1.2][1] | Need the phase scope and design file | 2 |
 | read-by | [agent:dev-z.2.1.3][2] | Check prerequisite phases and landed commits/notes | 1 |
+| read-by | [agent:dev-z.land][3] | Legend landing: audit grandchild notes for follow-ups and NO COMMIT entries | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.2/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.3/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.land.md
 
 <!-- sase:referenced-by:end -->

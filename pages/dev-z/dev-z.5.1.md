@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/mac_capture_sase_blocks.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/mac_capture_sase_blocks.md
 
@@ -59,7 +59,9 @@ INTEGRATION: no non-epic commits landed on bob-mac-capture (44d257aa..28d9bff1 a
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-z.5.1.land--code][1] | Confirm epic closed with the intended close note | 2 |
+| read-by | [agent:dev-z.land][2] | Need the child epic notes and close evidence | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.5.1.land.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.land.md
 
 <!-- sase:referenced-by:end -->

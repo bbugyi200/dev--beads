@@ -69,8 +69,10 @@ The one candidate docs failure was missing literal smoke queries for %sase: and 
 | read-by | [agent:dev-z.2.1.11--b][2] | Audit the assigned phase, latest notes and evidence before verifying and closing it | 1 |
 | read-by | [agent:dev-z.2.1.11--c][2] | Verify exact phase identity and status field for guarded close after the final check | 2 |
 | read-by | [agent:dev-z.2.1.11--esc_62881aeb][2] | Recover the stranded capture phase including its validation constraints and prior notes | 1 |
+| read-by | [agent:dev-z.land][3] | Legend landing: audit grandchild notes for follow-ups and NO COMMIT entries | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.10/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.2.1.11.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.land.md
 
 <!-- sase:referenced-by:end -->

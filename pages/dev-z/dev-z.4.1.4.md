@@ -41,8 +41,10 @@ sase bead epic-symbols dev-z.4.1.4 found no entries. Confirmed the missing Justf
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-z.4.1.4--1][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:dev-z.4.1.land][2] | Need the child scope and notes | 1 |
+| read-by | [agent:dev-z.land][3] | Legend landing: audit grandchild notes for follow-ups and NO COMMIT entries | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.4.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.land.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.land.md
 
 <!-- sase:referenced-by:end -->

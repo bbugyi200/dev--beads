@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | related | [bead:dev-14][1] | Phase dev-z.2.1.5 reported this unrelated parallel-load wall-clock flake in bob-cli |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-14/README.md
 
@@ -46,8 +46,10 @@ anatomy: Represent the opener and bounded extent in task children, anatomy, layo
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-z.2.1.5][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:dev-z.2.1.9][2] | Check recorded clean-base check failures and existing task citations | 2 |
+| read-by | [agent:dev-z.land][3] | Legend landing: audit grandchild notes for follow-ups and NO COMMIT entries | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.5/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.9/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.land.md
 
 <!-- sase:referenced-by:end -->

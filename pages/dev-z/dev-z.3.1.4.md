@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | related | [bead:dev-16][1] | Direct claim failed during this phase on both the edited and unedited trees |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-16/README.md
 
@@ -49,8 +49,10 @@ sase-bob-e2e-privacy-and-docs: Update e2e/privacy.py for v2 sase_block envelopes
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-z.3.1.4][1] | Need the phase scope and design file | 3 |
 | read-by | [agent:dev-z.3.1.land][2] | Need the child scope and notes | 1 |
+| read-by | [agent:dev-z.land][3] | Legend landing: audit grandchild notes for follow-ups and NO COMMIT entries | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.3.1.4/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.3.1.land.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.land.md
 
 <!-- sase:referenced-by:end -->

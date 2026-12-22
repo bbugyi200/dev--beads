@@ -28,8 +28,10 @@ transfers: Protect fence bytes from fragment reindentation, link and ID repairs,
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-z.2.1.7][1] | Need the phase scope, design file, and prior notes before continuing work | 1 |
 | read-by | [agent:dev-z.2.1.9][2] | Check sibling phase notes for pre-existing clean-base check follow-ups | 1 |
+| read-by | [agent:dev-z.land][3] | Legend landing: audit grandchild notes for follow-ups and NO COMMIT entries | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.7/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.9/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.land.md
 
 <!-- sase:referenced-by:end -->

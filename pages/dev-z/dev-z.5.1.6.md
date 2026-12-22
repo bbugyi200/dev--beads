@@ -43,7 +43,9 @@ snippets-sase: Load a cached snipstop export --scope sase snapshot, lift the cod
 | read-by | [agent:dev-z.5.1.6--7][1] | Verify phase follow-up notes remain unchanged while final exact-SHA CI runs | 2 |
 | read-by | [agent:dev-z.5.1.6--8][1] | Re-read the assigned phase and compare its existing proposed follow-ups before closure | 1 |
 | read-by | [agent:dev-z.5.1.6--9][1] | Re-read the assigned phase, its scope, and follow-up notes before repairing and closing it | 1 |
+| read-by | [agent:dev-z.land][2] | Legend landing: audit grandchild notes for follow-ups and NO COMMIT entries | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.5.1.6.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.land.md
 
 <!-- sase:referenced-by:end -->

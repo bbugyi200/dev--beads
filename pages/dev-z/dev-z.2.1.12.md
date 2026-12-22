@@ -18,3 +18,15 @@ records: Obtain a Bob CLI project plan for the commissioned glossary:sase-block 
 ## Dependencies
 
 - **Depends on:** [dev-z.2.1.11](dev-z.2.1.11.md) ✓ · ⧖ 2026-12-19
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-z.land][1] | Legend landing: audit grandchild notes for follow-ups and NO COMMIT entries | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.land.md
+
+<!-- sase:referenced-by:end -->

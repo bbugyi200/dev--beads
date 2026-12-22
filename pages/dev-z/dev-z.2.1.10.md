@@ -32,8 +32,10 @@ capture-edits: Connect new tasks and explicit @route+id edits to Zone 3 and the 
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-z.2.1.10][1] | Need the phase scope and design file | 4 |
 | read-by | [agent:dev-z.2.1.11--esc_62881aeb][2] | Identify exact inherited YouTube gate failures and control evidence | 1 |
+| read-by | [agent:dev-z.land][3] | Legend landing: audit grandchild notes for follow-ups and NO COMMIT entries | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.2.1.10/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.2.1.11.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.land.md
 
 <!-- sase:referenced-by:end -->

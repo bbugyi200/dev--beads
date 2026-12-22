@@ -82,10 +82,12 @@ Evidence on sase-bob base 0b03780: sase tool run check passed with 1551 tests an
 | read-by | [agent:dev-z.1.1.11.land][2] | Need dev-z.3 scope for recording analyzer interface and revisions handoff | 1 |
 | read-by | [agent:dev-z.2.1.land--code][3] | Confirm the stored handoff note has the exact v2 sase_block sample | 3 |
 | read-by | [agent:dev-z.3.1.land][4] | Need the parent phase scope and notes | 2 |
+| read-by | [agent:dev-z.land][5] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.1p7/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.1.1.11.land/README.md
 [3]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.2.1.land.md
 [4]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.3.1.land.md
+[5]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.land.md
 
 <!-- sase:referenced-by:end -->
