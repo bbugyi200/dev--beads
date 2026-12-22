@@ -13,7 +13,7 @@ bridge: make sase-bob harvest show Queued while the host will resume a launch, a
 
 ## Dependencies
 
-- **Depends on:** [dev-1l.1.2](dev-1l.1.2.md) ◐ · ⧖ 2026-12-22
+- **Depends on:** [dev-1l.1.2](dev-1l.1.2.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 

@@ -16,3 +16,15 @@ An approved Bob launch that is killed before its proc is submitted starts by its
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-1l.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1l.1.land/README.md) | [dev-1l.1](dev-1l.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-1l.1.1][1] | Check epic decisions and notes | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1l.1.1/README.md
+
+<!-- sase:referenced-by:end -->

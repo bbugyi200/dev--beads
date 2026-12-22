@@ -38,7 +38,7 @@ flowchart TD
     n0["dev-1l: Fix `Launch of bob-cli-12d was unproven` error that just showed on apollo! [in_progress]"]
     n1["dev-1l.1: Finish approved launches that a scheduler restart interrupts [in_progress]"]
     n2["dev-1l.1.1: Record submit progress and admit resumable reservations [closed]"]
-    n3["dev-1l.1.2: Mark the submit attempt and resume interrupted launches [in_progress]"]
+    n3["dev-1l.1.2: Mark the submit attempt and resume interrupted launches [closed]"]
     n4["dev-1l.1.3: Keep resumable launches Queued in Bob [in_progress]"]
     n0 --> n1
     n1 --> n2
@@ -57,3 +57,17 @@ flowchart TD
 | [bbugyi200.athena.dev-1l.1.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1l.1.2/README.md) | [dev-1l.1.2](dev-1l.1.2.md) | 0 |
 | [bbugyi200.athena.dev-1l.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1l.1.3/README.md) | [dev-1l.1.3](dev-1l.1.3.md) | 0 |
 | [bbugyi200.athena.dev-1l.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1l.1.land/README.md) | [dev-1l.1](dev-1l.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-1l.1.1][1] | Check origin task context | 1 |
+| read-by | [agent:dev-z.6.1.land][2] | Check whether this new task overlaps dev-z.6.1 follow-ups | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1l.1.1/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.land/README.md
+
+<!-- sase:referenced-by:end -->
