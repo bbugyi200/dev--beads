@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/capture_shortcut_repairs.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/capture_shortcut_repairs.md
 
 <!-- sase:links:end -->
@@ -28,3 +30,17 @@ Typing %sa and picking the recipe row agree on valid locations. The Mac panel ap
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-1e.1.3.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1e.1.3.land/README.md) | [dev-1e.1.3](dev-1e.1.3.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-1e.1.3.1][1] | Parent epic decisions | 1 |
+| read-by | [agent:dev-z.land][2] | Check that the running epic does not overlap the dev-z glyph fix | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1e.1.3.1/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.land.md
+
+<!-- sase:referenced-by:end -->
