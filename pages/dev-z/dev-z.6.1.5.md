@@ -21,7 +21,7 @@ retire-capture: Teach both replacements across capture and config, update Rust c
 
 - **Depends on:** [dev-z.6.1.4](dev-z.6.1.4.md) ✓ · ⧖ 2026-12-21
 - **Blocks:** [dev-z.6.1.7](dev-z.6.1.7.md) ✓ · ⧖ 2026-12-21
-- **Blocks:** [dev-z.6.1.9](dev-z.6.1.9.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [dev-z.6.1.9](dev-z.6.1.9.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [dev-z.6.1](dev-z.6.1.md) / dev-z.6.1.9
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.dev-z.6](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.6.md) · **Assignee:** `dev-z.6.1.9` · **Size:** medium
-**Created:** 2026-12-21 07:31:52 EST
+**Created:** 2026-12-21 07:31:52 EST · **Closed:** 2026-12-21 20:23:20 EST
 **Plan:** [202612/retire\_bob\_agent\_tags.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/retire_bob_agent_tags.md)
 
 ## Description
@@ -25,9 +25,11 @@ mac-capture: Update the current Mac task-tag examples and add coverage from the 
 
 [2026-12-22T00:42:09Z · dev-z.6.1.9--8] macos-ci-check snapshot ff05fd29fa98bb0f1ac94e15a15d6535ead82301 run https://github.com/bobs-org/bob-mac-capture/actions/runs/50929781032 passed (Lint, Build, Test, Bundle, Verify plist and signature, Launch smoke test, Install and reinstall). Host will commit fix(capture): refuse empty SASE recipe after directive expansion on 7d2ea54a; watching that landed SHA macOS Build before close. Bead stays open; parent stays open.
 
+[2026-12-22T01:23:20Z · dev-z.6.1.9--9] Mac Capture grammar-53 catalog/teaching work is verified. just portable-check: 3657 tests, 0 failures. Mac scratch: bundle.sh --configuration debug then ./Scripts/typecheck-tests.sh PASS for BobMacCaptureTests, InstallHelper, CaptureCore, RefsCore. Pre-land macos-ci-check snapshot ff05fd29fa98bb0f1ac94e15a15d6535ead82301 run https://github.com/bobs-org/bob-mac-capture/actions/runs/50929781032 passed (Lint, Build, Test, Bundle, Verify plist and signature, Launch smoke test, Install and reinstall). Landed SHA 9700d631ebc3c053110f163ee1f439140a69e5c3 macOS Build (push, master CI) run https://github.com/bobs-org/bob-mac-capture/actions/runs/50937878641 is green. epic-symbols: no leftovers. Parent stays open.
+
 ## Dependencies
 
-- **Blocks:** [dev-z.6.1.10](dev-z.6.1.10.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [dev-z.6.1.10](dev-z.6.1.10.md) ✓ · ⧖ 2026-12-21
 - **Depends on:** [dev-z.6.1.5](dev-z.6.1.5.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
@@ -44,6 +46,7 @@ mac-capture: Update the current Mac task-tag examples and add coverage from the 
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-1f.2][1] | Check whether the existing docs budget warning already has a tracking task | 1 |
 | read-by | [agent:dev-z.6.1.9--3][2] | Need phase scope and notes before staging post-commit CI watch and keep-bead commit | 1 |
+| read-by | [agent:dev-z.6.1.9--8][2] | Continue assigned bead after macos-ci-check; inspect status, notes, leftovers before close-or-keep | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-1f.2/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.6.1.9.md

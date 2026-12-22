@@ -19,7 +19,7 @@ declarative-swarms: Remove work_research.py's legacy launch path, keep shared sw
 
 ## Dependencies
 
-- **Blocks:** [dev-z.6.1.10](dev-z.6.1.10.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [dev-z.6.1.10](dev-z.6.1.10.md) ✓ · ⧖ 2026-12-21
 - **Depends on:** [dev-z.6.1.3](dev-z.6.1.3.md) ✓ · ⧖ 2026-12-21
 
 ## Agents

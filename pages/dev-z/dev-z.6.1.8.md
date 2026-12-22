@@ -19,7 +19,7 @@ obsidian-tags: Confirm the committed config is applied, update bob-ledger-tools 
 
 ## Dependencies
 
-- **Blocks:** [dev-z.6.1.10](dev-z.6.1.10.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [dev-z.6.1.10](dev-z.6.1.10.md) ✓ · ⧖ 2026-12-21
 - **Depends on:** [dev-z.6.1.7](dev-z.6.1.7.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
