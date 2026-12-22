@@ -53,16 +53,18 @@ EVIDENCE: npm run build:check and docs:check passed. npm test (BOB_SASE_INTEGRAT
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:1p7][1] | Check phase progress for dev-z vs bob-cli-11d conflict analysis | 1 |
-| read-by | [agent:dev-z.4.1.land][2] | Confirm dev-z.6 consumes Delegate behavior before reporting the dev-z.4.1 landing | 1 |
-| read-by | [agent:dev-z.6.1.3][3] | Need ancestor epic decisions governing retired Bob tags | 1 |
-| read-by | [agent:dev-z.6.1.5][4] | Need the ancestor epic's DECISIONS governing this capture phase | 1 |
-| read-by | [agent:k5][5] | Determine which sase block user surfaces have landed | 2 |
-| read-by | [agent:k5--review][5] | Verify the stage of retirement and migration against the still dual-read sources | 1 |
+| read-by | [agent:dev-1g--esc_7c7d4920][2] | Research e2e breakage from work_research removal may belong here | 1 |
+| read-by | [agent:dev-z.4.1.land][3] | Confirm dev-z.6 consumes Delegate behavior before reporting the dev-z.4.1 landing | 1 |
+| read-by | [agent:dev-z.6.1.3][4] | Need ancestor epic decisions governing retired Bob tags | 1 |
+| read-by | [agent:dev-z.6.1.5][5] | Need the ancestor epic's DECISIONS governing this capture phase | 1 |
+| read-by | [agent:k5][6] | Determine which sase block user surfaces have landed | 2 |
+| read-by | [agent:k5--review][6] | Verify the stage of retirement and migration against the still dual-read sources | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.1p7/README.md
-[2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.land.md
-[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.3/README.md
-[4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.5/README.md
-[5]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.k5.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-1g.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-z.4.1.land.md
+[4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.3/README.md
+[5]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-z.6.1.5/README.md
+[6]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.k5.md
 
 <!-- sase:referenced-by:end -->
