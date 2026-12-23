@@ -13,5 +13,11 @@ panel: Build the reader's side panel as a tested component that is not mounted y
 
 ## Dependencies
 
-- **Depends on:** [dev-1t.1.1](dev-1t.1.1.md) ◐ · ⧖ 2026-12-23
+- **Depends on:** [dev-1t.1.1](dev-1t.1.1.md) ✓ · ⧖ 2026-12-23
 - **Blocks:** [dev-1t.1.4](dev-1t.1.4.md) ◐ · ⧖ 2026-12-23
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.dev-1t.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-1t.1.3/README.md) | [dev-1t.1.3](dev-1t.1.3.md) | 0 |

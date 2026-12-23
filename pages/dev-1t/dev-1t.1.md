@@ -10,3 +10,9 @@
 ## Description
 
 A plan waiting for review can be read in full on its Agent Card, its decisions can be changed there, and approving sends exactly the values on screen.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.dev-1t.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-1t.1.land/README.md) | [dev-1t.1](dev-1t.1.md) | 0 |

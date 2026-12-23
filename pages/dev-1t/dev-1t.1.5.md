@@ -14,3 +14,9 @@ verify: Prove the finished reader against a private SASE gateway and in a real O
 ## Dependencies
 
 - **Depends on:** [dev-1t.1.4](dev-1t.1.4.md) ◐ · ⧖ 2026-12-23
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.dev-1t.1.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-1t.1.5/README.md) | [dev-1t.1.5](dev-1t.1.5.md) | 0 |
