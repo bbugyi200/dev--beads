@@ -33,3 +33,15 @@ model: Teach the Agent Card's gateway code to find, download, and parse the plan
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.dev-1t.1.1](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-1t.1.1.md) | [dev-1t.1.1](dev-1t.1.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-1t.1.1--1][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-1t.1.1.md
+
+<!-- sase:referenced-by:end -->
