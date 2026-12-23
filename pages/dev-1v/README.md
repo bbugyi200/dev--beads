@@ -2,9 +2,21 @@
 
 [Bead Pages](../README.md) / dev-1v
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
-**Created:** 2026-12-23 15:30:43 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-1v` · **Size:** medium
+**Created:** 2026-12-23 15:30:43 EST · **Closed:** 2026-12-23 16:25:22 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:dev-1w][1] | found while checking the Mac for dev-1v |
+
+[1]: https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-1w/README.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -43,9 +55,25 @@ sase bead return <this-bead-id> -o partial -s '<one line, at most 160 characters
 
 A done close without a return is refused while you are still alive. One without an answer is refused too, and shows as Failed (`no answer`).
 
+## Notes
+
+[2026-12-23T21:25:22Z · dev-1v--1] Answer is on the Bob task and the return is recorded. Report placed at research:202612/mac_gateway_for_agent_card.md (byte-identical to the checked draft, image and section links resolve) and registered as file:explicit:9e1684ae28a2aad796f36479. Checked against installed config, plugin version, source, and live gateway reachability; no real gate was answered. Separate bug filed as dev-1w.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["dev-1v: Do I need the sase gateway running on my macbook to use the agent card operations in Obsidian? [open]"]
+    n0["dev-1v: Do I need the sase gateway running on my macbook to use the agent card operations in Obsidian? [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.dev-1v](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-1v.md) | [dev-1v](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| dev--research | [`dev--research@59f8635`](https://github.com/bbugyi200/dev--research/commit/59f8635a31b1f0439364587f84ef222dfbbd5a25) | docs(research): publish the Mac gateway report for Agent Card operations | [dev-1v](README.md) | 2026-12-23 16:26:09 EST |
