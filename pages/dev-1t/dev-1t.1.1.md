@@ -25,7 +25,7 @@ model: Teach the Agent Card's gateway code to find, download, and parse the plan
 
 ## Dependencies
 
-- **Blocks:** [dev-1t.1.3](dev-1t.1.3.md) ◐ · ⧖ 2026-12-23
+- **Blocks:** [dev-1t.1.3](dev-1t.1.3.md) ✓ · ⧖ 2026-12-23
 - **Blocks:** [dev-1t.1.4](dev-1t.1.4.md) ◐ · ⧖ 2026-12-23
 
 ## Agents

@@ -44,3 +44,15 @@ Tests: build, docs:gen, and validate pass. test:unit passed 14,219 of 14,255 wit
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.dev-1t.1.2](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-1t.1.2.md) | [dev-1t.1.2](dev-1t.1.2.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-1t.1.2--1][1] | Check for changes before closing | 2 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-1t.1.2.md
+
+<!-- sase:referenced-by:end -->
