@@ -2,9 +2,21 @@
 
 [Bead Pages](../README.md) / dev-25
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
-**Created:** 2026-12-24 07:43:48 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-25` · **Size:** large
+**Created:** 2026-12-24 07:43:48 EST · **Closed:** 2026-12-24 10:23:36 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:dev-27][1] | dev-27 updates the glossary entry that dev-25's warning rows made out of date |
+
+[1]: https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-27/README.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -40,6 +52,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 [image-1.png](https://raw.githubusercontent.com/bbugyi200/dev--attachments/main/files/objects/sha256/4c/4c22d7bbbb455c63e91b32cd8164844114257526be601b4bc2f3002a0056cdf9.png)
 
+[2026-12-24T15:23:36Z · dev-25--code] Verified on bob-cli f4ceee3f8 and bob-plugins da8191de plus this change. Scratch vault with three filed copies: round 1 of refuse and tidy leaves one direct row, rounds 2 to 4 change nothing, and intent_digest stays the same; the installed bob added one copy per round on the same note. bob-cli sase tool run check and docs-check pass; bob-plugins npm test passes (14370 unit, 66 perf), and the real-Obsidian anatomy look test passes. Plugin deploy checked in a scratch vault only. Not yet landed or installed at close time: the commits follow this turn. Follow-up: dev-27 (bob-cli glossary entry).
+
 ## Attachments
 
 - 🌐 [image-1.png](https://raw.githubusercontent.com/bbugyi200/dev--attachments/main/files/objects/sha256/4c/4c22d7bbbb455c63e91b32cd8164844114257526be601b4bc2f3002a0056cdf9.png) · image/png · 2880×1740 · 597.921 KiB
@@ -49,5 +63,11 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["dev-25: Fix whatever caused this! [open]"]
+    n0["dev-25: Fix whatever caused this! [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-25](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-25.md) | [dev-25](README.md) | 0 |
