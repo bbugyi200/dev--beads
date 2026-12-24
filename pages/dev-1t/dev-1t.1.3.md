@@ -39,7 +39,9 @@ panel: Build the reader's side panel as a tested component that is not mounted y
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-1t.1.3][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:dev-1t.1.4][2] | See the handoff format and follow-ups earlier phases recorded | 2 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-1t.1.3/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-1t.1.4/README.md
 
 <!-- sase:referenced-by:end -->

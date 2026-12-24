@@ -42,8 +42,10 @@ model: Teach the Agent Card's gateway code to find, download, and parse the plan
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-1t.1.1--1][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:dev-1t.1.3][2] | Need what phase 1 landed | 1 |
+| read-by | [agent:dev-1t.1.4][3] | Need notes and outcomes from predecessor phases | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-1t.1.1.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-1t.1.3/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-1t.1.4/README.md
 
 <!-- sase:referenced-by:end -->

@@ -28,7 +28,7 @@ reader: Put the Read plan row on the card and widen the card into the reader, wi
 - **Depends on:** [dev-1t.1.1](dev-1t.1.1.md) ✓ · ⧖ 2026-12-23
 - **Depends on:** [dev-1t.1.2](dev-1t.1.2.md) ✓ · ⧖ 2026-12-23
 - **Depends on:** [dev-1t.1.3](dev-1t.1.3.md) ✓ · ⧖ 2026-12-23
-- **Blocks:** [dev-1t.1.5](dev-1t.1.5.md) ◐ · ⧖ 2026-12-23
+- **Blocks:** [dev-1t.1.5](dev-1t.1.5.md) ✓ · ⧖ 2026-12-23
 
 ## Agents
 
@@ -43,7 +43,9 @@ reader: Put the Read plan row on the card and widen the card into the reader, wi
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-1t.1.3][1] | Need consumer phase scope | 1 |
+| read-by | [agent:dev-1t.1.4][2] | Need the phase scope and design file | 2 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-1t.1.3/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-1t.1.4/README.md
 
 <!-- sase:referenced-by:end -->
