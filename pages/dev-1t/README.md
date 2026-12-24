@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / dev-1t
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.dev-1t.plan` · **Size:** large
-**Created:** 2026-12-23 14:27:31 EST
+**Created:** 2026-12-23 14:27:31 EST · **Closed:** 2026-12-23 21:57:33 EST
 
 ## Bob Task
 
@@ -56,8 +56,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["dev-1t: Give agent card gates (in Obsidian) excellent support for viewing plan files in Obsidian somehow. [in_progress]"]
-    n1["dev-1t.1: Read and decide on a plan from its Agent Card in Obsidian [in_progress]"]
+    n0["dev-1t: Give agent card gates (in Obsidian) excellent support for viewing plan files in Obsidian somehow. [closed]"]
+    n1["dev-1t.1: Read and decide on a plan from its Agent Card in Obsidian [closed]"]
     n2["dev-1t.1.1: Plan model, download, and reliable answers [closed]"]
     n3["dev-1t.1.2: Inert renderer options for long plans [closed]"]
     n4["dev-1t.1.3: Decision controls and answer bar [closed]"]
@@ -85,7 +85,13 @@ flowchart TD
 | [bbugyi200.apollo.dev-1t.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-1t.1.3/README.md) | [dev-1t.1.3](dev-1t.1.3.md) | 0 |
 | [bbugyi200.apollo.dev-1t.1.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-1t.1.4/README.md) | [dev-1t.1.4](dev-1t.1.4.md) | 0 |
 | [bbugyi200.apollo.dev-1t.1.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-1t.1.5/README.md) | [dev-1t.1.5](dev-1t.1.5.md) | 0 |
-| [bbugyi200.apollo.dev-1t.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-1t.1.land/README.md) | [dev-1t.1](dev-1t.1.md) | 0 |
+| [bbugyi200.apollo.dev-1t.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-1t.1.land/README.md) | [dev-1t.1](dev-1t.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| dev--plans | [`dev--plans@e8a16c0`](https://github.com/bbugyi200/dev--plans/commit/e8a16c07816a9d6fb26ce61a76429d47eeaf227f) | docs(plans): mark the Agent Card plan reader epic done | [dev-1t.1](dev-1t.1.md) | 2026-12-23 21:58:51 EST |
 
 <!-- sase:referenced-by:start -->
 

@@ -32,3 +32,15 @@ verify: Prove the finished reader against a private SASE gateway and in a real O
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.dev-1t.1.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-1t.1.5/README.md) | [dev-1t.1.5](dev-1t.1.5.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-1t.1.5][1] | Check for changes before writing the closing notes | 2 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-1t.1.5/README.md
+
+<!-- sase:referenced-by:end -->
