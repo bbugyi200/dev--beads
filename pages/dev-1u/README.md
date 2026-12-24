@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / dev-1u
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
-**Created:** 2026-12-23 15:10:23 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-1u` · **Size:** large
+**Created:** 2026-12-23 15:10:23 EST · **Closed:** 2026-12-23 20:00:13 EST
 
 ## Bob Task
 
@@ -42,6 +42,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 [video-1.mp4](https://raw.githubusercontent.com/bbugyi200/dev--attachments/main/files/objects/sha256/ae/aee5403c293620233b9c24c2d3d6f65a6079641c3f6ddb9857406eec93887a83.mp4)
 
+[2026-12-24T01:00:13Z · dev-1u--2] Verified on the final trees, rebased onto bob-plugins 10cd6022 and bob-cli 48231f489. bob-plugins: unit suite 14,296 tests with 0 failures, npm run validate, docs lint. The perf suite (66/66) and docs:check passed one upstream commit earlier. bob-cli: sase tool run check passed. The Chromium preview measured at least 4.5:1 contrast for every machine color in light and dark, and the robot does not move when a tag appears. bob plugins sync deployed bob-ledger-tools 1.206.0, bob-navigation-hotkeys 2.128.0 and bob-sase 0.4.0 to apollo's vault without -F. NOT run: the real-Obsidian end-to-end script, because apollo has no Obsidian or xvfb-run; only its offline self-test passed.
+
 ## Attachments
 
 - 🌐 [video-1.mp4](https://raw.githubusercontent.com/bbugyi200/dev--attachments/main/files/objects/sha256/ae/aee5403c293620233b9c24c2d3d6f65a6079641c3f6ddb9857406eec93887a83.mp4) · video/mp4 · 561.502 KiB
@@ -50,5 +52,11 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["dev-1u: Start making it very clear which machine an agent is (or will be soon) running on when looking at Obsidian tasks and/or task links! [open]"]
+    n0["dev-1u: Start making it very clear which machine an agent is (or will be soon) running on when looking at Obsidian tasks and/or task links! [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.dev-1u](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-1u.md) | [dev-1u](README.md) | 0 |
