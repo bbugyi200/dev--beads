@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/obsidian_plan_reader.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/obsidian_plan_reader.md
 
 <!-- sase:links:end -->
@@ -32,3 +34,15 @@ A plan waiting for review can be read in full on its Agent Card, its decisions c
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.dev-1t.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-1t.1.land/README.md) | [dev-1t.1](dev-1t.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-1t.1.3][1] | Need epic notes and sibling status | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-1t.1.3/README.md
+
+<!-- sase:referenced-by:end -->

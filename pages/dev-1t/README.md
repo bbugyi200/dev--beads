@@ -61,7 +61,7 @@ flowchart TD
     n2["dev-1t.1.1: Plan model, download, and reliable answers [closed]"]
     n3["dev-1t.1.2: Inert renderer options for long plans [closed]"]
     n4["dev-1t.1.3: Decision controls and answer bar [closed]"]
-    n5["dev-1t.1.4: Card row, reader, keys, styles, and docs [in_progress]"]
+    n5["dev-1t.1.4: Card row, reader, keys, styles, and docs [closed]"]
     n6["dev-1t.1.5: End-to-end checks in a real gateway and real Obsidian [in_progress]"]
     n0 --> n1
     n1 --> n2

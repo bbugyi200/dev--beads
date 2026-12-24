@@ -13,7 +13,7 @@ verify: Prove the finished reader against a private SASE gateway and in a real O
 
 ## Dependencies
 
-- **Depends on:** [dev-1t.1.4](dev-1t.1.4.md) ◐ · ⧖ 2026-12-23
+- **Depends on:** [dev-1t.1.4](dev-1t.1.4.md) ✓ · ⧖ 2026-12-23
 
 ## Agents
 
