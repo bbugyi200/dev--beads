@@ -2,9 +2,21 @@
 
 [Bead Pages](../README.md) / dev-28
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ⨯ bug
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.dev-26](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-26/README.md) · **Size:** medium
-**Created:** 2026-12-24 09:54:10 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ⨯ bug
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.dev-26](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-26/README.md) · **Assignee:** `dev-28` · **Size:** medium
+**Created:** 2026-12-24 09:54:10 EST · **Closed:** 2026-12-24 10:49:47 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:dev-26][1] | dev-26 is the question whose investigation found this defect |
+
+[1]: https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-26/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -41,9 +53,19 @@ With a Keep cache that has no bob_state_generation stamp and a large account, st
 
 `bob gkeep sync` hands no Keep notes to agents until a full download gets through. Each failed try lengthens the wait, up to 6 hours.
 
+## Notes
+
+[2026-12-24T15:49:47Z · dev-28] Fixed in bobs-org/bob-cli. The Keep adapter now saves finished pages every 10 s and whenever a request fails, so the next run resumes at the saved version; a 429 in mid-download waits 60 s and goes on, as often as 3/4 of gkeep.timeout_secs allow; one state.json.lock per machine keeps a second download (dry runs, list, status included) from starting; overlapping failures count once in the backoff. docs/gkeep.md updated. Verified: sase tool run check passed (run 502d240634dba95e16d34f90bf5ddedd); just check-adapter passed with new tests that run real gkeepapi against a fake Keep limited to 150 requests/min, and breaking each safeguard made them fail. just docs-check stops on 2 broken links to task-anatomy#warnings, an anchor that upstream master already has. NOT verified: live Keep. The page count of the real account and Google accepting a resumed version in mid-download are unknown; if Google refuses the version, the adapter starts over as before.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["dev-28: bob-cli: the first Keep sync after the cache reset hits Google's per-minute limit and saves no progress [open]"]
+    n0["dev-28: bob-cli: the first Keep sync after the cache reset hits Google's per-minute limit and saves no progress [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.dev-28](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-28/README.md) | [dev-28](README.md) | 0 |
