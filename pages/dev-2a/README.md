@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / dev-2a
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-2a` · **Size:** medium
-**Created:** 2026-12-26 13:46:36 EST
+**Created:** 2026-12-26 13:46:36 EST · **Closed:** 2026-12-26 14:18:17 EST
 
 ## Bob Task
 
@@ -47,21 +47,38 @@ sase bead return <this-bead-id> -o partial -s '<one line, at most 160 characters
 
 A done close without a return is refused while you are still alive. One without an answer is refused too, and shows as Failed (`no answer`).
 
+## Notes
+
+[2026-12-26T19:18:17Z · dev-2a--review] Verified the report against four pinned code revisions, reran the planning and compilation probes without launching agents, checked the figures and links, registered the revision and confirmed Bob recorded the answer and return.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["dev-2a: I want to understand how difficult it would be for us to make the sase-bob integration macro-agnostic. In other words, how hard would it be to support every ty… [in_progress]"]
+    n0["dev-2a: I want to understand how difficult it would be for us to make the sase-bob integration macro-agnostic. In other words, how hard would it be to support every ty… [closed]"]
 ```
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.dev-2a](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2a/README.md) | [dev-2a](README.md) | 1 |
+| [bbugyi200.athena.dev-2a](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-2a.md) | [dev-2a](README.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | dev--research | [`dev--research@035efab`](https://github.com/bbugyi200/dev--research/commit/035efabcbd2f22bb8a174504e024356ef54b75cc) | docs(research): add study of running any SASE macro from a Bob task | [dev-2a](README.md) | 2026-12-26 14:03:13 EST |
+| dev--research | [`dev--research@1444768`](https://github.com/bbugyi200/dev--research/commit/14447685135d165288b1441e6e14cb4bdcbc4639) | docs(research): verify Bob macro coverage and clarify swarm ownership and rollout | [dev-2a](README.md) | 2026-12-26 14:18:54 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-2a][1] | Need the task scope | 2 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-2a.md
+
+<!-- sase:referenced-by:end -->
