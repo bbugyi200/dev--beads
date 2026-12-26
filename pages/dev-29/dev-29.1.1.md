@@ -14,3 +14,9 @@ core-parts: in sase-core, add the headed field mark and the parts list on render
 ## Dependencies
 
 - **Blocks:** [dev-29.1.3](dev-29.1.3.md) ◐ · ⧖ 2026-12-26
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.dev-29.1.1](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-29.1.1/README.md) | [dev-29.1.1](dev-29.1.1.md) | 0 |

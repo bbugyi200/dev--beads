@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / dev-29
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-29` · **Size:** large
 **Created:** 2026-12-26 13:06:57 EST
 
 ## Bob Task
@@ -58,5 +58,29 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["dev-29: Start representing task drawers properly in sase bob task beads! [open]"]
+    n0["dev-29: Start representing task drawers properly in sase bob task beads! [in_progress]"]
+    n1["dev-29.1: Give every task drawer its own section in Bob task beads [in_progress]"]
+    n2["dev-29.1.1: Split headed section fields into parts in sase-core [in_progress]"]
+    n3["dev-29.1.2: Render drawers as sections in sase-bob [closed]"]
+    n4["dev-29.1.3: Show section parts on every sase surface [in_progress]"]
+    n5["dev-29.1.4: Prove the sections end to end against real sase and bob [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n2 -.-> n4
+    n3 -.-> n5
+    n4 -.-> n5
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.dev-29](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-29.md) | [dev-29](README.md) | 0 |
+| [bbugyi200.apollo.dev-29.1.1](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-29.1.1/README.md) | [dev-29.1.1](dev-29.1.1.md) | 0 |
+| [bbugyi200.apollo.dev-29.1.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-29.1.2/README.md) | [dev-29.1.2](dev-29.1.2.md) | 0 |
+| [bbugyi200.apollo.dev-29.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-29.1.3/README.md) | [dev-29.1.3](dev-29.1.3.md) | 0 |
+| [bbugyi200.apollo.dev-29.1.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-29.1.4/README.md) | [dev-29.1.4](dev-29.1.4.md) | 0 |
+| [bbugyi200.apollo.dev-29.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-29.1.land/README.md) | [dev-29.1](dev-29.1.md) | 0 |

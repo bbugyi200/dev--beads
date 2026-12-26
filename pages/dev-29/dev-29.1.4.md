@@ -13,5 +13,11 @@ proof: in sase-bob, test that sase-core splits every rendered task exactly as th
 
 ## Dependencies
 
-- **Depends on:** [dev-29.1.2](dev-29.1.2.md) ◐ · ⧖ 2026-12-26
+- **Depends on:** [dev-29.1.2](dev-29.1.2.md) ✓ · ⧖ 2026-12-26
 - **Depends on:** [dev-29.1.3](dev-29.1.3.md) ◐ · ⧖ 2026-12-26
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.dev-29.1.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-29.1.4/README.md) | [dev-29.1.4](dev-29.1.4.md) | 0 |

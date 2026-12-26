@@ -15,3 +15,9 @@ sase-surfaces: in sase, carry parts through bead JSON, the bead CLI, the TUI rai
 
 - **Depends on:** [dev-29.1.1](dev-29.1.1.md) ◐ · ⧖ 2026-12-26
 - **Blocks:** [dev-29.1.4](dev-29.1.4.md) ◐ · ⧖ 2026-12-26
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.dev-29.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-29.1.3/README.md) | [dev-29.1.3](dev-29.1.3.md) | 0 |
