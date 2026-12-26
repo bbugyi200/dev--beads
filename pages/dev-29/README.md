@@ -60,7 +60,7 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 flowchart TD
     n0["dev-29: Start representing task drawers properly in sase bob task beads! [in_progress]"]
     n1["dev-29.1: Give every task drawer its own section in Bob task beads [in_progress]"]
-    n2["dev-29.1.1: Split headed section fields into parts in sase-core [in_progress]"]
+    n2["dev-29.1.1: Split headed section fields into parts in sase-core [closed]"]
     n3["dev-29.1.2: Render drawers as sections in sase-bob [closed]"]
     n4["dev-29.1.3: Show section parts on every sase surface [in_progress]"]
     n5["dev-29.1.4: Prove the sections end to end against real sase and bob [in_progress]"]
@@ -84,3 +84,15 @@ flowchart TD
 | [bbugyi200.apollo.dev-29.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-29.1.3/README.md) | [dev-29.1.3](dev-29.1.3.md) | 0 |
 | [bbugyi200.apollo.dev-29.1.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-29.1.4/README.md) | [dev-29.1.4](dev-29.1.4.md) | 0 |
 | [bbugyi200.apollo.dev-29.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-29.1.land/README.md) | [dev-29.1](dev-29.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-29.1.2][1] | Need the originating task context | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-29.1.2/README.md
+
+<!-- sase:referenced-by:end -->

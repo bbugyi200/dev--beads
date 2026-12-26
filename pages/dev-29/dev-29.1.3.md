@@ -13,7 +13,7 @@ sase-surfaces: in sase, carry parts through bead JSON, the bead CLI, the TUI rai
 
 ## Dependencies
 
-- **Depends on:** [dev-29.1.1](dev-29.1.1.md) ◐ · ⧖ 2026-12-26
+- **Depends on:** [dev-29.1.1](dev-29.1.1.md) ✓ · ⧖ 2026-12-26
 - **Blocks:** [dev-29.1.4](dev-29.1.4.md) ◐ · ⧖ 2026-12-26
 
 ## Agents

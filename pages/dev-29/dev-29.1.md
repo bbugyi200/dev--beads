@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/drawer_sections.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/drawer_sections.md
 
 <!-- sase:links:end -->
@@ -28,3 +30,15 @@ Every drawer on a Bob task reads as a section of its own, beside Requirements, o
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.dev-29.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-29.1.land/README.md) | [dev-29.1](dev-29.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-29.1.2][1] | Need epic DECISIONS and sibling phase status | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-29.1.2/README.md
+
+<!-- sase:referenced-by:end -->

@@ -26,3 +26,15 @@ bob-mirror: in sase-bob, render each drawer as a peer of Requirements, read that
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.dev-29.1.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-29.1.2/README.md) | [dev-29.1.2](dev-29.1.2.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-29.1.2][1] | Confirm the phase is still in progress and unchanged before closing | 2 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-29.1.2/README.md
+
+<!-- sase:referenced-by:end -->
