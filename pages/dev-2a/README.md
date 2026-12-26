@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / dev-2a
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-2a` · **Size:** medium
 **Created:** 2026-12-26 13:46:36 EST
 
 ## Bob Task
@@ -51,5 +51,17 @@ A done close without a return is refused while you are still alive. One without 
 
 ```mermaid
 flowchart TD
-    n0["dev-2a: I want to understand how difficult it would be for us to make the sase-bob integration macro-agnostic. In other words, how hard would it be to support every ty… [open]"]
+    n0["dev-2a: I want to understand how difficult it would be for us to make the sase-bob integration macro-agnostic. In other words, how hard would it be to support every ty… [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-2a](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2a/README.md) | [dev-2a](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| dev--research | [`dev--research@035efab`](https://github.com/bbugyi200/dev--research/commit/035efabcbd2f22bb8a174504e024356ef54b75cc) | docs(research): add study of running any SASE macro from a Bob task | [dev-2a](README.md) | 2026-12-26 14:03:13 EST |
