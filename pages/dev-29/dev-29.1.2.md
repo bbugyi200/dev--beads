@@ -19,7 +19,7 @@ bob-mirror: in sase-bob, render each drawer as a peer of Requirements, read that
 
 ## Dependencies
 
-- **Blocks:** [dev-29.1.4](dev-29.1.4.md) ◐ · ⧖ 2026-12-26
+- **Blocks:** [dev-29.1.4](dev-29.1.4.md) ✓ · ⧖ 2026-12-26
 
 ## Agents
 
@@ -34,7 +34,11 @@ bob-mirror: in sase-bob, render each drawer as a peer of Requirements, read that
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-29.1.2][1] | Confirm the phase is still in progress and unchanged before closing | 2 |
+| read-by | [agent:dev-29.1.3][2] | Need the notes from the mirror phase | 1 |
+| read-by | [agent:dev-2c.1.3][3] | How it verified research_swarm tests in sase-bob | 2 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-29.1.2/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-29.1.3/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-2c.1.3/README.md
 
 <!-- sase:referenced-by:end -->

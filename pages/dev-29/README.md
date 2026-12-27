@@ -12,7 +12,8 @@ Start representing task drawers properly in sase bob task beads!
 Task: sase_bob.md#^drawers-in-bob-beads · in sase_bob ‹ dev ‹ root  
 Created: 2026-12-26
 
-Notes:  
+### Notes
+
 - Namely, I think each drawer should probably be represented as its own top-level section, right? For example, in the screenshot, I was thinking that "Notes:" and "The Goal:" would both be represented as top-level sections, instead of via `**Notes**` and `**The Goal**` headings.  
 - Think hard about the best way to represent this data to both humans and agents. Make sure you consider all UX surfaces and output types (don't forget about good, useful JSON output, for example).  
 - image-1.png
@@ -63,7 +64,7 @@ flowchart TD
     n2["dev-29.1.1: Split headed section fields into parts in sase-core [closed]"]
     n3["dev-29.1.2: Render drawers as sections in sase-bob [closed]"]
     n4["dev-29.1.3: Show section parts on every sase surface [closed]"]
-    n5["dev-29.1.4: Prove the sections end to end against real sase and bob [in_progress]"]
+    n5["dev-29.1.4: Prove the sections end to end against real sase and bob [closed]"]
     n0 --> n1
     n1 --> n2
     n1 --> n3
