@@ -38,9 +38,11 @@ core-parts: in sase-core, add the headed field mark and the parts list on render
 | read-by | [agent:dev-29.1.1][1] | Need the phase scope and design file | 2 |
 | read-by | [agent:dev-29.1.2][2] | Check whether core-parts landed and which split rule it uses | 1 |
 | read-by | [agent:dev-29.1.3][3] | Need the notes from the core phase | 1 |
+| read-by | [agent:dev-29.1.4][4] | See how the core phase was verified and which wheel exists | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-29.1.1/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-29.1.2/README.md
 [3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-29.1.3/README.md
+[4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-29.1.4/README.md
 
 <!-- sase:referenced-by:end -->

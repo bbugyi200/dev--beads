@@ -37,7 +37,9 @@ proof: in sase-bob, test that sase-core splits every rendered task exactly as th
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-29.1.3][1] | See status of the sibling proof phase | 1 |
+| read-by | [agent:dev-29.1.4][2] | Confirm the phase is unchanged before closing | 2 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-29.1.3/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-29.1.4/README.md
 
 <!-- sase:referenced-by:end -->

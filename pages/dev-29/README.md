@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / dev-29
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-29` · **Size:** large
-**Created:** 2026-12-26 13:06:57 EST
+**Created:** 2026-12-26 13:06:57 EST · **Closed:** 2026-12-27 02:59:39 EST
 
 ## Bob Task
 
@@ -59,8 +59,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["dev-29: Start representing task drawers properly in sase bob task beads! [in_progress]"]
-    n1["dev-29.1: Give every task drawer its own section in Bob task beads [in_progress]"]
+    n0["dev-29: Start representing task drawers properly in sase bob task beads! [closed]"]
+    n1["dev-29.1: Give every task drawer its own section in Bob task beads [closed]"]
     n2["dev-29.1.1: Split headed section fields into parts in sase-core [closed]"]
     n3["dev-29.1.2: Render drawers as sections in sase-bob [closed]"]
     n4["dev-29.1.3: Show section parts on every sase surface [closed]"]
@@ -84,7 +84,7 @@ flowchart TD
 | [bbugyi200.apollo.dev-29.1.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-29.1.2/README.md) | [dev-29.1.2](dev-29.1.2.md) | 0 |
 | [bbugyi200.apollo.dev-29.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-29.1.3/README.md) | [dev-29.1.3](dev-29.1.3.md) | 0 |
 | [bbugyi200.apollo.dev-29.1.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-29.1.4/README.md) | [dev-29.1.4](dev-29.1.4.md) | 0 |
-| [bbugyi200.apollo.dev-29.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-29.1.land/README.md) | [dev-29.1](dev-29.1.md) | 0 |
+| [bbugyi200.apollo.dev-29.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-29.1.land.md) | [dev-29.1](dev-29.1.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
@@ -93,7 +93,9 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-29.1.2][1] | Need the originating task context | 1 |
+| read-by | [agent:dev-29.1.4][2] | Check that the sponsoring bead shows its drawers as parts | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-29.1.2/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-29.1.4/README.md
 
 <!-- sase:referenced-by:end -->

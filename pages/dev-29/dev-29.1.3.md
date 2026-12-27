@@ -41,7 +41,9 @@ sase-surfaces: in sase, carry parts through bead JSON, the bead CLI, the TUI rai
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-29.1.3][1] | Confirm the follow-up notes landed before closing | 4 |
+| read-by | [agent:dev-29.1.4][2] | Need what the surfaces phase landed | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-29.1.3/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-29.1.4/README.md
 
 <!-- sase:referenced-by:end -->
