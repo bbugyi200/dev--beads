@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / dev-2f
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
-**Created:** 2026-12-26 18:44:51 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-2f` · **Size:** large
+**Created:** 2026-12-26 18:44:51 EST · **Closed:** 2026-12-26 19:13:39 EST
 
 <!-- sase:links:start -->
 
@@ -53,9 +53,25 @@ sase bead return <this-bead-id> -o done -s '<one line, at most 160 characters>' 
 
 When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcomes are done, partial, or declined.
 
+## Notes
+
+[2026-12-27T00:13:39Z · dev-2f--code] Verified: recounted openai/math at 25d68c0 (381 families, 36 number theory; 12/36 vs 146/381 formalized); quotes matched their cited pages; all report links returned 200 and all three figures were viewed. Guillen 'looting math' line was reporter narration, so a direct quote is used; the Nature interview returned 503, so Kaplan is secondhand. Report committed by the final declaration.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["dev-2f: Explain why it was important for Anthropic and OpenAI to focus on Number Theory (as apossed to any other branch of Mathematics)! [open]"]
+    n0["dev-2f: Explain why it was important for Anthropic and OpenAI to focus on Number Theory (as apossed to any other branch of Mathematics)! [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.kellys\_mbp.dev-2f](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.kellys_mbp.dev-2f.md) | [dev-2f](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| dev--research | [`dev--research@490bc41`](https://github.com/bbugyi200/dev--research/commit/490bc415ca7307719a38c43200c4907b41c18a80) | docs(research): explain why number theory mattered to Anthropic and OpenAI | [dev-2f](README.md) | 2026-12-26 19:15:08 EST |
