@@ -21,3 +21,15 @@ dispatch: read schema 4, hold waiting tags in intake, write refusal rows, and sh
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-2c.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.3/README.md) | [dev-2c.1.3](dev-2c.1.3.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-2c.1.4][1] | Context for phase dev-2c.1.4: siblings' status and notes | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.4/README.md
+
+<!-- sase:referenced-by:end -->

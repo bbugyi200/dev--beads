@@ -21,3 +21,15 @@ rows: draw agent marks on starts-after and starts-before rows, and add the redo 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-2c.1.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.5/README.md) | [dev-2c.1.5](dev-2c.1.5.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-2c.1.4][1] | Context for phase dev-2c.1.4: siblings' status and notes | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.4/README.md
+
+<!-- sase:referenced-by:end -->

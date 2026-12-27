@@ -13,7 +13,7 @@ turn_on: prove every dispatch machine is ready, then add the chezmoi line and ch
 
 ## Dependencies
 
-- **Depends on:** [dev-2c.1.2](dev-2c.1.2.md) ◐ · ⧖ 2026-12-26
+- **Depends on:** [dev-2c.1.2](dev-2c.1.2.md) ✓ · ⧖ 2026-12-26
 - **Depends on:** [dev-2c.1.3](dev-2c.1.3.md) ◐ · ⧖ 2026-12-26
 - **Depends on:** [dev-2c.1.5](dev-2c.1.5.md) ◐ · ⧖ 2026-12-26
 - **Depends on:** [dev-2c.1.6](dev-2c.1.6.md) ◐ · ⧖ 2026-12-26
