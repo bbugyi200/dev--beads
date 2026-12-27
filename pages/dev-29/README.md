@@ -84,7 +84,13 @@ flowchart TD
 | [bbugyi200.apollo.dev-29.1.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-29.1.2/README.md) | [dev-29.1.2](dev-29.1.2.md) | 0 |
 | [bbugyi200.apollo.dev-29.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-29.1.3/README.md) | [dev-29.1.3](dev-29.1.3.md) | 0 |
 | [bbugyi200.apollo.dev-29.1.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-29.1.4/README.md) | [dev-29.1.4](dev-29.1.4.md) | 0 |
-| [bbugyi200.apollo.dev-29.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-29.1.land.md) | [dev-29.1](dev-29.1.md) | 0 |
+| [bbugyi200.apollo.dev-29.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-29.1.land.md) | [dev-29.1](dev-29.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| dev--plans | [`dev--plans@0b99ab1`](https://github.com/bbugyi200/dev--plans/commit/0b99ab1c476798c4512e282cb40af4f5b984ab18) | docs(plans): mark the drawer sections epic as done | [dev-29.1](dev-29.1.md) | 2026-12-27 03:03:54 EST |
 
 <!-- sase:referenced-by:start -->
 

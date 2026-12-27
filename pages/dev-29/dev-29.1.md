@@ -48,7 +48,13 @@ Follow-up triage (epic note 1): phase 1 led to dev-2g (Rust). Phases 2 and 4 cor
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.dev-29.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-29.1.land.md) | [dev-29.1](dev-29.1.md) | 0 |
+| [bbugyi200.apollo.dev-29.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-29.1.land.md) | [dev-29.1](dev-29.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| dev--plans | [`dev--plans@0b99ab1`](https://github.com/bbugyi200/dev--plans/commit/0b99ab1c476798c4512e282cb40af4f5b984ab18) | docs(plans): mark the drawer sections epic as done | [dev-29.1](dev-29.1.md) | 2026-12-27 03:03:54 EST |
 
 <!-- sase:referenced-by:start -->
 
