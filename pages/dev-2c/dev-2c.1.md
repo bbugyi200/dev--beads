@@ -76,7 +76,13 @@ home/dot_config/bob/config.yml and apply. Removing the line alone starts every w
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.dev-2c.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-2c.1.land.md) | [dev-2c.1](dev-2c.1.md) | 0 |
+| [bbugyi200.athena.dev-2c.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-2c.1.land.md) | [dev-2c.1](dev-2c.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| dev--plans | [`dev--plans@bd74525`](https://github.com/bbugyi200/dev--plans/commit/bd74525c16d6db9c78dacbb305201313c30fa4a3) | docs(plans): mark the relation agent waits epic plan done | [dev-2c.1](dev-2c.1.md) | 2026-12-27 09:04:48 EST |
 
 <!-- sase:referenced-by:start -->
 
