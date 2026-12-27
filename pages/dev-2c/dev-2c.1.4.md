@@ -20,7 +20,7 @@ chips: twin the verdict in Bob Ledger Tools and draw the waiting chip, the next-
 ## Dependencies
 
 - **Depends on:** [dev-2c.1.1](dev-2c.1.1.md) ✓ · ⧖ 2026-12-26
-- **Blocks:** [dev-2c.1.5](dev-2c.1.5.md) ◐ · ⧖ 2026-12-26
+- **Blocks:** [dev-2c.1.5](dev-2c.1.5.md) ✓ · ⧖ 2026-12-26
 - **Blocks:** [dev-2c.1.6](dev-2c.1.6.md) ◐ · ⧖ 2026-12-26
 
 ## Agents

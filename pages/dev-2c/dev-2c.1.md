@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/relation_agent_waits.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/relation_agent_waits.md
 
@@ -39,10 +39,12 @@ Linking Bob task B as "starts after" task A and tagging B with #agent makes B's 
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-2c.1.1][1] | parent epic context | 1 |
 | read-by | [agent:dev-2c.1.2][2] | Need epic notes and decisions | 1 |
-| read-by | [agent:dev-2c.1.4][3] | Context for phase dev-2c.1.4: siblings' status and notes | 1 |
+| read-by | [agent:dev-2c.1.3][3] | Need epic notes and phase status | 1 |
+| read-by | [agent:dev-2c.1.4][4] | Context for phase dev-2c.1.4: siblings' status and notes | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.1/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.2/README.md
-[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.4/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.3/README.md
+[4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.4/README.md
 
 <!-- sase:referenced-by:end -->

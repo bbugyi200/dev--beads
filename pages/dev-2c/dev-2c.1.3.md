@@ -46,8 +46,10 @@ Verified: all 10 acceptance drills pass in tests/e2e/test_agent_waits.py on a de
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:dev-2c.1.4][1] | Context for phase dev-2c.1.4: siblings' status and notes | 1 |
+| read-by | [agent:dev-2c.1.3][1] | Need the phase scope and design file | 3 |
+| read-by | [agent:dev-2c.1.4][2] | Context for phase dev-2c.1.4: siblings' status and notes | 1 |
 
-[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.4/README.md
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.3/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.4/README.md
 
 <!-- sase:referenced-by:end -->
