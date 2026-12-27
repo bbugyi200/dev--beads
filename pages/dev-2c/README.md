@@ -58,7 +58,7 @@ flowchart TD
     n1["dev-2c.1: Hold a tagged task's agent until the task it \"starts after\" lands [in_progress]"]
     n2["dev-2c.1.1: bob decides what a tagged task waits for [closed]"]
     n3["dev-2c.1.2: bob's offers, capture text and label list know about waits [closed]"]
-    n4["dev-2c.1.3: sase-bob leaves a waiting tag alone [in_progress]"]
+    n4["dev-2c.1.3: sase-bob leaves a waiting tag alone [closed]"]
     n5["dev-2c.1.4: Both tasks show the wait in Obsidian [closed]"]
     n6["dev-2c.1.5: Robots on the link rows [in_progress]"]
     n7["dev-2c.1.6: Pickers, the Agent stage and notices say it before you commit [in_progress]"]
