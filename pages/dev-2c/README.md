@@ -12,7 +12,8 @@ Add support for configuring relation labels that trigger corresponding sase agen
 Task: sase_bob.md#^sase-blocker-relations · in sase_bob ‹ dev ‹ root  
 Created: 2026-12-26
 
-Notes:  
+### Notes
+
 - Our first use-case should be the “starts after" relation label, which should be configured (in my chezmoi repo) to use this functionality.  
 - In other words, when this feature is done, I should be able to link one Obsidian task as "starts after" another that already has an agent/swarm assigned to it.  
 - Adding the `#agent` tag to the source task should then trigger a new agent/swarm launch that waits (e.g. using the appropriate sase `%wait` directives) for the agent that lands the target task.  
@@ -58,7 +59,7 @@ flowchart TD
     n2["dev-2c.1.1: bob decides what a tagged task waits for [closed]"]
     n3["dev-2c.1.2: bob's offers, capture text and label list know about waits [in_progress]"]
     n4["dev-2c.1.3: sase-bob leaves a waiting tag alone [in_progress]"]
-    n5["dev-2c.1.4: Both tasks show the wait in Obsidian [in_progress]"]
+    n5["dev-2c.1.4: Both tasks show the wait in Obsidian [closed]"]
     n6["dev-2c.1.5: Robots on the link rows [in_progress]"]
     n7["dev-2c.1.6: Pickers, the Agent stage and notices say it before you commit [in_progress]"]
     n8["dev-2c.1.7: Turn it on for \"starts after\" [in_progress]"]
@@ -101,14 +102,16 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:research.dev-2c.cld][1] | Deliver research for this bead | 1 |
-| read-by | [agent:research.dev-2c.final][2] | Lead researcher needs sponsoring bead context | 1 |
-| read-by | [agent:research.dev-2c.gem][3] | Inspect task brief and metadata for dev-2c | 1 |
-| read-by | [agent:research.dev-2c.grk][4] | Read the blocker-relations Bob task and its agent instructions | 1 |
+| read-by | [agent:dev-2c.1.1][1] | root task context | 1 |
+| read-by | [agent:research.dev-2c.cld][2] | Deliver research for this bead | 1 |
+| read-by | [agent:research.dev-2c.final][3] | Lead researcher needs sponsoring bead context | 1 |
+| read-by | [agent:research.dev-2c.gem][4] | Inspect task brief and metadata for dev-2c | 1 |
+| read-by | [agent:research.dev-2c.grk][5] | Read the blocker-relations Bob task and its agent instructions | 1 |
 
-[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.dev-2c.cld/README.md
-[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.dev-2c.final/README.md
-[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.dev-2c.gem/README.md
-[4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.dev-2c.grk/README.md
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.1/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.dev-2c.cld/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.dev-2c.final/README.md
+[4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.dev-2c.gem/README.md
+[5]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.dev-2c.grk/README.md
 
 <!-- sase:referenced-by:end -->

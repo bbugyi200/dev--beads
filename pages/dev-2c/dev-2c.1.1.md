@@ -25,10 +25,22 @@ verdict: add relations.agent_wait_labels, the wait verdict, waits_for on request
 
 - **Blocks:** [dev-2c.1.2](dev-2c.1.2.md) ◐ · ⧖ 2026-12-26
 - **Blocks:** [dev-2c.1.3](dev-2c.1.3.md) ◐ · ⧖ 2026-12-26
-- **Blocks:** [dev-2c.1.4](dev-2c.1.4.md) ◐ · ⧖ 2026-12-26
+- **Blocks:** [dev-2c.1.4](dev-2c.1.4.md) ✓ · ⧖ 2026-12-26
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-2c.1.1](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.1/README.md) | [dev-2c.1.1](dev-2c.1.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-2c.1.1][1] | Confirm the bead is closed before the final declaration | 3 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.1/README.md
+
+<!-- sase:referenced-by:end -->

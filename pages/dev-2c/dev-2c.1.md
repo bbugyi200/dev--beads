@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/relation_agent_waits.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/relation_agent_waits.md
 
 <!-- sase:links:end -->
@@ -28,3 +30,15 @@ Linking Bob task B as "starts after" task A and tagging B with #agent makes B's 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-2c.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.land/README.md) | [dev-2c.1](dev-2c.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-2c.1.1][1] | parent epic context | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.1/README.md
+
+<!-- sase:referenced-by:end -->
