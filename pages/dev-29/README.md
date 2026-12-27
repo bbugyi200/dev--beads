@@ -62,7 +62,7 @@ flowchart TD
     n1["dev-29.1: Give every task drawer its own section in Bob task beads [in_progress]"]
     n2["dev-29.1.1: Split headed section fields into parts in sase-core [closed]"]
     n3["dev-29.1.2: Render drawers as sections in sase-bob [closed]"]
-    n4["dev-29.1.3: Show section parts on every sase surface [in_progress]"]
+    n4["dev-29.1.3: Show section parts on every sase surface [closed]"]
     n5["dev-29.1.4: Prove the sections end to end against real sase and bob [in_progress]"]
     n0 --> n1
     n1 --> n2

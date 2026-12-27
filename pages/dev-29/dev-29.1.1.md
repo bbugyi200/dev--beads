@@ -21,7 +21,7 @@ core-parts: in sase-core, add the headed field mark and the parts list on render
 
 ## Dependencies
 
-- **Blocks:** [dev-29.1.3](dev-29.1.3.md) ◐ · ⧖ 2026-12-26
+- **Blocks:** [dev-29.1.3](dev-29.1.3.md) ✓ · ⧖ 2026-12-26
 
 ## Agents
 
@@ -35,8 +35,10 @@ core-parts: in sase-core, add the headed field mark and the parts list on render
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:dev-29.1.2][1] | Check whether core-parts landed and which split rule it uses | 1 |
+| read-by | [agent:dev-29.1.1][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:dev-29.1.2][2] | Check whether core-parts landed and which split rule it uses | 1 |
 
-[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-29.1.2/README.md
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-29.1.1/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-29.1.2/README.md
 
 <!-- sase:referenced-by:end -->
