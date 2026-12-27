@@ -38,9 +38,11 @@ chips: twin the verdict in Bob Ledger Tools and draw the waiting chip, the next-
 | read-by | [agent:dev-2c.1.4][1] | Need the phase scope and design file | 3 |
 | read-by | [agent:dev-2c.1.5][2] | Need notes on what the previous phase landed | 1 |
 | read-by | [agent:dev-2c.1.6][3] | Context for phase dev-2c.1.6: sibling status and notes | 1 |
+| read-by | [agent:dev-2c.1.land][4] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.4/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.5/README.md
 [3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.6/README.md
+[4]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-2c.1.land.md
 
 <!-- sase:referenced-by:end -->

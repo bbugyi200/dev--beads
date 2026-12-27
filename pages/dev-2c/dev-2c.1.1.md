@@ -44,11 +44,13 @@ verdict: add relations.agent_wait_labels, the wait verdict, waits_for on request
 | read-by | [agent:dev-2c.1.3][3] | Need what the schema 4 bob phase landed | 1 |
 | read-by | [agent:dev-2c.1.4][4] | Context for phase dev-2c.1.4: siblings' status and notes | 1 |
 | read-by | [agent:dev-2c.1.6][5] | Context for phase dev-2c.1.6: sibling status and notes | 1 |
+| read-by | [agent:dev-2c.1.land][6] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.1/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.2/README.md
 [3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.3/README.md
 [4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.4/README.md
 [5]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.6/README.md
+[6]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-2c.1.land.md
 
 <!-- sase:referenced-by:end -->

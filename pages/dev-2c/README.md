@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / dev-2c
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.dev-2c.plan` · **Size:** large
-**Created:** 2026-12-26 14:58:41 EST
+**Created:** 2026-12-26 14:58:41 EST · **Closed:** 2026-12-27 08:59:58 EST
 
 ## Bob Task
 
@@ -54,8 +54,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["dev-2c: Add support for configuring relation labels that trigger corresponding sase agent blockers! [in_progress]"]
-    n1["dev-2c.1: Hold a tagged task's agent until the task it \"starts after\" lands [in_progress]"]
+    n0["dev-2c: Add support for configuring relation labels that trigger corresponding sase agent blockers! [closed]"]
+    n1["dev-2c.1: Hold a tagged task's agent until the task it \"starts after\" lands [closed]"]
     n2["dev-2c.1.1: bob decides what a tagged task waits for [closed]"]
     n3["dev-2c.1.2: bob's offers, capture text and label list know about waits [closed]"]
     n4["dev-2c.1.3: sase-bob leaves a waiting tag alone [closed]"]
@@ -94,7 +94,7 @@ flowchart TD
 | [bbugyi200.athena.dev-2c.1.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.5/README.md) | [dev-2c.1.5](dev-2c.1.5.md) | 0 |
 | [bbugyi200.athena.dev-2c.1.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.6/README.md) | [dev-2c.1.6](dev-2c.1.6.md) | 0 |
 | [bbugyi200.athena.dev-2c.1.7](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-2c.1.7.md) | [dev-2c.1.7](dev-2c.1.7.md) | 1 |
-| [bbugyi200.athena.dev-2c.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.land/README.md) | [dev-2c.1](dev-2c.1.md) | 0 |
+| [bbugyi200.athena.dev-2c.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-2c.1.land.md) | [dev-2c.1](dev-2c.1.md) | 0 |
 
 ## Commits
 
@@ -109,17 +109,19 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-2c.1.1][1] | root task context | 1 |
-| read-by | [agent:dev-2m][2] | dev-2m: check whether red CI and open initiatives are already tracked | 2 |
-| read-by | [agent:research.dev-2c.cld][3] | Deliver research for this bead | 1 |
-| read-by | [agent:research.dev-2c.final][4] | Lead researcher needs sponsoring bead context | 1 |
-| read-by | [agent:research.dev-2c.gem][5] | Inspect task brief and metadata for dev-2c | 1 |
-| read-by | [agent:research.dev-2c.grk][6] | Read the blocker-relations Bob task and its agent instructions | 1 |
+| read-by | [agent:dev-2c.1.land][2] | Check the parent's close policy | 2 |
+| read-by | [agent:dev-2m][3] | dev-2m: check whether red CI and open initiatives are already tracked | 2 |
+| read-by | [agent:research.dev-2c.cld][4] | Deliver research for this bead | 1 |
+| read-by | [agent:research.dev-2c.final][5] | Lead researcher needs sponsoring bead context | 1 |
+| read-by | [agent:research.dev-2c.gem][6] | Inspect task brief and metadata for dev-2c | 1 |
+| read-by | [agent:research.dev-2c.grk][7] | Read the blocker-relations Bob task and its agent instructions | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.1/README.md
-[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2m/README.md
-[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.dev-2c.cld/README.md
-[4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.dev-2c.final/README.md
-[5]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.dev-2c.gem/README.md
-[6]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.dev-2c.grk/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-2c.1.land.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2m/README.md
+[4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.dev-2c.cld/README.md
+[5]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.dev-2c.final/README.md
+[6]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.dev-2c.gem/README.md
+[7]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.dev-2c.grk/README.md
 
 <!-- sase:referenced-by:end -->

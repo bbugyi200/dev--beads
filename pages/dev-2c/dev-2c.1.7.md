@@ -68,8 +68,10 @@ The restore gate for athena's config (notification 8ac0ebba) was never answered 
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-2c.1.6][1] | Check whether the next phase already covers a follow-up | 2 |
 | read-by | [agent:dev-2c.1.7--1][2] | Resume phase after Bryan answered: need scope, design file and notes | 1 |
+| read-by | [agent:dev-2c.1.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.6/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-2c.1.7.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-2c.1.land.md
 
 <!-- sase:referenced-by:end -->

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [dev-2c](README.md) / dev-2c.1
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.dev-2c.plan](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.research.dev-2c.plan.md) · **Assignee:** `dev-2c.1.land`
-**Created:** 2026-12-26 15:49:52 EST
+**Created:** 2026-12-26 15:49:52 EST · **Closed:** 2026-12-27 08:59:58 EST
 **Plan:** [202612/relation\_agent\_waits.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/relation_agent_waits.md)
 
 <!-- sase:links:start -->
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/relation_agent_waits.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 6 automatic references — see [Referenced By](#referenced-by)._
+_Plus 7 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/relation_agent_waits.md
 
@@ -45,11 +45,38 @@ INTEGRATION: later commits need no change. bob-cli-183 (tagging links a task int
 
 No --epic-symbol entries. No NO COMMIT notes on any phase.
 
+[2026-12-27T13:59:58Z · dev-2c.1.land--1] Closing the epic after its last tale, plan:202612/mac_agent_wait_messages.md, 2026-12-27.
+
+WHAT THE TALE CHANGED (bob-mac-capture only): a relation_held row with a message now shows
+bob's own sentence instead of the code has_agent. A label that is only in agent_wait_labels
+decodes holds_agent, gets an hourglass "holds agents" capsule, and shows bob's message, or
+its hint when there is no message. "starts after" looks as before, and an older bob still
+works because both fields are optional. docs/protocol.md covers both fields.
+
+CHECKS: just portable-check on athena (4100 tests, 0 failures, 2 skipped); just docs-check;
+scratch bundle.sh and just typecheck-tests on the Mac; Scripts/macos-ci-check green, GitHub
+run 52113827684, on a tree identical to the files being committed. The host commits them
+after this close, and Scripts/macos-ci-check --landed follows the push. The setting is live
+on athena, apollo and the Mac: bob agents requests answers schema_version 4 and lists
+"starts after". No --epic-symbol entries.
+
+OTHER CHECKS AND FOLLOW-UPS: note #1, "Landing triage", has them, with what became of every
+follow-up. dev-2n, dev-2o, dev-2p and dev-2q are new.
+
+NOT PROVEN LIVE: acceptance drill 11, B's workspace containing A's commit, is confirmed
+only in SASE's source. Bryan's first real pair will prove it.
+
+LEFT FOR BRYAN:
+bob relations describe "starts after" "It begins once the other task is out of your hands."
+
+OFF SWITCH: untag the waiting tasks first, then remove agent_wait_labels from chezmoi's
+home/dot_config/bob/config.yml and apply. Removing the line alone starts every waiting task.
+
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.dev-2c.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.land/README.md) | [dev-2c.1](dev-2c.1.md) | 0 |
+| [bbugyi200.athena.dev-2c.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-2c.1.land.md) | [dev-2c.1](dev-2c.1.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
@@ -62,13 +89,15 @@ No --epic-symbol entries. No NO COMMIT notes on any phase.
 | read-by | [agent:dev-2c.1.3][3] | Need epic notes and phase status | 1 |
 | read-by | [agent:dev-2c.1.4][4] | Context for phase dev-2c.1.4: siblings' status and notes | 1 |
 | read-by | [agent:dev-2c.1.5][5] | Need epic notes and sibling phase context | 1 |
-| read-by | [agent:dev-2m][6] | dev-2m: confirm what is finished and what waits on Bryan for the weekly summary | 1 |
+| read-by | [agent:dev-2c.1.land][6] | Need the epic scope, children, and linked plan file | 1 |
+| read-by | [agent:dev-2m][7] | dev-2m: confirm what is finished and what waits on Bryan for the weekly summary | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.1/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.2/README.md
 [3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.3/README.md
 [4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.4/README.md
 [5]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.5/README.md
-[6]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2m/README.md
+[6]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-2c.1.land.md
+[7]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2m/README.md
 
 <!-- sase:referenced-by:end -->
