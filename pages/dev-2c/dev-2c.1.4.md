@@ -21,7 +21,7 @@ chips: twin the verdict in Bob Ledger Tools and draw the waiting chip, the next-
 
 - **Depends on:** [dev-2c.1.1](dev-2c.1.1.md) ✓ · ⧖ 2026-12-26
 - **Blocks:** [dev-2c.1.5](dev-2c.1.5.md) ✓ · ⧖ 2026-12-26
-- **Blocks:** [dev-2c.1.6](dev-2c.1.6.md) ◐ · ⧖ 2026-12-26
+- **Blocks:** [dev-2c.1.6](dev-2c.1.6.md) ✓ · ⧖ 2026-12-26
 
 ## Agents
 
@@ -36,7 +36,9 @@ chips: twin the verdict in Bob Ledger Tools and draw the waiting chip, the next-
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-2c.1.4][1] | Need the phase scope and design file | 3 |
+| read-by | [agent:dev-2c.1.5][2] | Need notes on what the previous phase landed | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.4/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.5/README.md
 
 <!-- sase:referenced-by:end -->

@@ -61,7 +61,7 @@ flowchart TD
     n4["dev-2c.1.3: sase-bob leaves a waiting tag alone [closed]"]
     n5["dev-2c.1.4: Both tasks show the wait in Obsidian [closed]"]
     n6["dev-2c.1.5: Robots on the link rows [closed]"]
-    n7["dev-2c.1.6: Pickers, the Agent stage and notices say it before you commit [in_progress]"]
+    n7["dev-2c.1.6: Pickers, the Agent stage and notices say it before you commit [closed]"]
     n8["dev-2c.1.7: Turn it on for \"starts after\" [in_progress]"]
     n0 --> n1
     n1 --> n2
