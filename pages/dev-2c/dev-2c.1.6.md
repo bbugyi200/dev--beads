@@ -42,7 +42,9 @@ gestures: mirror the offer rule and add wait text to the link picker, Agent stag
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-2c.1.4][1] | Context for phase dev-2c.1.4: siblings' status and notes | 1 |
+| read-by | [agent:dev-2c.1.6][2] | Need the phase scope and design file | 3 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.4/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.6/README.md
 
 <!-- sase:referenced-by:end -->

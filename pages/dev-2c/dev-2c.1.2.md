@@ -43,8 +43,10 @@ offers: stop offering tagged tasks as successors, reword the authoring text, and
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-2c.1.2][1] | Need the phase scope and design file | 3 |
 | read-by | [agent:dev-2c.1.4][2] | Context for phase dev-2c.1.4: siblings' status and notes | 1 |
+| read-by | [agent:dev-2c.1.6][3] | Context for phase dev-2c.1.6: sibling status and notes | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.2/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.4/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.6/README.md
 
 <!-- sase:referenced-by:end -->

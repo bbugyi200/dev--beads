@@ -93,8 +93,14 @@ flowchart TD
 | [bbugyi200.athena.dev-2c.1.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.4/README.md) | [dev-2c.1.4](dev-2c.1.4.md) | 0 |
 | [bbugyi200.athena.dev-2c.1.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.5/README.md) | [dev-2c.1.5](dev-2c.1.5.md) | 0 |
 | [bbugyi200.athena.dev-2c.1.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.6/README.md) | [dev-2c.1.6](dev-2c.1.6.md) | 0 |
-| [bbugyi200.athena.dev-2c.1.7](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.7/README.md) | [dev-2c.1.7](dev-2c.1.7.md) | 0 |
+| [bbugyi200.athena.dev-2c.1.7](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-2c.1.7.md) | [dev-2c.1.7](dev-2c.1.7.md) | 1 |
 | [bbugyi200.athena.dev-2c.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.land/README.md) | [dev-2c.1](dev-2c.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| chezmoi | [`chezmoi@5e18477`](https://github.com/bbugyi200/dotfiles/commit/5e184775c79c0e0e99183a9d72fc5428f2e8e5c8) | feat(bob): hold a tagged task's agent until what it "starts after" lands | [dev-2c.1.7](dev-2c.1.7.md) | 2026-12-27 06:42:11 EST |
 
 <!-- sase:referenced-by:start -->
 

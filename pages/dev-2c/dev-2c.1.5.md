@@ -36,8 +36,10 @@ rows: draw agent marks on starts-after and starts-before rows, and add the redo 
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-2c.1.4][1] | Context for phase dev-2c.1.4: siblings' status and notes | 1 |
 | read-by | [agent:dev-2c.1.5][2] | Re-check phase scope and any change | 3 |
+| read-by | [agent:dev-2c.1.6][3] | See whether the config restore was requested | 2 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.4/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.5/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.6/README.md
 
 <!-- sase:referenced-by:end -->
