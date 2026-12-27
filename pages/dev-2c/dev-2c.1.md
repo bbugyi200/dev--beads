@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/relation_agent_waits.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 5 automatic references — see [Referenced By](#referenced-by)._
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/relation_agent_waits.md
 
@@ -24,6 +24,26 @@ _Plus 5 automatic references — see [Referenced By](#referenced-by)._
 ## Description
 
 Linking Bob task B as "starts after" task A and tagging B with #agent makes B's agent launch by itself once A's work has landed, and both tasks show the wait in Obsidian.
+
+## Notes
+
+[2026-12-27T12:45:24Z · dev-2c.1.land] Landing triage by the land agent, 2026-12-27. The epic is complete except for one gap that it caused itself, which a tale now covers.
+
+REMAINING EPIC WORK (tale "Show bob's agent-wait messages in Bob Mac Capture"): dev-2c.1.2 #2, Bob Mac Capture prints the raw code has_agent for a held row, and #3, it hides bob's message for a label that is only in agent_wait_labels. Both come from this epic: it added the code and the setting, and its plan assumed that the Mac needed no change. The tale also closes this epic.
+
+DONE IN THIS TURN: dev-2c.1.4 #1, bob-cli docs/task-tag-marks.md now links the waiting chip to reference/plugins/agent-waits.md#waiting. docs-check passed.
+
+NEW TASKS: dev-2n (sase repo open race, from dev-2c.1.6 #5), dev-2o (bob-cli glossary SASE Block says schema 3, from dev-2c.1.1 #1), dev-2p (8 dead bob-cli links in the sase-bob docs, from dev-2c.1.3 #3; its other claim, a missing #sharing-the-lock anchor, is wrong), dev-2q (bob task relate does not name started agents, from dev-2c.1.2 #4).
+
+CORROBORATED, no new bead: dev-15, dev-1m, dev-1n (from dev-2c.1.3 #2) and dev-1z (from dev-2c.1.6 #2).
+
+DECLINED: dev-2c.1.5 #1, restore athena's config.yml. The dev-2c.1.7 apply already fixed it; the file is byte-identical to chezmoi's.
+
+VERIFIED: bob-cli fd85b2ec5 sase tool run check passed (be02998fc030c40b644a03118c53feba). bob-plugins 327dfce3: unit 15222 pass / 0 fail, perf 75/75, validate, docs:check, and test:e2e:agent-waits in real Obsidian. sase-bob 76a92e7 on source SASE: all 12 tests in tests/e2e/test_agent_waits.py and 51 other fake-SASE e2e tests pass; the check has 13 failures, all tracked in dev-1m and dev-1n, and GitHub CI fails the same 88 tests before and after the epic. bob-cli's red macOS CI is bob-cli-14e and predates the epic. Shared vectors are byte-identical in both repositories. Live on athena, apollo and mac: requests version 4 with "starts after", doctor ok, last ticks ok. Vault plugins on athena match the landed builds.
+
+INTEGRATION: later commits need no change. bob-cli-183 (tagging links a task into today) already covers a waiting task in fd85b2ec5, and its plugin commit 327dfce3 keeps the wait text in the Agent stage and the capsule.
+
+No --epic-symbol entries. No NO COMMIT notes on any phase.
 
 ## Agents
 
@@ -42,11 +62,13 @@ Linking Bob task B as "starts after" task A and tagging B with #agent makes B's 
 | read-by | [agent:dev-2c.1.3][3] | Need epic notes and phase status | 1 |
 | read-by | [agent:dev-2c.1.4][4] | Context for phase dev-2c.1.4: siblings' status and notes | 1 |
 | read-by | [agent:dev-2c.1.5][5] | Need epic notes and sibling phase context | 1 |
+| read-by | [agent:dev-2m][6] | dev-2m: confirm what is finished and what waits on Bryan for the weekly summary | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.1/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.2/README.md
 [3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.3/README.md
 [4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.4/README.md
 [5]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.5/README.md
+[6]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2m/README.md
 
 <!-- sase:referenced-by:end -->

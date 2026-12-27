@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [dev-2c.1](dev-2c.1.md) / dev-2c.1.7
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.dev-2c.plan](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.research.dev-2c.plan.md) · **Assignee:** `dev-2c.1.7` · **Size:** small
-**Created:** 2026-12-26 15:49:55 EST
+**Created:** 2026-12-26 15:49:55 EST · **Closed:** 2026-12-27 06:47:38 EST
 **Plan:** [202612/relation\_agent\_waits.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/relation_agent_waits.md)
 
 ## Description
@@ -29,6 +29,17 @@ sase-bob is an editable checkout, and pyproject.toml and its sase imports did no
 - athena's live config.yml was still the test fixture and the restore gate (8ac0ebba) was unanswered. The planned chezmoi apply on athena writes the managed file over it; the gate's restore then does nothing.
 - Edited chezmoi home/dot_config/bob/config.yml: agent_wait_labels: [starts after], and the successor_labels comment. bob reads it as version 4 with starts after; just check passes. 0 tasks are tagged, so turning it on launches nothing.
 Remaining: after the commit lands, chezmoi update on all three machines and the live check, then close.
+
+[2026-12-27T11:47:38Z · dev-2c.1.7--2] "starts after" now holds agents on all three dispatch machines. chezmoi 5e184775 (agent_wait_labels: [starts after]) was applied with chezmoi update -a --force on athena, apollo and mac at the same time, 2026-12-27 06:41-06:44 EST.
+Verified on each machine after the apply:
+- athena: config.yml matches chezmoi (rechecked later, empty diff); bob agents requests answers version 4 with "starts after"; machines are athena, apollo, mac again, so the test fixture is gone; sase bob doctor contract.agents-requests ok; dispatch tick 11:42:59Z outcome ok, no trip.
+- apollo: config.yml matches; version 4 with "starts after"; doctor ok; tick 11:43:14Z outcome ok, no trip.
+- mac: config.yml matches; version 4 with "starts after"; doctor ok; tick 11:44:31Z outcome no_op (quiet), no trip.
+0 tasks are tagged, so nothing launched and no live wait has been seen yet.
+Not proven live: drill 11 (B starts on a checkout that has A's landed commit) is confirmed in sase source only, not with a real pair; see note 2.
+Left for Bryan: the label's description still says "a reminder, not a blocker". Command: bob relations describe "starts after" "It begins once the other task is out of your hands."
+Off switch: untag the waiting tasks first, then remove the agent_wait_labels line from chezmoi home/dot_config/bob/config.yml and apply. Removing the line alone starts every waiting task at once.
+The restore gate for athena's config (notification 8ac0ebba) was never answered and is still open; the apply already fixed the file, so it can be dismissed.
 
 ## Dependencies
 
@@ -56,7 +67,9 @@ Remaining: after the commit lands, chezmoi update on all three machines and the 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-2c.1.6][1] | Check whether the next phase already covers a follow-up | 2 |
+| read-by | [agent:dev-2c.1.7--1][2] | Resume phase after Bryan answered: need scope, design file and notes | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.6/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-2c.1.7.md
 
 <!-- sase:referenced-by:end -->

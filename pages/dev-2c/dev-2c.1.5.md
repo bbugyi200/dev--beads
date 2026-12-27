@@ -20,7 +20,7 @@ rows: draw agent marks on starts-after and starts-before rows, and add the redo 
 ## Dependencies
 
 - **Depends on:** [dev-2c.1.4](dev-2c.1.4.md) ✓ · ⧖ 2026-12-26
-- **Blocks:** [dev-2c.1.7](dev-2c.1.7.md) ◐ · ⧖ 2026-12-26
+- **Blocks:** [dev-2c.1.7](dev-2c.1.7.md) ✓ · ⧖ 2026-12-26
 
 ## Agents
 

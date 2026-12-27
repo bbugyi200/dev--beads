@@ -27,7 +27,7 @@ gestures: mirror the offer rule and add wait text to the link picker, Agent stag
 
 - **Depends on:** [dev-2c.1.2](dev-2c.1.2.md) ✓ · ⧖ 2026-12-26
 - **Depends on:** [dev-2c.1.4](dev-2c.1.4.md) ✓ · ⧖ 2026-12-26
-- **Blocks:** [dev-2c.1.7](dev-2c.1.7.md) ◐ · ⧖ 2026-12-26
+- **Blocks:** [dev-2c.1.7](dev-2c.1.7.md) ✓ · ⧖ 2026-12-26
 
 ## Agents
 

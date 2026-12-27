@@ -32,7 +32,7 @@ Verified: all 10 acceptance drills pass in tests/e2e/test_agent_waits.py on a de
 ## Dependencies
 
 - **Depends on:** [dev-2c.1.1](dev-2c.1.1.md) ✓ · ⧖ 2026-12-26
-- **Blocks:** [dev-2c.1.7](dev-2c.1.7.md) ◐ · ⧖ 2026-12-26
+- **Blocks:** [dev-2c.1.7](dev-2c.1.7.md) ✓ · ⧖ 2026-12-26
 
 ## Agents
 

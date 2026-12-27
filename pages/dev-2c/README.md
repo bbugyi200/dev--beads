@@ -62,7 +62,7 @@ flowchart TD
     n5["dev-2c.1.4: Both tasks show the wait in Obsidian [closed]"]
     n6["dev-2c.1.5: Robots on the link rows [closed]"]
     n7["dev-2c.1.6: Pickers, the Agent stage and notices say it before you commit [closed]"]
-    n8["dev-2c.1.7: Turn it on for \"starts after\" [in_progress]"]
+    n8["dev-2c.1.7: Turn it on for \"starts after\" [closed]"]
     n0 --> n1
     n1 --> n2
     n1 --> n3
@@ -109,15 +109,17 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-2c.1.1][1] | root task context | 1 |
-| read-by | [agent:research.dev-2c.cld][2] | Deliver research for this bead | 1 |
-| read-by | [agent:research.dev-2c.final][3] | Lead researcher needs sponsoring bead context | 1 |
-| read-by | [agent:research.dev-2c.gem][4] | Inspect task brief and metadata for dev-2c | 1 |
-| read-by | [agent:research.dev-2c.grk][5] | Read the blocker-relations Bob task and its agent instructions | 1 |
+| read-by | [agent:dev-2m][2] | dev-2m: check whether red CI and open initiatives are already tracked | 2 |
+| read-by | [agent:research.dev-2c.cld][3] | Deliver research for this bead | 1 |
+| read-by | [agent:research.dev-2c.final][4] | Lead researcher needs sponsoring bead context | 1 |
+| read-by | [agent:research.dev-2c.gem][5] | Inspect task brief and metadata for dev-2c | 1 |
+| read-by | [agent:research.dev-2c.grk][6] | Read the blocker-relations Bob task and its agent instructions | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.1/README.md
-[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.dev-2c.cld/README.md
-[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.dev-2c.final/README.md
-[4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.dev-2c.gem/README.md
-[5]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.dev-2c.grk/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2m/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.dev-2c.cld/README.md
+[4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.dev-2c.final/README.md
+[5]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.dev-2c.gem/README.md
+[6]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.dev-2c.grk/README.md
 
 <!-- sase:referenced-by:end -->
