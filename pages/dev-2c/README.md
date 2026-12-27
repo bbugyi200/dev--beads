@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / dev-2c
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.dev-2c.plan` · **Size:** large
 **Created:** 2026-12-26 14:58:41 EST
 
 ## Bob Task
@@ -53,5 +53,62 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["dev-2c: Add support for configuring relation labels that trigger corresponding sase agent blockers! [open]"]
+    n0["dev-2c: Add support for configuring relation labels that trigger corresponding sase agent blockers! [in_progress]"]
+    n1["dev-2c.1: Hold a tagged task's agent until the task it \"starts after\" lands [in_progress]"]
+    n2["dev-2c.1.1: bob decides what a tagged task waits for [closed]"]
+    n3["dev-2c.1.2: bob's offers, capture text and label list know about waits [in_progress]"]
+    n4["dev-2c.1.3: sase-bob leaves a waiting tag alone [in_progress]"]
+    n5["dev-2c.1.4: Both tasks show the wait in Obsidian [in_progress]"]
+    n6["dev-2c.1.5: Robots on the link rows [in_progress]"]
+    n7["dev-2c.1.6: Pickers, the Agent stage and notices say it before you commit [in_progress]"]
+    n8["dev-2c.1.7: Turn it on for \"starts after\" [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n1 --> n7
+    n1 --> n8
+    n2 -.-> n3
+    n2 -.-> n4
+    n2 -.-> n5
+    n3 -.-> n7
+    n3 -.-> n8
+    n4 -.-> n8
+    n5 -.-> n6
+    n5 -.-> n7
+    n6 -.-> n8
+    n7 -.-> n8
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-2c.1.1](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.1/README.md) | [dev-2c.1.1](dev-2c.1.1.md) | 0 |
+| [bbugyi200.athena.dev-2c.1.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.2/README.md) | [dev-2c.1.2](dev-2c.1.2.md) | 0 |
+| [bbugyi200.athena.dev-2c.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.3/README.md) | [dev-2c.1.3](dev-2c.1.3.md) | 0 |
+| [bbugyi200.athena.dev-2c.1.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.4/README.md) | [dev-2c.1.4](dev-2c.1.4.md) | 0 |
+| [bbugyi200.athena.dev-2c.1.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.5/README.md) | [dev-2c.1.5](dev-2c.1.5.md) | 0 |
+| [bbugyi200.athena.dev-2c.1.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.6/README.md) | [dev-2c.1.6](dev-2c.1.6.md) | 0 |
+| [bbugyi200.athena.dev-2c.1.7](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.7/README.md) | [dev-2c.1.7](dev-2c.1.7.md) | 0 |
+| [bbugyi200.athena.dev-2c.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.land/README.md) | [dev-2c.1](dev-2c.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.dev-2c.cld][1] | Deliver research for this bead | 1 |
+| read-by | [agent:research.dev-2c.final][2] | Lead researcher needs sponsoring bead context | 1 |
+| read-by | [agent:research.dev-2c.gem][3] | Inspect task brief and metadata for dev-2c | 1 |
+| read-by | [agent:research.dev-2c.grk][4] | Read the blocker-relations Bob task and its agent instructions | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.dev-2c.cld/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.dev-2c.final/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.dev-2c.gem/README.md
+[4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.research.dev-2c.grk/README.md
+
+<!-- sase:referenced-by:end -->

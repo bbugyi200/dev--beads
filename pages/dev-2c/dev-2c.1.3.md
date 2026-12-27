@@ -13,5 +13,11 @@ dispatch: read schema 4, hold waiting tags in intake, write refusal rows, and sh
 
 ## Dependencies
 
-- **Depends on:** [dev-2c.1.1](dev-2c.1.1.md) ◐ · ⧖ 2026-12-26
+- **Depends on:** [dev-2c.1.1](dev-2c.1.1.md) ✓ · ⧖ 2026-12-26
 - **Blocks:** [dev-2c.1.7](dev-2c.1.7.md) ◐ · ⧖ 2026-12-26
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-2c.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.3/README.md) | [dev-2c.1.3](dev-2c.1.3.md) | 0 |

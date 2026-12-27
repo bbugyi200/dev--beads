@@ -7,6 +7,24 @@
 **Created:** 2026-12-26 15:49:52 EST
 **Plan:** [202612/relation\_agent\_waits.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/relation_agent_waits.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/relation_agent_waits.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/relation_agent_waits.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Linking Bob task B as "starts after" task A and tagging B with #agent makes B's agent launch by itself once A's work has landed, and both tasks show the wait in Obsidian.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-2c.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.land/README.md) | [dev-2c.1](dev-2c.1.md) | 0 |

@@ -13,6 +13,12 @@ offers: stop offering tagged tasks as successors, reword the authoring text, and
 
 ## Dependencies
 
-- **Depends on:** [dev-2c.1.1](dev-2c.1.1.md) ◐ · ⧖ 2026-12-26
+- **Depends on:** [dev-2c.1.1](dev-2c.1.1.md) ✓ · ⧖ 2026-12-26
 - **Blocks:** [dev-2c.1.6](dev-2c.1.6.md) ◐ · ⧖ 2026-12-26
 - **Blocks:** [dev-2c.1.7](dev-2c.1.7.md) ◐ · ⧖ 2026-12-26
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-2c.1.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.2/README.md) | [dev-2c.1.2](dev-2c.1.2.md) | 0 |

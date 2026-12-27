@@ -15,3 +15,9 @@ rows: draw agent marks on starts-after and starts-before rows, and add the redo 
 
 - **Depends on:** [dev-2c.1.4](dev-2c.1.4.md) ◐ · ⧖ 2026-12-26
 - **Blocks:** [dev-2c.1.7](dev-2c.1.7.md) ◐ · ⧖ 2026-12-26
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-2c.1.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.5/README.md) | [dev-2c.1.5](dev-2c.1.5.md) | 0 |

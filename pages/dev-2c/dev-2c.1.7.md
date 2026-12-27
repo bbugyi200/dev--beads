@@ -17,3 +17,9 @@ turn_on: prove every dispatch machine is ready, then add the chezmoi line and ch
 - **Depends on:** [dev-2c.1.3](dev-2c.1.3.md) ◐ · ⧖ 2026-12-26
 - **Depends on:** [dev-2c.1.5](dev-2c.1.5.md) ◐ · ⧖ 2026-12-26
 - **Depends on:** [dev-2c.1.6](dev-2c.1.6.md) ◐ · ⧖ 2026-12-26
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-2c.1.7](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-2c.1.7/README.md) | [dev-2c.1.7](dev-2c.1.7.md) | 0 |
