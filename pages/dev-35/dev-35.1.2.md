@@ -23,7 +23,7 @@ recipe: save the exact SASE block on the agent note at pickup in bob-cli, and ad
 
 - **Blocks:** [dev-35.1.3](dev-35.1.3.md) ◐ · ⧖ 2026-12-28
 - **Blocks:** [dev-35.1.4](dev-35.1.4.md) ◐ · ⧖ 2026-12-28
-- **Blocks:** [dev-35.1.5](dev-35.1.5.md) ◐ · ⧖ 2026-12-28
+- **Blocks:** [dev-35.1.5](dev-35.1.5.md) ✓ · ⧖ 2026-12-28
 
 ## Agents
 

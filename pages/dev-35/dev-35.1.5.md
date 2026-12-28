@@ -2,14 +2,24 @@
 
 [Bead Pages](../README.md) / [dev-35.1](dev-35.1.md) / dev-35.1.5
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.dev-35.plan](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-35.plan.md) · **Assignee:** `dev-35.1.5` · **Size:** medium
-**Created:** 2026-12-28 14:22:46 EST
+**Created:** 2026-12-28 14:22:46 EST · **Closed:** 2026-12-28 17:52:02 EST
 **Plan:** [202612/obsidian\_agent\_log.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/obsidian_agent_log.md)
 
 ## Description
 
 settle: teach sase-bob's cancel desk to finish logged runs in any state, and keep harvest and the card reactions away from them.
+
+## Notes
+
+[2026-12-28T22:51:48Z · dev-35.1.5] For later phases, sase-bob names: AgentNote.is_logged / logged_at / log_settled_at / reason; logged_runs.LogDesk runs in the cancels stage of the tick after CancelDesk (LOG_REASON "run logged in Bob"); BobClient.owns_note and dispatch_update(log_settled=True). While a logged run is being settled its ledger row has bead_settled=canceling and no cancel_seen_at, which keeps the short lane at work. Afterwards the row is dropped with bead_settled closed or finished. DispatchStatus.lost_runs feeds the doctor check dispatch.logged_runs. Docs: docs/dispatch.md "Logged runs".
+
+[2026-12-28T22:51:52Z · dev-35.1.5] PROPOSED FOLLOW-UP: 5 sase-bob e2e cases fail identically on clean base a6e5caa with current sase, sase-core, bob-cli and chezmoi — test_real_sase_capture (3 cases: the test expects no "bob agents show" call, which the chezmoi research capture script makes), test_real_sase_privacy sentinels (request.lead_agent is empty: private research lead mismatch), test_real_sase_mirror (flicker cli leaked forbidden marker 1). No existing task bead found.
+
+[2026-12-28T22:51:56Z · dev-35.1.5] PROPOSED FOLLOW-UP: let bob agents list/show name the dispatching machine — no view exposes dispatch_host, so sase-bob finds out who owns a logged run that its ledger does not know with a no-op dispatch update (BobClient.owns_note).
+
+[2026-12-28T22:52:02Z · dev-35.1.5] Verified in sase-bob on base a6e5caa: sase tool run check passed (3924 passed, 159 skipped, 92% coverage; ruff and mypy clean). New tests cover each ledger state with an open, done and canceled bead, multi-tick stops, late answers after logging, crashes between note and ledger, a missing ledger row, foreign machines, the short lane, the doctor and an older bob. Full e2e with a debug bob (c700874a2): 148 passed including the 3 new logged-run cases, 6 skipped, 5 failed; those 5 fail identically on the clean base and are recorded as a follow-up.
 
 ## Dependencies
 

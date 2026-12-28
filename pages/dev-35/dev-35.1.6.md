@@ -15,7 +15,7 @@ next_run: hold a new tag until the logged run is settled, accept it without the 
 
 - **Blocks:** [dev-35.1.10](dev-35.1.10.md) ◐ · ⧖ 2026-12-28
 - **Depends on:** [dev-35.1.4](dev-35.1.4.md) ◐ · ⧖ 2026-12-28
-- **Depends on:** [dev-35.1.5](dev-35.1.5.md) ◐ · ⧖ 2026-12-28
+- **Depends on:** [dev-35.1.5](dev-35.1.5.md) ✓ · ⧖ 2026-12-28
 - **Blocks:** [dev-35.1.9](dev-35.1.9.md) ◐ · ⧖ 2026-12-28
 
 ## Agents

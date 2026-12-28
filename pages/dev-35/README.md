@@ -95,7 +95,7 @@ flowchart TD
     n5["dev-35.1.2: Agent notes keep the recipe and the log stamps [closed]"]
     n6["dev-35.1.3: bob agents drop --log [in_progress]"]
     n7["dev-35.1.4: Bob reports logged runs [in_progress]"]
-    n8["dev-35.1.5: The owner stops and settles a logged run [in_progress]"]
+    n8["dev-35.1.5: The owner stops and settles a logged run [closed]"]
     n9["dev-35.1.6: The next run waits, starts, and knows the last one [in_progress]"]
     n10["dev-35.1.7: The Agent Log in Obsidian [in_progress]"]
     n11["dev-35.1.8: d and n log the run [in_progress]"]
