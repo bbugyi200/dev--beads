@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / dev-38
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
-**Created:** 2026-12-28 18:01:34 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-38` · **Size:** medium
+**Created:** 2026-12-28 18:01:34 EST · **Closed:** 2026-12-28 18:15:48 EST
 
 ## Bob Task
 
@@ -62,6 +62,8 @@ A done close without a return is refused while you are still alive. One without 
 
 [linked-q-depends-on-blocked-bullets.md](https://raw.githubusercontent.com/bbugyi200/dev--attachments/main/files/objects/sha256/cc/cc23aabb475e5047aea15ab738ff96c542a269466b209e03f10f473fa81304f6.md)
 
+[2026-12-28T23:15:48Z · dev-38] Answered on the Bob task. Verified the cause on the machine itself (dispatch ledger, lease log, git error) and tested the repair on a throwaway copy; nothing on that machine was changed. Report: research:202612/mac_bob_task_not_picked_up.md. Follow-ups filed: dev-39, dev-3a.
+
 ## Attachments
 
 - 🌐 [linked-q-depends-on-blocked-bullets.md](https://raw.githubusercontent.com/bbugyi200/dev--attachments/main/files/objects/sha256/cc/cc23aabb475e5047aea15ab738ff96c542a269466b209e03f10f473fa81304f6.md) · text/markdown · 523 bytes
@@ -70,5 +72,17 @@ A done close without a return is refused while you are still alive. One without 
 
 ```mermaid
 flowchart TD
-    n0["dev-38: Why was “Do you think that it is necessary or useful for us to use a separate depends on / blocks pair of Obsidian task sub-bullets when we already could use t… [open]"]
+    n0["dev-38: Why was “Do you think that it is necessary or useful for us to use a separate depends on / blocks pair of Obsidian task sub-bullets when we already could use t… [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-38](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-38/README.md) | [dev-38](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| dev--research | [`dev--research@cff221b`](https://github.com/bbugyi200/dev--research/commit/cff221bdaf9d123a9683e85d2c73826bb96949b2) | docs(research): explain why the Mac could not start a bob-cli Bob task | [dev-38](README.md) | 2026-12-28 18:16:26 EST |
