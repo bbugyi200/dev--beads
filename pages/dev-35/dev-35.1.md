@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/obsidian_agent_log.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/obsidian_agent_log.md
 
 <!-- sase:links:end -->
@@ -28,3 +30,15 @@ Pressing d on an Agent Card files the finished or failed run in a new Agent Log 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-35.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.land/README.md) | [dev-35.1](dev-35.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-35.1.2][1] | Epic context for phase recipe | 2 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.2/README.md
+
+<!-- sase:referenced-by:end -->

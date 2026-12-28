@@ -30,3 +30,15 @@ recipe: save the exact SASE block on the agent note at pickup in bob-cli, and ad
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-35.1.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.2/README.md) | [dev-35.1.2](dev-35.1.2.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-35.1.2][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.2/README.md
+
+<!-- sase:referenced-by:end -->

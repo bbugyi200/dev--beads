@@ -13,7 +13,7 @@ requests: report logged_runs on each request, keep logged agent notes pointing a
 
 ## Dependencies
 
-- **Depends on:** [dev-35.1.1](dev-35.1.1.md) ◐ · ⧖ 2026-12-28
+- **Depends on:** [dev-35.1.1](dev-35.1.1.md) ✓ · ⧖ 2026-12-28
 - **Depends on:** [dev-35.1.2](dev-35.1.2.md) ✓ · ⧖ 2026-12-28
 - **Blocks:** [dev-35.1.6](dev-35.1.6.md) ◐ · ⧖ 2026-12-28
 - **Blocks:** [dev-35.1.8](dev-35.1.8.md) ◐ · ⧖ 2026-12-28

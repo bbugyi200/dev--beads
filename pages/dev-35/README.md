@@ -89,7 +89,7 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 flowchart TD
     n0["dev-35: Multiple SASE Blocks for a single Obsidian Task [in_progress]"]
     n1["dev-35.1: Run several agents on one Obsidian task, one after another [in_progress]"]
-    n2["dev-35.1.1: Bob knows the Agent Log [in_progress]"]
+    n2["dev-35.1.1: Bob knows the Agent Log [closed]"]
     n3["dev-35.1.10: Docs and memory [in_progress]"]
     n4["dev-35.1.11: Turn it on [in_progress]"]
     n5["dev-35.1.2: Agent notes keep the recipe and the log stamps [closed]"]
