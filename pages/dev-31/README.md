@@ -2,9 +2,23 @@
 
 [Bead Pages](../README.md) / dev-31
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
-**Created:** 2026-12-27 21:48:41 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-31.plan` · **Size:** large
+**Created:** 2026-12-27 21:48:41 EST · **Closed:** 2026-12-28 00:55:52 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:dev-32][1] | Found while planning the change to linked-task copies, which edits the same path but does not fix this |
+
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-32/README.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -47,9 +61,31 @@ sase bead return <this-bead-id> -o done -s '<one line, at most 160 characters>' 
 
 When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcomes are done, partial, or declined.
 
+## Notes
+
+[2026-12-28T05:55:52Z · dev-31.plan--2] Verified the recursive copies and both real mirror digests. All 7 debug Bob end-to-end tests passed. Ruff, formatting and mypy passed. The full check had 3,705 passes and 156 skips. All 83 failures and 48 errors also reproduced on clean main at 93736eb in the same environment. Only the plugin and research sidecar have commit decisions.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["dev-31: Make task snapshots (added to bob task beads that link to / reference another non-trivial task) recursive, so all references have snapshots taken, with bead re… [open]"]
+    n0["dev-31: Make task snapshots (added to bob task beads that link to / reference another non-trivial task) recursive, so all references have snapshots taken, with bead re… [closed]"]
 ```
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-31.cld][1] | Understand assigned research task | 1 |
+| read-by | [agent:dev-31.final][2] | Lead research on the Bob task in this bead | 1 |
+| read-by | [agent:dev-31.gem][3] | Read dev-31 task brief and context | 1 |
+| read-by | [agent:dev-31.grk][4] | Read the recursive task snapshot Bob task and its agent instructions | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-31.cld/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-31.final/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-31.gem/README.md
+[4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-31.grk/README.md
+
+<!-- sase:referenced-by:end -->
