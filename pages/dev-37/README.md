@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / dev-37
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
-**Created:** 2026-12-28 15:50:13 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-37` · **Size:** medium
+**Created:** 2026-12-28 15:50:13 EST · **Closed:** 2026-12-28 15:59:33 EST
 
 ## Bob Task
 
@@ -47,9 +47,25 @@ sase bead return <this-bead-id> -o partial -s '<one line, at most 160 characters
 
 A done close without a return is refused while you are still alive. One without an answer is refused too, and shows as Failed (`no answer`).
 
+## Notes
+
+[2026-12-28T20:59:33Z · dev-37] Verified: the answer is on the Bob task and the return is recorded. The report is written to research:202612/standing_bug_benefits.md and registered as file:explicit:58e00cbd5e5781fa4d8eea91. Both figures were rendered and looked at. Claims were checked against sase, sase-core, sase-bob, bob-cli, bugyi-chops and dotfiles.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["dev-37: What are the most important benefits that standing bugs give us that we didn't have before? See the sase-26h bead for context. [open]"]
+    n0["dev-37: What are the most important benefits that standing bugs give us that we didn't have before? See the sase-26h bead for context. [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.kellys\_mbp.dev-37](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.kellys_mbp.dev-37/README.md) | [dev-37](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| dev--research | [`dev--research@4cbd62b`](https://github.com/bbugyi200/dev--research/commit/4cbd62b184a1080a81f6419557ba2ea5c7180299) | docs(research): explain what standing bugs add over routines | [dev-37](README.md) | 2026-12-28 16:00:23 EST |
