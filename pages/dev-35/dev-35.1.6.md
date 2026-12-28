@@ -17,3 +17,9 @@ next_run: hold a new tag until the logged run is settled, accept it without the 
 - **Depends on:** [dev-35.1.4](dev-35.1.4.md) ◐ · ⧖ 2026-12-28
 - **Depends on:** [dev-35.1.5](dev-35.1.5.md) ◐ · ⧖ 2026-12-28
 - **Blocks:** [dev-35.1.9](dev-35.1.9.md) ◐ · ⧖ 2026-12-28
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-35.1.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.6/README.md) | [dev-35.1.6](dev-35.1.6.md) | 0 |

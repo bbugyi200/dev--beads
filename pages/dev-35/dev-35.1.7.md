@@ -15,3 +15,9 @@ look: copy the log grammar into the plugin twins and give the Agent Log its icon
 
 - **Depends on:** [dev-35.1.1](dev-35.1.1.md) ◐ · ⧖ 2026-12-28
 - **Blocks:** [dev-35.1.8](dev-35.1.8.md) ◐ · ⧖ 2026-12-28
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-35.1.7](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.7/README.md) | [dev-35.1.7](dev-35.1.7.md) | 0 |

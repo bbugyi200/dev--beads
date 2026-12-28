@@ -13,5 +13,11 @@ settle: teach sase-bob's cancel desk to finish logged runs in any state, and kee
 
 ## Dependencies
 
-- **Depends on:** [dev-35.1.2](dev-35.1.2.md) ◐ · ⧖ 2026-12-28
+- **Depends on:** [dev-35.1.2](dev-35.1.2.md) ✓ · ⧖ 2026-12-28
 - **Blocks:** [dev-35.1.6](dev-35.1.6.md) ◐ · ⧖ 2026-12-28
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-35.1.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.5/README.md) | [dev-35.1.5](dev-35.1.5.md) | 0 |

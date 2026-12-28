@@ -7,6 +7,24 @@
 **Created:** 2026-12-28 14:22:45 EST
 **Plan:** [202612/obsidian\_agent\_log.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/obsidian_agent_log.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/obsidian_agent_log.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/obsidian_agent_log.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Pressing d on an Agent Card files the finished or failed run in a new Agent Log on its task, stops anything still running, and clears the task line. A new SASE block and #agent then launch the next run, whose bead links to the previous one.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-35.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.land/README.md) | [dev-35.1](dev-35.1.md) | 0 |

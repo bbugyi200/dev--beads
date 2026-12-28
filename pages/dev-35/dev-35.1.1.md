@@ -16,3 +16,9 @@ format: register the Agent Log as a managed log in bob-cli, with one entry forma
 - **Blocks:** [dev-35.1.3](dev-35.1.3.md) ◐ · ⧖ 2026-12-28
 - **Blocks:** [dev-35.1.4](dev-35.1.4.md) ◐ · ⧖ 2026-12-28
 - **Blocks:** [dev-35.1.7](dev-35.1.7.md) ◐ · ⧖ 2026-12-28
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-35.1.1](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.1/README.md) | [dev-35.1.1](dev-35.1.1.md) | 0 |

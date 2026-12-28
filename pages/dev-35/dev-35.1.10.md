@@ -16,3 +16,9 @@ guide: write the user guide for repeat runs in the three repositories and make t
 - **Blocks:** [dev-35.1.11](dev-35.1.11.md) ◐ · ⧖ 2026-12-28
 - **Depends on:** [dev-35.1.6](dev-35.1.6.md) ◐ · ⧖ 2026-12-28
 - **Depends on:** [dev-35.1.8](dev-35.1.8.md) ◐ · ⧖ 2026-12-28
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-35.1.10](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.10/README.md) | [dev-35.1.10](dev-35.1.10.md) | 0 |

@@ -18,3 +18,9 @@ card: make d on the Agent Card and Run again on the Task Card log the run, with 
 - **Depends on:** [dev-35.1.4](dev-35.1.4.md) ◐ · ⧖ 2026-12-28
 - **Depends on:** [dev-35.1.7](dev-35.1.7.md) ◐ · ⧖ 2026-12-28
 - **Blocks:** [dev-35.1.9](dev-35.1.9.md) ◐ · ⧖ 2026-12-28
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-35.1.8](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.8/README.md) | [dev-35.1.8](dev-35.1.8.md) | 0 |
