@@ -56,7 +56,7 @@ flowchart TD
     n1["dev-2z.1: Show a Bob task's research reports on its bead [in_progress]"]
     n2["dev-2z.1.1: Read a report from any project (sase) [in_progress]"]
     n3["dev-2z.1.2: Send each linked report's address (bob-cli) [closed]"]
-    n4["dev-2z.1.3: Fill in addresses for older reports (bob-cli) [in_progress]"]
+    n4["dev-2z.1.3: Fill in addresses for older reports (bob-cli) [closed]"]
     n5["dev-2z.1.4: Report rows in Linked Tasks (sase-bob) [in_progress]"]
     n6["dev-2z.1.5: The same words inside the task text (sase-bob) [in_progress]"]
     n7["dev-2z.1.6: Prove it on two real tasks, install, and link the research [in_progress]"]

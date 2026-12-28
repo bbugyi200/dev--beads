@@ -2,14 +2,18 @@
 
 [Bead Pages](../README.md) / [dev-2z.1](dev-2z.1.md) / dev-2z.1.3
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.dev-2z.plan](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-2z.plan.md) · **Assignee:** `dev-2z.1.3` · **Size:** small
-**Created:** 2026-12-27 22:19:03 EST
+**Created:** 2026-12-27 22:19:03 EST · **Closed:** 2026-12-28 00:26:03 EST
 **Plan:** [202612/bob\_task\_report\_links.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/bob_task_report_links.md)
 
 ## Description
 
 backfill: extend `bob ref recatalog` to save the Git remote, path, and commit of an older report when its original file is still on this machine and matches the saved copy. Agents only build and test it; Bryan runs it on the vault.
+
+## Notes
+
+[2026-12-28T05:26:03Z · dev-2z.1.3] Implemented independent Git address and link backfills in bob-cli. Verified matching local and committed bytes, remote selection, skip reasons, additive writes, repeat runs and Pandoc failure handling. All 7 recatalog tests passed. A temporary 101-catalog vault committed batches of 100 and 1 with an unrelated staged file untouched. Full sase tool run check passed (18,667 passed, 6 ignored), as did docs-check and git diff --check. Live vault dry run only: 461 Git addresses, 0 links, 232 skipped, writes: none. No epic symbols remain. Bryan runs the write after release.
 
 ## Dependencies
 

@@ -24,3 +24,15 @@ address: add an optional `report` object (title, captured, agent, repo) to every
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.dev-2z.1.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-2z.1.2/README.md) | [dev-2z.1.2](dev-2z.1.2.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-2z.1.2][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-2z.1.2/README.md
+
+<!-- sase:referenced-by:end -->
