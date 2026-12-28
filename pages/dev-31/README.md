@@ -72,6 +72,18 @@ flowchart TD
     n0["dev-31: Make task snapshots (added to bob task beads that link to / reference another non-trivial task) recursive, so all references have snapshots taken, with bead re… [closed]"]
 ```
 
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.dev-31.plan](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-31.plan.md) | [dev-31](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| dev--research | [`dev--research@b2f6fe8`](https://github.com/bbugyi200/dev--research/commit/b2f6fe83eb4849f31bd864f252a6440171783ca6) | docs(research): index the sase-bob study on recursive task copies | [dev-31](README.md) | 2026-12-28 00:56:59 EST |
+
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
