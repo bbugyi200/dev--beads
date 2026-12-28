@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / dev-2w
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
-**Created:** 2026-12-27 19:02:03 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-2w` · **Size:** medium
+**Created:** 2026-12-27 19:02:03 EST · **Closed:** 2026-12-27 19:15:28 EST
 
 <!-- sase:links:start -->
 
@@ -68,9 +68,25 @@ sase bead return <this-bead-id> -o partial -s '<one line, at most 160 characters
 
 A done close without a return is refused while you are still alive. One without an answer is refused too, and shows as Failed (`no answer`).
 
+## Notes
+
+[2026-12-28T00:15:28Z · dev-2w] Verified the report's timeline against the dispatch ledger, dispatch logs and vault history. Replayed the edit sequence through sase-bob's intake, draft and claim code on 7532733 and 9b63322: 6 of 6 checks passed on each. Both figures were rendered and inspected. Report: research:202612/sase_bob_agent_tag_edit_race.md. The answer is on the Bob task.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["dev-2w: Why hasn’t “Fix sase-bob integration!” (bead:dev-2v) bob task been assigned to an agent yet? Is it because I modified its sase block after adding the `#agent`… [open]"]
+    n0["dev-2w: Why hasn’t “Fix sase-bob integration!” (bead:dev-2v) bob task been assigned to an agent yet? Is it because I modified its sase block after adding the `#agent`… [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.dev-2w](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-2w/README.md) | [dev-2w](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| dev--research | [`dev--research@948d852`](https://github.com/bbugyi200/dev--research/commit/948d8523235809fa7a55bf368e08ed090e05b77d) | docs(research): explain why untagging a Bob task can freeze its request | [dev-2w](README.md) | 2026-12-27 19:16:22 EST |
