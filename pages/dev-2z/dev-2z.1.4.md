@@ -14,5 +14,11 @@ rows: turn a linked report into one confirmed Linked Tasks row, leave out report
 ## Dependencies
 
 - **Depends on:** [dev-2z.1.1](dev-2z.1.1.md) ◐ · ⧖ 2026-12-27
-- **Depends on:** [dev-2z.1.2](dev-2z.1.2.md) ◐ · ⧖ 2026-12-27
+- **Depends on:** [dev-2z.1.2](dev-2z.1.2.md) ✓ · ⧖ 2026-12-27
 - **Blocks:** [dev-2z.1.5](dev-2z.1.5.md) ◐ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.dev-2z.1.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-2z.1.4/README.md) | [dev-2z.1.4](dev-2z.1.4.md) | 0 |

@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / dev-2z
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-2z.plan` · **Size:** large
 **Created:** 2026-12-27 21:23:01 EST
 
 ## Bob Task
@@ -52,5 +52,58 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["dev-2z: Start automatically linking research reports to bob task beads when the corresponding Obsidian task references a ref task with a known report in any (i.e. for… [open]"]
+    n0["dev-2z: Start automatically linking research reports to bob task beads when the corresponding Obsidian task references a ref task with a known report in any (i.e. for… [in_progress]"]
+    n1["dev-2z.1: Show a Bob task's research reports on its bead [in_progress]"]
+    n2["dev-2z.1.1: Read a report from any project (sase) [in_progress]"]
+    n3["dev-2z.1.2: Send each linked report's address (bob-cli) [closed]"]
+    n4["dev-2z.1.3: Fill in addresses for older reports (bob-cli) [in_progress]"]
+    n5["dev-2z.1.4: Report rows in Linked Tasks (sase-bob) [in_progress]"]
+    n6["dev-2z.1.5: The same words inside the task text (sase-bob) [in_progress]"]
+    n7["dev-2z.1.6: Prove it on two real tasks, install, and link the research [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n1 --> n7
+    n2 -.-> n5
+    n3 -.-> n5
+    n4 -.-> n7
+    n5 -.-> n6
+    n6 -.-> n7
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.dev-2z.1.1](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-2z.1.1.md) | [dev-2z.1.1](dev-2z.1.1.md) | 0 |
+| [bbugyi200.apollo.dev-2z.1.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-2z.1.2/README.md) | [dev-2z.1.2](dev-2z.1.2.md) | 0 |
+| [bbugyi200.apollo.dev-2z.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-2z.1.3/README.md) | [dev-2z.1.3](dev-2z.1.3.md) | 0 |
+| [bbugyi200.apollo.dev-2z.1.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-2z.1.4/README.md) | [dev-2z.1.4](dev-2z.1.4.md) | 0 |
+| [bbugyi200.apollo.dev-2z.1.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-2z.1.5/README.md) | [dev-2z.1.5](dev-2z.1.5.md) | 0 |
+| [bbugyi200.apollo.dev-2z.1.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-2z.1.6/README.md) | [dev-2z.1.6](dev-2z.1.6.md) | 0 |
+| [bbugyi200.apollo.dev-2z.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-2z.1.land/README.md) | [dev-2z.1](dev-2z.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-2z.cld][1] | Research brief for swarm | 1 |
+| read-by | [agent:dev-2z.final][2] | Lead research context for dev-2z | 1 |
+| read-by | [agent:dev-2z.gem][3] | Inspect full bead metadata and fields for dev-2z research task | 1 |
+| read-by | [agent:dev-2z.grk][4] | Read the auto-link bob task bead and its instructions | 1 |
+| read-by | [agent:dev-31.cld][5] | Related work on Linked Tasks rows | 1 |
+| read-by | [agent:dev-31.final][6] | Check overlap with recursive snapshots work | 2 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-2z.cld/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-2z.final/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-2z.gem/README.md
+[4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-2z.grk/README.md
+[5]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-31.cld/README.md
+[6]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-31.final/README.md
+
+<!-- sase:referenced-by:end -->

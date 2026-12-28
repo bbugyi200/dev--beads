@@ -15,3 +15,9 @@ words: add `(report in <project> · research:<path>)` after a confirmed report's
 
 - **Depends on:** [dev-2z.1.4](dev-2z.1.4.md) ◐ · ⧖ 2026-12-27
 - **Blocks:** [dev-2z.1.6](dev-2z.1.6.md) ◐ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.dev-2z.1.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-2z.1.5/README.md) | [dev-2z.1.5](dev-2z.1.5.md) | 0 |
