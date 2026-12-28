@@ -24,3 +24,15 @@ backfill: extend `bob ref recatalog` to save the Git remote, path, and commit of
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.dev-2z.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-2z.1.3/README.md) | [dev-2z.1.3](dev-2z.1.3.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-2z.1.3][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-2z.1.3/README.md
+
+<!-- sase:referenced-by:end -->

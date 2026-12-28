@@ -54,7 +54,7 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 flowchart TD
     n0["dev-2z: Start automatically linking research reports to bob task beads when the corresponding Obsidian task references a ref task with a known report in any (i.e. for… [in_progress]"]
     n1["dev-2z.1: Show a Bob task's research reports on its bead [in_progress]"]
-    n2["dev-2z.1.1: Read a report from any project (sase) [in_progress]"]
+    n2["dev-2z.1.1: Read a report from any project (sase) [closed]"]
     n3["dev-2z.1.2: Send each linked report's address (bob-cli) [closed]"]
     n4["dev-2z.1.3: Fill in addresses for older reports (bob-cli) [closed]"]
     n5["dev-2z.1.4: Report rows in Linked Tasks (sase-bob) [in_progress]"]
