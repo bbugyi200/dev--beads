@@ -1,0 +1,17 @@
+# Bead: dev-35.1.7 — The Agent Log in Obsidian
+
+[Bead Pages](../README.md) / [dev-35.1](dev-35.1.md) / dev-35.1.7
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.dev-35.plan](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-35.plan.md) · **Assignee:** `dev-35.1.7` · **Size:** medium
+**Created:** 2026-12-28 14:22:46 EST
+**Plan:** [202612/obsidian\_agent\_log.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/obsidian_agent_log.md)
+
+## Description
+
+look: copy the log grammar into the plugin twins and give the Agent Log its icon, count, folding and quiet links, in bob-plugins.
+
+## Dependencies
+
+- **Depends on:** [dev-35.1.1](dev-35.1.1.md) ◐ · ⧖ 2026-12-28
+- **Blocks:** [dev-35.1.8](dev-35.1.8.md) ◐ · ⧖ 2026-12-28
