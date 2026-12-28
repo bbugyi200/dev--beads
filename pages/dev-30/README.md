@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / dev-30
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
-**Created:** 2026-12-27 21:25:31 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-30` · **Size:** medium
+**Created:** 2026-12-27 21:25:31 EST · **Closed:** 2026-12-27 21:44:16 EST
 
 ## Bob Task
 
@@ -62,6 +62,8 @@ A done close without a return is refused while you are still alive. One without 
 
 [linked-recurring-task-beads.md](https://raw.githubusercontent.com/bbugyi200/dev--attachments/main/files/objects/sha256/06/060bb563f0bf8a1bbcd51387e70c4c3b6a604f5f3bf5e22de7c1693c0b3179f1.md)
 
+[2026-12-28T02:44:16Z · dev-30] Report written and registered (research:202612/standing_tasks_for_routine_agents.md). Checked against sase, sase-bob, bob-cli and dotfiles code; charts measured from git history and vault notes and viewed after rendering; the Mermaid figure rendered at 93% PDF fit; linked reports exist on their main branches. Not tested: starting a run from a scheduled job or an approved gate.
+
 ## Attachments
 
 - 🌐 [linked-recurring-task-beads.md](https://raw.githubusercontent.com/bbugyi200/dev--attachments/main/files/objects/sha256/06/060bb563f0bf8a1bbcd51387e70c4c3b6a604f5f3bf5e22de7c1693c0b3179f1.md) · text/markdown · 3.18359 KiB
@@ -70,5 +72,17 @@ A done close without a return is refused while you are still alive. One without 
 
 ```mermaid
 flowchart TD
-    n0["dev-30: Can you help me answer any open questions on “Agents launched via routines should require a \"recurring task\"!” and help me think of any important other open qu… [open]"]
+    n0["dev-30: Can you help me answer any open questions on “Agents launched via routines should require a \"recurring task\"!” and help me think of any important other open qu… [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.dev-30](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-30/README.md) | [dev-30](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| dev--research | [`dev--research@0023a8f`](https://github.com/bbugyi200/dev--research/commit/0023a8f54296c999af0b431f995a84e9dfebb715) | docs(research): answer the open questions on standing tasks for routine agents | [dev-30](README.md) | 2026-12-27 21:45:30 EST |
