@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / dev-33
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
-**Created:** 2026-12-28 12:04:14 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-33` · **Size:** medium
+**Created:** 2026-12-28 12:04:14 EST · **Closed:** 2026-12-28 12:10:59 EST
 
 ## Bob Task
 
@@ -50,6 +50,8 @@ A done close without a return is refused while you are still alive. One without 
 
 [image-1.png](https://raw.githubusercontent.com/bbugyi200/dev--attachments/main/files/objects/sha256/58/5875404521bfb8ae8913ddc817b36f08c8b3f11e996ba5338da44382837e8b30.png)
 
+[2026-12-28T17:10:59Z · dev-33] Report written at research:202612/mac_menu_bar_icons.md with two figures and registered as an artifact; answer recorded on the Bob task. Checked the setting names in the installed apps, the Hammerspoon and Amethyst source, Apple's Menu Bar guide, and Thaw's version and permission docs. No settings were changed, so the steps themselves are untested.
+
 ## Attachments
 
 - 🌐 [image-1.png](https://raw.githubusercontent.com/bbugyi200/dev--attachments/main/files/objects/sha256/58/5875404521bfb8ae8913ddc817b36f08c8b3f11e996ba5338da44382837e8b30.png) · image/png · 2874×878 · 435.44 KiB
@@ -59,5 +61,17 @@ A done close without a return is refused while you are still alive. One without 
 
 ```mermaid
 flowchart TD
-    n0["dev-33: I would like to hide (or collapse into a single icon with a dropdown?) many of the mac menu bar icons that are showing on my macbook currently. What is the bes… [open]"]
+    n0["dev-33: I would like to hide (or collapse into a single icon with a dropdown?) many of the mac menu bar icons that are showing on my macbook currently. What is the bes… [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.kellys\_mbp.dev-33](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.kellys_mbp.dev-33/README.md) | [dev-33](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| dev--research | [`dev--research@5ca1a8d`](https://github.com/bbugyi200/dev--research/commit/5ca1a8dc3666bcec25adb9d7789647bae377d8b5) | docs(research): explain how to hide macOS menu bar icons | [dev-33](README.md) | 2026-12-28 12:11:30 EST |
