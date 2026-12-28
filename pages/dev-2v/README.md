@@ -2,9 +2,25 @@
 
 [Bead Pages](../README.md) / dev-2v
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
-**Created:** 2026-12-27 19:01:39 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob · **+1 reports:** +1
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-2v` · **Size:** large
+**Created:** 2026-12-27 19:01:39 EST · **Closed:** 2026-12-27 21:06:25 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:dev-2w][1] | dev-2w — mentions → dev-2v |
+| related | [bead:dev-2y][2] | The approved dispatch change exposed these baseline failures during verification. |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-2w/README.md
+[2]: https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-2y/README.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -57,14 +73,47 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 [image-1.png](https://raw.githubusercontent.com/bbugyi200/dev--attachments/main/files/objects/sha256/81/8171c947f1a4b833906528deefeebc24703469b02d9f04c10340ee466e334cb7.png)
 
+[2026-12-28T02:06:25Z · dev-2v--code] Verified withdrawal, delayed close, requalification, failed warning writes, old holds, interrupted claims, hand claims, linked tasks and preview. Ruff and mypy passed. The final focused run passed 108 tests (4705e6cf8d1cefee82e4bf92c8f2d262). Debug Bob passed all seven required crash cases (6abd8e874446db26bf710f8158b436fb) and five neighboring cases. The full check 6c89d20672357d5b7695657b7576ebee had 3,731 passes, 131 skips and 32 failures. After updating the test helper, using a clean test home and building the compatible native binding from source, 25 of those passed on rerun 45961072b8ab8e02c4ee8daa3e8ef189. Only the seven known test_reactions.py hold-reason assertions also failing on unchanged 9359263 remained (dev-1m). The macro suite passed all 14 cases in isolation. No global install or live vault edits.
+
 ## Attachments
 
 - 🌐 [image-1.png](https://raw.githubusercontent.com/bbugyi200/dev--attachments/main/files/objects/sha256/81/8171c947f1a4b833906528deefeebc24703469b02d9f04c10340ee466e334cb7.png) · image/png · 2356×1470 · 358.79 KiB
 ![image-1.png](https://raw.githubusercontent.com/bbugyi200/dev--attachments/main/files/objects/sha256/81/8171c947f1a4b833906528deefeebc24703469b02d9f04c10340ee466e334cb7.png)
 
+## +1 Evidence
+
+> **+1** by `dev-2w` · 2026-12-27 19:14:44 EST
+> **Observed since:** 2026-12-27 19:04:44 EST
+>
+> Root cause of the unassigned task in the screenshot, found while answering dev-2w: the tag was removed and the sase block edited after sase-bob had reserved the task but before the claim. The claim check held the request as "task changed" (held_from drafted). The later re-tag only joins that held request (intake _decide/_join), so nothing launches, and no link or warning row appears in the note. Replayed through the intake, draft and claim code with the test fakes on 7532733 and 9b63322: 6 of 6 checks pass. Suggested fix: let a returning tag replace a never-launched "task changed" request with the current block, and show the hold in the note and in sase bob preview. See the report for the timeline and recovery steps.
+>
+> **References:** [research:202612/sase\_bob\_agent\_tag\_edit\_race.md](https://github.com/bbugyi200/dev--research/blob/HEAD/202612/sase_bob_agent_tag_edit_race.md)
+
+## References
+
+- [research:202612/sase\_bob\_agent\_tag\_edit\_race.md](https://github.com/bbugyi200/dev--research/blob/HEAD/202612/sase_bob_agent_tag_edit_race.md)
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["dev-2v: Fix sase-bob integration! [open]"]
+    n0["dev-2v: Fix sase-bob integration! [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.dev-2v](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-2v.md) | [dev-2v](README.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-2w][1] | Check whether the linked task's agent has started | 3 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-2w/README.md
+
+<!-- sase:referenced-by:end -->
