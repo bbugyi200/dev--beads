@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / dev-3l
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-3l` · **Size:** large
 **Created:** 2026-12-29 09:30:04 EST
 
 ## Bob Task
@@ -61,5 +61,23 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["dev-3l: Is “Migrate ALL sase area GitHub repos from bbugyi200/ to bugyi-life/” going to have an agent queued on apollo? If not, why not? [open]"]
+    n0["dev-3l: Is “Migrate ALL sase area GitHub repos from bbugyi200/ to bugyi-life/” going to have an agent queued on apollo? If not, why not? [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-3l](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-3l.md) | [dev-3l](README.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-3v][1] | Structured fields and notes | 4 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3v/README.md
+
+<!-- sase:referenced-by:end -->
