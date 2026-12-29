@@ -146,13 +146,14 @@ flowchart TD
 | [bbugyi200.athena.dev-35.1.7](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.7/README.md) | [dev-35.1.7](dev-35.1.7.md) | 0 |
 | [bbugyi200.athena.dev-35.1.8](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.8/README.md) | [dev-35.1.8](dev-35.1.8.md) | 0 |
 | [bbugyi200.athena.dev-35.1.9](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.9/README.md) | [dev-35.1.9](dev-35.1.9.md) | 0 |
-| [bbugyi200.athena.dev-35.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-35.1.land.md) | [dev-35.1](dev-35.1.md) | 0 |
+| [bbugyi200.athena.dev-35.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-35.1.land.md) | [dev-35.1](dev-35.1.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | chezmoi | [`chezmoi@6e018c8`](https://github.com/bbugyi200/dotfiles/commit/6e018c8ab45859ab489fb4f9c374c88acae1fcfd) | feat(bob): enable agents.run\_log across dispatch machines | [dev-35.1.11](dev-35.1.11.md) | 2026-12-29 07:19:16 EST |
+| dev--plans | [`dev--plans@030f55d`](https://github.com/bbugyi200/dev--plans/commit/030f55de8d82a066120e61b01e5eda11b6681794) | chore(plans): mark obsidian\_agent\_log epic plan done | [dev-35.1](dev-35.1.md) | 2026-12-29 12:25:41 EST |
 
 <!-- sase:referenced-by:start -->
 
