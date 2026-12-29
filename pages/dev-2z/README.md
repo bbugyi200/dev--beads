@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / dev-2z
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-2z.plan` · **Size:** large
-**Created:** 2026-12-27 21:23:01 EST
+**Created:** 2026-12-27 21:23:01 EST · **Closed:** 2026-12-29 09:19:50 EST
 
 ## Bob Task
 
@@ -52,14 +52,14 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["dev-2z: Start automatically linking research reports to bob task beads when the corresponding Obsidian task references a ref task with a known report in any (i.e. for… [in_progress]"]
-    n1["dev-2z.1: Show a Bob task's research reports on its bead [in_progress]"]
+    n0["dev-2z: Start automatically linking research reports to bob task beads when the corresponding Obsidian task references a ref task with a known report in any (i.e. for… [closed]"]
+    n1["dev-2z.1: Show a Bob task's research reports on its bead [closed]"]
     n2["dev-2z.1.1: Read a report from any project (sase) [closed]"]
     n3["dev-2z.1.2: Send each linked report's address (bob-cli) [closed]"]
     n4["dev-2z.1.3: Fill in addresses for older reports (bob-cli) [closed]"]
     n5["dev-2z.1.4: Report rows in Linked Tasks (sase-bob) [closed]"]
     n6["dev-2z.1.5: The same words inside the task text (sase-bob) [closed]"]
-    n7["dev-2z.1.6: Prove it on two real tasks, install, and link the research [in_progress]"]
+    n7["dev-2z.1.6: Prove it on two real tasks, install, and link the research [closed]"]
     n0 --> n1
     n1 --> n2
     n1 --> n3
@@ -83,7 +83,7 @@ flowchart TD
 | [bbugyi200.apollo.dev-2z.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-2z.1.3/README.md) | [dev-2z.1.3](dev-2z.1.3.md) | 0 |
 | [bbugyi200.apollo.dev-2z.1.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-2z.1.4/README.md) | [dev-2z.1.4](dev-2z.1.4.md) | 0 |
 | [bbugyi200.apollo.dev-2z.1.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-2z.1.5/README.md) | [dev-2z.1.5](dev-2z.1.5.md) | 0 |
-| [bbugyi200.apollo.dev-2z.1.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-2z.1.6/README.md) | [dev-2z.1.6](dev-2z.1.6.md) | 1 |
+| [bbugyi200.apollo.dev-2z.1.6](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-2z.1.6.md) | [dev-2z.1.6](dev-2z.1.6.md) | 1 |
 | [bbugyi200.apollo.dev-2z.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-2z.1.land/README.md) | [dev-2z.1](dev-2z.1.md) | 0 |
 
 ## Commits

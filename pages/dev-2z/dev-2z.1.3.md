@@ -17,7 +17,7 @@ backfill: extend `bob ref recatalog` to save the Git remote, path, and commit of
 
 ## Dependencies
 
-- **Blocks:** [dev-2z.1.6](dev-2z.1.6.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [dev-2z.1.6](dev-2z.1.6.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 
@@ -32,7 +32,9 @@ backfill: extend `bob ref recatalog` to save the Git remote, path, and commit of
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-2z.1.3][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:dev-2z.1.6][2] | Check landed commit and notes for rollout verification | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-2z.1.3/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-2z.1.6.md
 
 <!-- sase:referenced-by:end -->

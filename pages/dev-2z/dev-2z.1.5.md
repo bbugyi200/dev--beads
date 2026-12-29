@@ -22,7 +22,7 @@ words: add `(report in <project> · research:<path>)` after a confirmed report's
 ## Dependencies
 
 - **Depends on:** [dev-2z.1.4](dev-2z.1.4.md) ✓ · ⧖ 2026-12-27
-- **Blocks:** [dev-2z.1.6](dev-2z.1.6.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [dev-2z.1.6](dev-2z.1.6.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 
@@ -37,7 +37,9 @@ words: add `(report in <project> · research:<path>)` after a confirmed report's
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-2z.1.5][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:dev-2z.1.6][2] | Check landed commit and notes for rollout verification | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-2z.1.5/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-2z.1.6.md
 
 <!-- sase:referenced-by:end -->

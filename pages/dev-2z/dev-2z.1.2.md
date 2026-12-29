@@ -32,7 +32,9 @@ address: add an optional `report` object (title, captured, agent, repo) to every
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-2z.1.2][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:dev-2z.1.6][2] | Check landed commit and notes for rollout verification | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-2z.1.2/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-2z.1.6.md
 
 <!-- sase:referenced-by:end -->

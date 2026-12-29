@@ -15,6 +15,22 @@
 >
 > Reopened 2026-12-28T15:53:59Z by `sase bead open`
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:dev-3c][1] | This phase saw the clone during its check. |
+| related | [bead:dev-3d][2] | The bead that stayed closed while its commit had not landed. |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-3c/README.md
+[2]: https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-3d/README.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 reader: add `-p/--project` to `sase artifact read`, `show`, `path`, and `open`; fall back to SASE's hidden sidecar clone when a document is missing; accept project names that leftover folders make ambiguous today; and audit reads of another project's report without publishing a link for them.
@@ -66,7 +82,9 @@ Prior close: 2026-12-28T14:23:13Z · done.
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-2z.1.1][1] | Check for changes before closing | 2 |
+| read-by | [agent:dev-2z.1.6][2] | Check landed commit and notes for rollout verification | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-2z.1.1.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-2z.1.6.md
 
 <!-- sase:referenced-by:end -->
