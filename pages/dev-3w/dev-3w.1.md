@@ -1,0 +1,12 @@
+# Bead: dev-3w.1 — Move the SASE area repos to bugyi-life
+
+[Bead Pages](../README.md) / [dev-3w](README.md) / dev-3w.1
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.dev-3w.plan](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-3w.plan.md) · **Assignee:** `dev-3w.1.land`
+**Created:** 2026-12-29 13:08:02 EST
+**Plan:** [202612/move\_area\_repos\_to\_bugyi\_life.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/move_area_repos_to_bugyi_life.md)
+
+## Description
+
+All 43 area and sidecar repos belong to the bugyi-life organization, `+<area>` still launches on athena, apollo and the Mac with the same SASE project keys, and bugyi-life/life has a good public README.
