@@ -25,3 +25,15 @@ life: write and publish the README for bugyi-life/life, modeled on the vault's l
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.dev-3w.1.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.6/README.md) | [dev-3w.1.6](dev-3w.1.6.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-3w.1.6][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.6/README.md
+
+<!-- sase:referenced-by:end -->

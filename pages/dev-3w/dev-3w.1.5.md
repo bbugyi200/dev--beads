@@ -19,7 +19,7 @@ transfer: move the six remaining areas on GitHub while agents keep running. It o
 
 - **Depends on:** [dev-3w.1.4](dev-3w.1.4.md) ✓ · ⧖ 2026-12-29
 - **Blocks:** [dev-3w.1.6](dev-3w.1.6.md) ✓ · ⧖ 2026-12-29
-- **Blocks:** [dev-3w.1.7](dev-3w.1.7.md) ◐ · ⧖ 2026-12-29
+- **Blocks:** [dev-3w.1.7](dev-3w.1.7.md) ✓ · ⧖ 2026-12-29
 - **Blocks:** [dev-3w.1.8](dev-3w.1.8.md) ◐ · ⧖ 2026-12-29
 
 ## Agents
@@ -27,3 +27,15 @@ transfer: move the six remaining areas on GitHub while agents keep running. It o
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.dev-3w.1.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.5/README.md) | [dev-3w.1.5](dev-3w.1.5.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-3w.1.6][1] | Confirm transfer phase completed and bugyi-life repos are live | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.6/README.md
+
+<!-- sase:referenced-by:end -->

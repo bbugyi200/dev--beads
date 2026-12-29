@@ -11,6 +11,10 @@
 
 switch: point each machine's clones at the new owner, one idle area at a time, for every area except dev. It changes local state through the tool, so it lands no commit.
 
+## Notes
+
+[2026-12-29T21:05:21Z · dev-3w.1.8] PROPOSED FOLLOW-UP: Investigate the pre-existing push refusal for a body plans clone — on athena, before any local switch, the old-owner check found all six expected origins and no stale clones but SASE could not establish the expected origin for one plans worktree. This is separate from the known bare attachment store refusal in the gtd pilot.
+
 ## Dependencies
 
 - **Depends on:** [dev-3w.1.2](dev-3w.1.2.md) ✓ · ⧖ 2026-12-29
@@ -21,4 +25,4 @@ switch: point each machine's clones at the new owner, one idle area at a time, f
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.dev-3w.1.8](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.8/README.md) | [dev-3w.1.8](dev-3w.1.8.md) | 0 |
+| [bbugyi200.apollo.dev-3w.1.8](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-3w.1.8.md) | [dev-3w.1.8](dev-3w.1.8.md) | 0 |
