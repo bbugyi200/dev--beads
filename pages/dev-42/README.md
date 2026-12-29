@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / dev-42
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
-**Created:** 2026-12-29 15:19:21 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-42` · **Size:** medium
+**Created:** 2026-12-29 15:19:21 EST · **Closed:** 2026-12-29 15:28:51 EST
 
 ## Bob Task
 
@@ -40,9 +40,25 @@ sase bead return <this-bead-id> -o partial -s '<one line, at most 160 characters
 
 A done close without a return is refused while you are still alive. One without an answer is refused too, and shows as Failed (`no answer`).
 
+## Notes
+
+[2026-12-29T20:28:51Z · dev-42] Verified: listed all dev feature beads created in the last 7 days, checked each open one against current bob-cli, bob-plugins, sase-bob and sase code, rendered both figures, and registered the report as file:explicit:13c3630e5dc265be90ff6be0 (research:202612/feature_beads_worth_working.md). The answer is on the Bob task.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["dev-42: What are, in your opinion, the most useful feature task beads that have been proposed by agents over the last 7 days? End your analysis with a ranked list of f… [open]"]
+    n0["dev-42: What are, in your opinion, the most useful feature task beads that have been proposed by agents over the last 7 days? End your analysis with a ranked list of f… [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.kellys\_mbp.dev-42](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.kellys_mbp.dev-42/README.md) | [dev-42](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| dev--research | [`dev--research@4a1b9b2`](https://github.com/bbugyi200/dev--research/commit/4a1b9b2d81582ac014392922540d45e6a0df2249) | docs(research): rank the feature beads proposed in the last week | [dev-42](README.md) | 2026-12-29 15:29:47 EST |
