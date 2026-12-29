@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / dev-3y
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
-**Created:** 2026-12-29 14:02:53 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-3y` · **Size:** medium
+**Created:** 2026-12-29 14:02:53 EST · **Closed:** 2026-12-29 14:18:20 EST
 
 <!-- sase:links:start -->
 
@@ -79,6 +79,8 @@ A done close without a return is refused while you are still alive. One without 
 
 [image-1.png](https://raw.githubusercontent.com/bbugyi200/dev--attachments/main/files/objects/sha256/e4/e42d845c0aa79bd910e1ff9ca79209acd6090e6af091fa637e42c3e7025b513b.png)
 
+[2026-12-29T19:18:20Z · dev-3y] Read the launch record, proc log and dispatch ledger on athena, reproduced the failure with the block compiler in memory, and compiled the recommended replacement. Report registered as research:202612/held_launch_unproven.md; answer recorded on the Bob task. Filed dev-3z and dev-40. The recovery steps are for the owner to run and were not tested.
+
 ## Attachments
 
 - 🌐 [image-1.png](https://raw.githubusercontent.com/bbugyi200/dev--attachments/main/files/objects/sha256/e4/e42d845c0aa79bd910e1ff9ca79209acd6090e6af091fa637e42c3e7025b513b.png) · image/png · 2880×1740 · 459.578 KiB
@@ -88,5 +90,17 @@ A done close without a return is refused while you are still alive. One without 
 
 ```mermaid
 flowchart TD
-    n0["dev-3y: What does \"held” and \"launch unproven” mean under this context? Why did this happen? What do I need to do to fix it? [open]"]
+    n0["dev-3y: What does \"held” and \"launch unproven” mean under this context? Why did this happen? What do I need to do to fix it? [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.kellys\_mbp.dev-3y](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.kellys_mbp.dev-3y/README.md) | [dev-3y](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| dev--research | [`dev--research@5f1a1f1`](https://github.com/bbugyi200/dev--research/commit/5f1a1f1b61f1b561ac4a86901f5e6a06ffd2c54f) | docs(research): explain the held launch-unproven chip and its fix | [dev-3y](README.md) | 2026-12-29 14:19:25 EST |
