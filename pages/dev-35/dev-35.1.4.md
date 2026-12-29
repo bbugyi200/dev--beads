@@ -23,7 +23,7 @@ requests: report logged_runs on each request, keep logged agent notes pointing a
 
 - **Depends on:** [dev-35.1.1](dev-35.1.1.md) ✓ · ⧖ 2026-12-28
 - **Depends on:** [dev-35.1.2](dev-35.1.2.md) ✓ · ⧖ 2026-12-28
-- **Blocks:** [dev-35.1.6](dev-35.1.6.md) ◐ · ⧖ 2026-12-28
+- **Blocks:** [dev-35.1.6](dev-35.1.6.md) ✓ · ⧖ 2026-12-28
 - **Blocks:** [dev-35.1.8](dev-35.1.8.md) ✓ · ⧖ 2026-12-28
 
 ## Agents
@@ -41,9 +41,11 @@ requests: report logged_runs on each request, keep logged agent notes pointing a
 | read-by | [agent:dev-35.1.3][1] | Sibling requests status | 1 |
 | read-by | [agent:dev-35.1.4][2] | Need the phase scope and design file | 2 |
 | read-by | [agent:dev-35.1.5][3] | Sibling phase status and notes | 1 |
+| read-by | [agent:dev-35.1.8][4] | Need landed notes from dependency phases | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.3/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.4/README.md
 [3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.5/README.md
+[4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.8/README.md
 
 <!-- sase:referenced-by:end -->

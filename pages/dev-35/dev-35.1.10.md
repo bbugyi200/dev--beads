@@ -14,7 +14,7 @@ guide: write the user guide for repeat runs in the three repositories and make t
 ## Dependencies
 
 - **Blocks:** [dev-35.1.11](dev-35.1.11.md) ◐ · ⧖ 2026-12-28
-- **Depends on:** [dev-35.1.6](dev-35.1.6.md) ◐ · ⧖ 2026-12-28
+- **Depends on:** [dev-35.1.6](dev-35.1.6.md) ✓ · ⧖ 2026-12-28
 - **Depends on:** [dev-35.1.8](dev-35.1.8.md) ✓ · ⧖ 2026-12-28
 
 ## Agents

@@ -24,7 +24,7 @@ settle: teach sase-bob's cancel desk to finish logged runs in any state, and kee
 ## Dependencies
 
 - **Depends on:** [dev-35.1.2](dev-35.1.2.md) ✓ · ⧖ 2026-12-28
-- **Blocks:** [dev-35.1.6](dev-35.1.6.md) ◐ · ⧖ 2026-12-28
+- **Blocks:** [dev-35.1.6](dev-35.1.6.md) ✓ · ⧖ 2026-12-28
 
 ## Agents
 

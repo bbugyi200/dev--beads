@@ -44,7 +44,9 @@ card: make d on the Agent Card and Run again on the Task Card log the run, with 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-35.1.7][1] | Coordinate boundaries with the concurrently running phase | 1 |
+| read-by | [agent:dev-35.1.8][2] | Verify the notes landed | 3 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.7/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.8/README.md
 
 <!-- sase:referenced-by:end -->

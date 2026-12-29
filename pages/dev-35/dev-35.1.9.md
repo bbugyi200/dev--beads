@@ -14,7 +14,7 @@ prove: add end-to-end and crash tests with real bob, sase and Obsidian on throwa
 ## Dependencies
 
 - **Blocks:** [dev-35.1.11](dev-35.1.11.md) ◐ · ⧖ 2026-12-28
-- **Depends on:** [dev-35.1.6](dev-35.1.6.md) ◐ · ⧖ 2026-12-28
+- **Depends on:** [dev-35.1.6](dev-35.1.6.md) ✓ · ⧖ 2026-12-28
 - **Depends on:** [dev-35.1.8](dev-35.1.8.md) ✓ · ⧖ 2026-12-28
 
 ## Agents

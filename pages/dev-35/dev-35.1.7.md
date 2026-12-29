@@ -35,7 +35,9 @@ look: copy the log grammar into the plugin twins and give the Agent Log its icon
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-35.1.7][1] | Confirm the close | 3 |
+| read-by | [agent:dev-35.1.8][2] | Need landed notes from dependency phases | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.7/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.8/README.md
 
 <!-- sase:referenced-by:end -->
