@@ -13,5 +13,11 @@ prepare: set the organization's default permission to none, record all 43 repos,
 
 ## Dependencies
 
-- **Depends on:** [dev-3w.1.1](dev-3w.1.1.md) ◐ · ⧖ 2026-12-29
+- **Depends on:** [dev-3w.1.1](dev-3w.1.1.md) ✓ · ⧖ 2026-12-29
 - **Blocks:** [dev-3w.1.4](dev-3w.1.4.md) ◐ · ⧖ 2026-12-29
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.dev-3w.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.3/README.md) | [dev-3w.1.3](dev-3w.1.3.md) | 0 |

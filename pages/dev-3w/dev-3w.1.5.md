@@ -17,3 +17,9 @@ transfer: move the six remaining areas on GitHub while agents keep running. It o
 - **Blocks:** [dev-3w.1.6](dev-3w.1.6.md) ◐ · ⧖ 2026-12-29
 - **Blocks:** [dev-3w.1.7](dev-3w.1.7.md) ◐ · ⧖ 2026-12-29
 - **Blocks:** [dev-3w.1.8](dev-3w.1.8.md) ◐ · ⧖ 2026-12-29
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.dev-3w.1.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.5/README.md) | [dev-3w.1.5](dev-3w.1.5.md) | 0 |

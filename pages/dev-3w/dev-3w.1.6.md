@@ -15,3 +15,9 @@ life: write and publish the README for bugyi-life/life, modeled on the vault's l
 
 - **Depends on:** [dev-3w.1.5](dev-3w.1.5.md) ◐ · ⧖ 2026-12-29
 - **Blocks:** [dev-3w.1.9](dev-3w.1.9.md) ◐ · ⧖ 2026-12-29
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.dev-3w.1.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.6/README.md) | [dev-3w.1.6](dev-3w.1.6.md) | 0 |

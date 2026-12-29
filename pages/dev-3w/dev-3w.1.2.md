@@ -14,3 +14,9 @@ mac_areas: register body, cash, gtd, job and love on the Mac under their current
 ## Dependencies
 
 - **Blocks:** [dev-3w.1.8](dev-3w.1.8.md) ◐ · ⧖ 2026-12-29
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.dev-3w.1.2](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-3w.1.2.md) | [dev-3w.1.2](dev-3w.1.2.md) | 0 |

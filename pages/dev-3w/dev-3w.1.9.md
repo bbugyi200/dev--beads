@@ -16,3 +16,9 @@ verify: launch agents on all three machines, add the switched areas to the share
 - **Depends on:** [dev-3w.1.6](dev-3w.1.6.md) ◐ · ⧖ 2026-12-29
 - **Depends on:** [dev-3w.1.7](dev-3w.1.7.md) ◐ · ⧖ 2026-12-29
 - **Depends on:** [dev-3w.1.8](dev-3w.1.8.md) ◐ · ⧖ 2026-12-29
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.dev-3w.1.9](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.9/README.md) | [dev-3w.1.9](dev-3w.1.9.md) | 0 |

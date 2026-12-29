@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / dev-3w
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-3w.plan` · **Size:** large
 **Created:** 2026-12-29 12:07:44 EST
 
 <!-- sase:links:start -->
@@ -13,6 +13,8 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | related | [bead:dev-3b][1] | dev-3b — duplicate of → dev-3w · The same work written down twice; the other task is the one to keep. |
+
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-3b/README.md
 
@@ -62,9 +64,84 @@ sase bead return <this-bead-id> -o done -s '<one line, at most 160 characters>' 
 
 When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcomes are done, partial, or declined.
 
+## Notes
+
+[2026-12-29T17:28:16Z · bryanbugyi34@gmail.com] Go ahead and clean up some disk space if necessary.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["dev-3w: Migrate ALL sase area GitHub repos from bbugyi200/ to bugyi-life/ [open]"]
+    n0["dev-3w: Migrate ALL sase area GitHub repos from bbugyi200/ to bugyi-life/ [in_progress]"]
+    n1["dev-3w.1: Move the SASE area repos to bugyi-life [in_progress]"]
+    n2["dev-3w.1.1: Build and test the move tool [closed]"]
+    n3["dev-3w.1.2: Register the five missing areas on the Mac [in_progress]"]
+    n4["dev-3w.1.3: Lock down the organization and record the starting state [in_progress]"]
+    n5["dev-3w.1.4: Move and switch gtd, then decide [in_progress]"]
+    n6["dev-3w.1.5: Transfer the other 37 repos [in_progress]"]
+    n7["dev-3w.1.6: Publish the life README [in_progress]"]
+    n8["dev-3w.1.7: Update links to the new owner [in_progress]"]
+    n9["dev-3w.1.8: Switch local clones for six areas [in_progress]"]
+    n10["dev-3w.1.9: Prove every area works on every machine [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n1 --> n7
+    n1 --> n8
+    n1 --> n9
+    n1 --> n10
+    n2 -.-> n4
+    n3 -.-> n9
+    n4 -.-> n5
+    n5 -.-> n6
+    n6 -.-> n7
+    n6 -.-> n8
+    n6 -.-> n9
+    n7 -.-> n10
+    n8 -.-> n10
+    n9 -.-> n10
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.dev-3w.1.1](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.1/README.md) | [dev-3w.1.1](dev-3w.1.1.md) | 1 |
+| [bbugyi200.apollo.dev-3w.1.2](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-3w.1.2.md) | [dev-3w.1.2](dev-3w.1.2.md) | 0 |
+| [bbugyi200.apollo.dev-3w.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.3/README.md) | [dev-3w.1.3](dev-3w.1.3.md) | 0 |
+| [bbugyi200.apollo.dev-3w.1.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.4/README.md) | [dev-3w.1.4](dev-3w.1.4.md) | 0 |
+| [bbugyi200.apollo.dev-3w.1.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.5/README.md) | [dev-3w.1.5](dev-3w.1.5.md) | 0 |
+| [bbugyi200.apollo.dev-3w.1.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.6/README.md) | [dev-3w.1.6](dev-3w.1.6.md) | 0 |
+| [bbugyi200.apollo.dev-3w.1.7](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.7/README.md) | [dev-3w.1.7](dev-3w.1.7.md) | 0 |
+| [bbugyi200.apollo.dev-3w.1.8](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.8/README.md) | [dev-3w.1.8](dev-3w.1.8.md) | 0 |
+| [bbugyi200.apollo.dev-3w.1.9](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.9/README.md) | [dev-3w.1.9](dev-3w.1.9.md) | 0 |
+| [bbugyi200.apollo.dev-3w.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.land/README.md) | [dev-3w.1](dev-3w.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| dev | [`44e6572`](https://github.com/bbugyi200/dev/commit/44e65725f5a2865e1c8c8558124a0669776efa9e) | feat(area-move): add a tool that moves area repos to bugyi-life | [dev-3w.1.1](dev-3w.1.1.md) | 2026-12-29 13:48:59 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-3l--code][1] | Identify the new migrate run | 1 |
+| read-by | [agent:dev-3w.cdx][2] | Identify any superseding instructions for migration research | 2 |
+| read-by | [agent:dev-3w.final][3] | Research request for the consolidated report | 1 |
+| read-by | [agent:dev-3w.gem][4] | Read assigned research task bead dev-3w | 1 |
+| read-by | [agent:dev-3w.grk][5] | Load the migration task and its cancelled predecessor notes | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-3l.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.cdx/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.final/README.md
+[4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.gem/README.md
+[5]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.grk/README.md
+
+<!-- sase:referenced-by:end -->

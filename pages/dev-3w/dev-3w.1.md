@@ -7,6 +7,24 @@
 **Created:** 2026-12-29 13:08:02 EST
 **Plan:** [202612/move\_area\_repos\_to\_bugyi\_life.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/move_area_repos_to_bugyi_life.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/move_area_repos_to_bugyi_life.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/move_area_repos_to_bugyi_life.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 All 43 area and sidecar repos belong to the bugyi-life organization, `+<area>` still launches on athena, apollo and the Mac with the same SASE project keys, and bugyi-life/life has a good public README.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.dev-3w.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.land/README.md) | [dev-3w.1](dev-3w.1.md) | 0 |

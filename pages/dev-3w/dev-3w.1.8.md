@@ -16,3 +16,9 @@ switch: point each machine's clones at the new owner, one idle area at a time, f
 - **Depends on:** [dev-3w.1.2](dev-3w.1.2.md) ◐ · ⧖ 2026-12-29
 - **Depends on:** [dev-3w.1.5](dev-3w.1.5.md) ◐ · ⧖ 2026-12-29
 - **Blocks:** [dev-3w.1.9](dev-3w.1.9.md) ◐ · ⧖ 2026-12-29
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.dev-3w.1.8](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.8/README.md) | [dev-3w.1.8](dev-3w.1.8.md) | 0 |
