@@ -24,13 +24,14 @@ links: replace old-owner links in the dev README, the dotfiles and the public re
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.dev-3w.1.7](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.7/README.md) | [dev-3w.1.7](dev-3w.1.7.md) | 1 |
+| [bbugyi200.apollo.dev-3w.1.7](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.7/README.md) | [dev-3w.1.7](dev-3w.1.7.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | dev | [`f96548e`](https://github.com/bbugyi200/dev/commit/f96548ee2065fd9dab0340e685c6321f022df57d) | docs(links): update README and public\_research\_links.md to bugyi-life | [dev-3w.1.7](dev-3w.1.7.md) | 2026-12-29 16:08:13 EST |
+| chezmoi | [`chezmoi@0d865bb`](https://github.com/bbugyi200/dotfiles/commit/0d865bb17c88a55f905dc8f2706278defe48f2c0) | docs(links): update research links and alertctl clone URL to bugyi-life | [dev-3w.1.7](dev-3w.1.7.md) | 2026-12-29 16:08:47 EST |
 
 <!-- sase:referenced-by:start -->
 

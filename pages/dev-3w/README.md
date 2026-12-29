@@ -115,7 +115,7 @@ flowchart TD
 | [bbugyi200.apollo.dev-3w.1.4](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-3w.1.4.md) | [dev-3w.1.4](dev-3w.1.4.md) | 0 |
 | [bbugyi200.apollo.dev-3w.1.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.5/README.md) | [dev-3w.1.5](dev-3w.1.5.md) | 0 |
 | [bbugyi200.apollo.dev-3w.1.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.6/README.md) | [dev-3w.1.6](dev-3w.1.6.md) | 0 |
-| [bbugyi200.apollo.dev-3w.1.7](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.7/README.md) | [dev-3w.1.7](dev-3w.1.7.md) | 1 |
+| [bbugyi200.apollo.dev-3w.1.7](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.7/README.md) | [dev-3w.1.7](dev-3w.1.7.md) | 2 |
 | [bbugyi200.apollo.dev-3w.1.8](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-3w.1.8.md) | [dev-3w.1.8](dev-3w.1.8.md) | 0 |
 | [bbugyi200.apollo.dev-3w.1.9](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.9/README.md) | [dev-3w.1.9](dev-3w.1.9.md) | 0 |
 | [bbugyi200.apollo.dev-3w.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.land/README.md) | [dev-3w.1](dev-3w.1.md) | 0 |
@@ -127,6 +127,7 @@ flowchart TD
 | dev | [`44e6572`](https://github.com/bbugyi200/dev/commit/44e65725f5a2865e1c8c8558124a0669776efa9e) | feat(area-move): add a tool that moves area repos to bugyi-life | [dev-3w.1.1](dev-3w.1.1.md) | 2026-12-29 13:48:59 EST |
 | chezmoi | [`chezmoi@be5a26a`](https://github.com/bbugyi200/dotfiles/commit/be5a26af869c97762b9f80772152726dceb23efb) | feat(sase): add bugyi-life to github\_orgs | [dev-3w.1.3](dev-3w.1.3.md) | 2026-12-29 14:09:34 EST |
 | dev | [`f96548e`](https://github.com/bbugyi200/dev/commit/f96548ee2065fd9dab0340e685c6321f022df57d) | docs(links): update README and public\_research\_links.md to bugyi-life | [dev-3w.1.7](dev-3w.1.7.md) | 2026-12-29 16:08:13 EST |
+| chezmoi | [`chezmoi@0d865bb`](https://github.com/bbugyi200/dotfiles/commit/0d865bb17c88a55f905dc8f2706278defe48f2c0) | docs(links): update research links and alertctl clone URL to bugyi-life | [dev-3w.1.7](dev-3w.1.7.md) | 2026-12-29 16:08:47 EST |
 
 <!-- sase:referenced-by:start -->
 
