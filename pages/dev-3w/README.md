@@ -14,7 +14,7 @@
 | --- | --- | --- |
 | related | [bead:dev-3b][1] | dev-3b — duplicate of → dev-3w · The same work written down twice; the other task is the one to keep. |
 
-_Plus 6 automatic references — see [Referenced By](#referenced-by)._
+_Plus 7 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-3b/README.md
 
@@ -77,9 +77,9 @@ flowchart TD
     n2["dev-3w.1.1: Build and test the move tool [closed]"]
     n3["dev-3w.1.2: Register the five missing areas on the Mac [closed]"]
     n4["dev-3w.1.3: Lock down the organization and record the starting state [closed]"]
-    n5["dev-3w.1.4: Move and switch gtd, then decide [in_progress]"]
-    n6["dev-3w.1.5: Transfer the other 37 repos [in_progress]"]
-    n7["dev-3w.1.6: Publish the life README [in_progress]"]
+    n5["dev-3w.1.4: Move and switch gtd, then decide [closed]"]
+    n6["dev-3w.1.5: Transfer the other 37 repos [closed]"]
+    n7["dev-3w.1.6: Publish the life README [closed]"]
     n8["dev-3w.1.7: Update links to the new owner [in_progress]"]
     n9["dev-3w.1.8: Switch local clones for six areas [in_progress]"]
     n10["dev-3w.1.9: Prove every area works on every machine [in_progress]"]
@@ -111,8 +111,8 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.dev-3w.1.1](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.1/README.md) | [dev-3w.1.1](dev-3w.1.1.md) | 1 |
 | [bbugyi200.apollo.dev-3w.1.2](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-3w.1.2.md) | [dev-3w.1.2](dev-3w.1.2.md) | 0 |
-| [bbugyi200.apollo.dev-3w.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.3/README.md) | [dev-3w.1.3](dev-3w.1.3.md) | 1 |
-| [bbugyi200.apollo.dev-3w.1.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.4/README.md) | [dev-3w.1.4](dev-3w.1.4.md) | 0 |
+| [bbugyi200.apollo.dev-3w.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.3/README.md) | [dev-3w.1.3](dev-3w.1.3.md) | 0 |
+| [bbugyi200.apollo.dev-3w.1.4](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-3w.1.4.md) | [dev-3w.1.4](dev-3w.1.4.md) | 0 |
 | [bbugyi200.apollo.dev-3w.1.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.5/README.md) | [dev-3w.1.5](dev-3w.1.5.md) | 0 |
 | [bbugyi200.apollo.dev-3w.1.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.6/README.md) | [dev-3w.1.6](dev-3w.1.6.md) | 0 |
 | [bbugyi200.apollo.dev-3w.1.7](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.7/README.md) | [dev-3w.1.7](dev-3w.1.7.md) | 0 |
@@ -125,7 +125,6 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | dev | [`44e6572`](https://github.com/bbugyi200/dev/commit/44e65725f5a2865e1c8c8558124a0669776efa9e) | feat(area-move): add a tool that moves area repos to bugyi-life | [dev-3w.1.1](dev-3w.1.1.md) | 2026-12-29 13:48:59 EST |
-| chezmoi | [`chezmoi@be5a26a`](https://github.com/bbugyi200/dotfiles/commit/be5a26af869c97762b9f80772152726dceb23efb) | feat(sase): add bugyi-life to github\_orgs | [dev-3w.1.3](dev-3w.1.3.md) | 2026-12-29 14:09:34 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -139,6 +138,7 @@ flowchart TD
 | read-by | [agent:dev-3w.final][4] | Research request for the consolidated report | 1 |
 | read-by | [agent:dev-3w.gem][5] | Read assigned research task bead dev-3w | 1 |
 | read-by | [agent:dev-3w.grk][6] | Load the migration task and its cancelled predecessor notes | 1 |
+| read-by | [agent:dev-42][7] | Evidence and sequencing for feature beads dev-23, dev-3p and dev-2q | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-3l.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.1/README.md
@@ -146,5 +146,6 @@ flowchart TD
 [4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.final/README.md
 [5]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.gem/README.md
 [6]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.grk/README.md
+[7]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-42/README.md
 
 <!-- sase:referenced-by:end -->

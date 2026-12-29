@@ -18,16 +18,22 @@ prepare: set the organization's default permission to none, record all 43 repos,
 ## Dependencies
 
 - **Depends on:** [dev-3w.1.1](dev-3w.1.1.md) ✓ · ⧖ 2026-12-29
-- **Blocks:** [dev-3w.1.4](dev-3w.1.4.md) ◐ · ⧖ 2026-12-29
+- **Blocks:** [dev-3w.1.4](dev-3w.1.4.md) ✓ · ⧖ 2026-12-29
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.dev-3w.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.3/README.md) | [dev-3w.1.3](dev-3w.1.3.md) | 1 |
+| [bbugyi200.apollo.dev-3w.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.3/README.md) | [dev-3w.1.3](dev-3w.1.3.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| chezmoi | [`chezmoi@be5a26a`](https://github.com/bbugyi200/dotfiles/commit/be5a26af869c97762b9f80772152726dceb23efb) | feat(sase): add bugyi-life to github\_orgs | [dev-3w.1.3](dev-3w.1.3.md) | 2026-12-29 14:09:34 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-3w.1.3][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.3/README.md
+
+<!-- sase:referenced-by:end -->

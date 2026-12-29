@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/move_area_repos_to_bugyi_life.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/move_area_repos_to_bugyi_life.md
 
@@ -38,7 +38,11 @@ All 43 area and sidecar repos belong to the bugyi-life organization, `+<area>` s
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-3w.1.1][1] | Need sibling phase context | 1 |
+| read-by | [agent:dev-3w.1.3][2] | Need parent epic context and notes | 1 |
+| read-by | [agent:dev-42][3] | Count plans that use the cross-repo memory decision workaround (dev-1p) | 2 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.1/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.3/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-42/README.md
 
 <!-- sase:referenced-by:end -->

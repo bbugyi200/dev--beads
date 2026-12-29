@@ -13,7 +13,7 @@ verify: launch agents on all three machines, add the switched areas to the share
 
 ## Dependencies
 
-- **Depends on:** [dev-3w.1.6](dev-3w.1.6.md) ◐ · ⧖ 2026-12-29
+- **Depends on:** [dev-3w.1.6](dev-3w.1.6.md) ✓ · ⧖ 2026-12-29
 - **Depends on:** [dev-3w.1.7](dev-3w.1.7.md) ◐ · ⧖ 2026-12-29
 - **Depends on:** [dev-3w.1.8](dev-3w.1.8.md) ◐ · ⧖ 2026-12-29
 

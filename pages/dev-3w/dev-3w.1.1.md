@@ -42,7 +42,9 @@ tool: write one script that records, transfers, switches, checks and rolls back 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-3w.1.1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:dev-3w.1.3][2] | Check what dev-3w.1.1 produced | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.1/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.3/README.md
 
 <!-- sase:referenced-by:end -->

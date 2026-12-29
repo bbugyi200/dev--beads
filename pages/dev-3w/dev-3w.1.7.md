@@ -13,7 +13,7 @@ links: replace old-owner links in the dev README, the dotfiles and the public re
 
 ## Dependencies
 
-- **Depends on:** [dev-3w.1.5](dev-3w.1.5.md) ◐ · ⧖ 2026-12-29
+- **Depends on:** [dev-3w.1.5](dev-3w.1.5.md) ✓ · ⧖ 2026-12-29
 - **Blocks:** [dev-3w.1.9](dev-3w.1.9.md) ◐ · ⧖ 2026-12-29
 
 ## Agents
@@ -21,3 +21,15 @@ links: replace old-owner links in the dev README, the dotfiles and the public re
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.dev-3w.1.7](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.7/README.md) | [dev-3w.1.7](dev-3w.1.7.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-42][1] | Sequencing dev-23 with related index and link work | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-42/README.md
+
+<!-- sase:referenced-by:end -->
