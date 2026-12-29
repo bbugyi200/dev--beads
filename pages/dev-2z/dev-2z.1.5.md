@@ -13,7 +13,7 @@ words: add `(report in <project> · research:<path>)` after a confirmed report's
 
 ## Dependencies
 
-- **Depends on:** [dev-2z.1.4](dev-2z.1.4.md) ◐ · ⧖ 2026-12-27
+- **Depends on:** [dev-2z.1.4](dev-2z.1.4.md) ✓ · ⧖ 2026-12-27
 - **Blocks:** [dev-2z.1.6](dev-2z.1.6.md) ◐ · ⧖ 2026-12-27
 
 ## Agents

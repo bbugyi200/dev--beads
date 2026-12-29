@@ -17,7 +17,7 @@ address: add an optional `report` object (title, captured, agent, repo) to every
 
 ## Dependencies
 
-- **Blocks:** [dev-2z.1.4](dev-2z.1.4.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [dev-2z.1.4](dev-2z.1.4.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 

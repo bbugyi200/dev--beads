@@ -51,10 +51,22 @@ Prior close: 2026-12-28T14:23:13Z · done.
 
 ## Dependencies
 
-- **Blocks:** [dev-2z.1.4](dev-2z.1.4.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [dev-2z.1.4](dev-2z.1.4.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.dev-2z.1.1](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-2z.1.1.md) | [dev-2z.1.1](dev-2z.1.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-2z.1.1][1] | Check for changes before closing | 2 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-2z.1.1.md
+
+<!-- sase:referenced-by:end -->

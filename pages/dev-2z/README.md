@@ -57,7 +57,7 @@ flowchart TD
     n2["dev-2z.1.1: Read a report from any project (sase) [closed]"]
     n3["dev-2z.1.2: Send each linked report's address (bob-cli) [closed]"]
     n4["dev-2z.1.3: Fill in addresses for older reports (bob-cli) [closed]"]
-    n5["dev-2z.1.4: Report rows in Linked Tasks (sase-bob) [in_progress]"]
+    n5["dev-2z.1.4: Report rows in Linked Tasks (sase-bob) [closed]"]
     n6["dev-2z.1.5: The same words inside the task text (sase-bob) [in_progress]"]
     n7["dev-2z.1.6: Prove it on two real tasks, install, and link the research [in_progress]"]
     n0 --> n1
@@ -98,6 +98,7 @@ flowchart TD
 | read-by | [agent:dev-2z.grk][4] | Read the auto-link bob task bead and its instructions | 1 |
 | read-by | [agent:dev-31.cld][5] | Related work on Linked Tasks rows | 1 |
 | read-by | [agent:dev-31.final][6] | Check overlap with recursive snapshots work | 2 |
+| read-by | [agent:dev-3b.cld][7] | How long will dev work stay live | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-2z.cld/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-2z.final/README.md
@@ -105,5 +106,6 @@ flowchart TD
 [4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-2z.grk/README.md
 [5]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-31.cld/README.md
 [6]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-31.final/README.md
+[7]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3b.cld/README.md
 
 <!-- sase:referenced-by:end -->
