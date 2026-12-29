@@ -43,10 +43,12 @@ log_run: add --log and --keep-recipe to bob agents drop, behind the agents.run_l
 | read-by | [agent:dev-35.1.5][2] | Sibling phase status and notes | 1 |
 | read-by | [agent:dev-35.1.8][3] | Need landed notes from dependency phases | 1 |
 | read-by | [agent:dev-35.1.9][4] | See what earlier phase landed and its notes | 1 |
+| read-by | [agent:dev-35.1.land][5] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.3/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.5/README.md
 [3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.8/README.md
 [4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.9/README.md
+[5]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-35.1.land.md
 
 <!-- sase:referenced-by:end -->

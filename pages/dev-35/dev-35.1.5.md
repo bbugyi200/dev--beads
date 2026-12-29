@@ -43,11 +43,13 @@ settle: teach sase-bob's cancel desk to finish logged runs in any state, and kee
 | read-by | [agent:dev-35.1.5][3] | Check for changes and notes before closing | 2 |
 | read-by | [agent:dev-35.1.6][4] | Cite its note on the known e2e failures | 3 |
 | read-by | [agent:dev-35.1.9][5] | Which base failures are already recorded | 2 |
+| read-by | [agent:dev-35.1.land][6] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.3/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.4/README.md
 [3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.5/README.md
 [4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.6/README.md
 [5]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.9/README.md
+[6]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-35.1.land.md
 
 <!-- sase:referenced-by:end -->

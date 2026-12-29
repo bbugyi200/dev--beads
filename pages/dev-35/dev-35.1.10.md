@@ -37,8 +37,10 @@ guide: write the user guide for repeat runs in the three repositories and make t
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-35.1.10][1] | Check for any updates on dev-35.1.10 | 2 |
 | read-by | [agent:dev-35.1.9][2] | See what earlier phase landed and its notes | 1 |
+| read-by | [agent:dev-35.1.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.10/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.9/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-35.1.land.md
 
 <!-- sase:referenced-by:end -->

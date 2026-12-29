@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [dev-35](README.md) / dev-35.1
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.dev-35.plan](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-35.plan.md) · **Assignee:** `dev-35.1.land`
-**Created:** 2026-12-28 14:22:45 EST
+**Created:** 2026-12-28 14:22:45 EST · **Closed:** 2026-12-29 12:24:06 EST
 **Plan:** [202612/obsidian\_agent\_log.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/obsidian_agent_log.md)
 
 <!-- sase:links:start -->
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/obsidian_agent_log.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 5 automatic references — see [Referenced By](#referenced-by)._
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/obsidian_agent_log.md
 
@@ -46,11 +46,13 @@ Still open, both caused by this epic and both reproduced: a run without a SASE b
 - dev-35.1.11 #3 (doctl test in a terminal): dev-3u, reproduced.
 Also +1 on dev-19 for the api.taskLinks time limit.
 
+[2026-12-29T17:24:06Z · dev-35.1.land--2] Landed plan:202612/agent_log_true_recipes.md fixes and verified Steps 1-3. bob-cli: recorded recipe: none for blockless claims and skipped copying later task drafts on drop --log; sase tool run check passed (run 64b35693f912599e1b6e728566d4ba78, exit 0), cargo fmt --all -- --check passed, just docs-check passed (449/449 + 1 skipped), and targeted agent recipe/log/claim/queue tests passed. bob-plugins: handled fenced saved recipes in agentCardHistory and updated keep-draft receipt for recipe: none; npm run build, npm run docs:gen, npm run build:check (12/12), npm run docs:inventory:check, npm test (15,574 unit + 75 perf), npm run validate (15/15), bob plugins sync --no-pull, and real Obsidian BOB_AGENT_LOG_BOB e2e (7/7) all passed. All 11 child phases closed; epic-symbols empty; dev-35 return recorded.
+
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.dev-35.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.land/README.md) | [dev-35.1](dev-35.1.md) | 0 |
+| [bbugyi200.athena.dev-35.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-35.1.land.md) | [dev-35.1](dev-35.1.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
@@ -63,11 +65,13 @@ Also +1 on dev-19 for the api.taskLinks time limit.
 | read-by | [agent:dev-35.1.2][3] | Epic context for phase recipe | 2 |
 | read-by | [agent:dev-35.1.5][4] | Epic notes and context | 1 |
 | read-by | [agent:dev-35.1.9][5] | Need epic state, sibling phases, and notes | 1 |
+| read-by | [agent:dev-35.1.land][6] | Need the epic scope, children, and linked plan file | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.10/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-35.1.11.md
 [3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.2/README.md
 [4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.5/README.md
 [5]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.9/README.md
+[6]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-35.1.land.md
 
 <!-- sase:referenced-by:end -->

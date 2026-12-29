@@ -44,6 +44,7 @@ requests: report logged_runs on each request, keep logged agent notes pointing a
 | read-by | [agent:dev-35.1.6][4] | Sibling phase notes | 2 |
 | read-by | [agent:dev-35.1.8][5] | Need landed notes from dependency phases | 1 |
 | read-by | [agent:dev-35.1.9][6] | See what earlier phase landed and its notes | 1 |
+| read-by | [agent:dev-35.1.land][7] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.3/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.4/README.md
@@ -51,5 +52,6 @@ requests: report logged_runs on each request, keep logged agent notes pointing a
 [4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.6/README.md
 [5]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.8/README.md
 [6]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.9/README.md
+[7]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-35.1.land.md
 
 <!-- sase:referenced-by:end -->

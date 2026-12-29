@@ -41,9 +41,11 @@ next_run: hold a new tag until the logged run is settled, accept it without the 
 | read-by | [agent:dev-35.1.5][1] | Sibling phase status and notes | 1 |
 | read-by | [agent:dev-35.1.6][2] | Re-check the phase scope and notes before closing | 2 |
 | read-by | [agent:dev-35.1.9][3] | Which base failures are already recorded | 2 |
+| read-by | [agent:dev-35.1.land][4] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.5/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.6/README.md
 [3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.9/README.md
+[4]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-35.1.land.md
 
 <!-- sase:referenced-by:end -->

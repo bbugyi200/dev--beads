@@ -46,9 +46,11 @@ card: make d on the Agent Card and Run again on the Task Card log the run, with 
 | read-by | [agent:dev-35.1.7][1] | Coordinate boundaries with the concurrently running phase | 1 |
 | read-by | [agent:dev-35.1.8][2] | Verify the notes landed | 3 |
 | read-by | [agent:dev-35.1.9][3] | See what earlier phase landed and its notes | 2 |
+| read-by | [agent:dev-35.1.land][4] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.7/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.8/README.md
 [3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.9/README.md
+[4]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-35.1.land.md
 
 <!-- sase:referenced-by:end -->

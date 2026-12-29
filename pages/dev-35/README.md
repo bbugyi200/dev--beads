@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / dev-35
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-35.plan` · **Size:** large
-**Created:** 2026-12-28 13:29:28 EST
+**Created:** 2026-12-28 13:29:28 EST · **Closed:** 2026-12-29 12:24:06 EST
 
 <!-- sase:links:start -->
 
@@ -15,7 +15,7 @@
 | related | [bead:bob-cli-19l][1] | bob-cli-19l — mentions → dev-35 |
 | related | [bead:dev-34][2] | dev-34 — mentions → dev-35 |
 
-_Plus 5 automatic references — see [Referenced By](#referenced-by)._
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--beads/blob/HEAD/pages/bob-cli-19l/README.md
 [2]: https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-34/README.md
@@ -87,8 +87,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["dev-35: Multiple SASE Blocks for a single Obsidian Task [in_progress]"]
-    n1["dev-35.1: Run several agents on one Obsidian task, one after another [in_progress]"]
+    n0["dev-35: Multiple SASE Blocks for a single Obsidian Task [closed]"]
+    n1["dev-35.1: Run several agents on one Obsidian task, one after another [closed]"]
     n2["dev-35.1.1: Bob knows the Agent Log [closed]"]
     n3["dev-35.1.10: Docs and memory [closed]"]
     n4["dev-35.1.11: Turn it on [closed]"]
@@ -146,7 +146,7 @@ flowchart TD
 | [bbugyi200.athena.dev-35.1.7](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.7/README.md) | [dev-35.1.7](dev-35.1.7.md) | 0 |
 | [bbugyi200.athena.dev-35.1.8](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.8/README.md) | [dev-35.1.8](dev-35.1.8.md) | 0 |
 | [bbugyi200.athena.dev-35.1.9](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.9/README.md) | [dev-35.1.9](dev-35.1.9.md) | 0 |
-| [bbugyi200.athena.dev-35.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.land/README.md) | [dev-35.1](dev-35.1.md) | 0 |
+| [bbugyi200.athena.dev-35.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-35.1.land.md) | [dev-35.1](dev-35.1.md) | 0 |
 
 ## Commits
 
@@ -160,16 +160,18 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:dev-35.cld][1] | Research the Bob task | 1 |
-| read-by | [agent:dev-35.final][2] | Lead research for dev-35 | 1 |
-| read-by | [agent:dev-35.gem][3] | Inspect dev-35 full record and linked dev-34 context | 1 |
-| read-by | [agent:dev-35.grk][4] | Load the multiple SASE blocks task and its instructions | 1 |
-| read-by | [agent:dev-3b.cld][5] | How long will dev work stay live | 1 |
+| read-by | [agent:dev-35.1.land][1] | Need the parent link | 2 |
+| read-by | [agent:dev-35.cld][2] | Research the Bob task | 1 |
+| read-by | [agent:dev-35.final][3] | Lead research for dev-35 | 1 |
+| read-by | [agent:dev-35.gem][4] | Inspect dev-35 full record and linked dev-34 context | 1 |
+| read-by | [agent:dev-35.grk][5] | Load the multiple SASE blocks task and its instructions | 1 |
+| read-by | [agent:dev-3b.cld][6] | How long will dev work stay live | 1 |
 
-[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.cld/README.md
-[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.final/README.md
-[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.gem/README.md
-[4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.grk/README.md
-[5]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3b.cld/README.md
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-35.1.land.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.cld/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.final/README.md
+[4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.gem/README.md
+[5]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.grk/README.md
+[6]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3b.cld/README.md
 
 <!-- sase:referenced-by:end -->

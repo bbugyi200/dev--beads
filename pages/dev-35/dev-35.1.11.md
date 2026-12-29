@@ -57,7 +57,9 @@ Set agents.run_log: true in chezmoi home/dot_config/bob/config.yml (rebased onto
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-35.1.11--1][1] | Need phase scope, decisions, and recorded readiness notes after question gate answer | 1 |
+| read-by | [agent:dev-35.1.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-35.1.11.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-35.1.land.md
 
 <!-- sase:referenced-by:end -->

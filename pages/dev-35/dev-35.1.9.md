@@ -39,7 +39,9 @@ bob-plugins (base aa9f398f): new obsidian-agent-run-log-e2e.cjs passes 7/7 with 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-35.1.9][1] | Need the phase scope and design file | 3 |
+| read-by | [agent:dev-35.1.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.9/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-35.1.land.md
 
 <!-- sase:referenced-by:end -->
