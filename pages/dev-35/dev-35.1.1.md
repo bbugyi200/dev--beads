@@ -23,7 +23,7 @@ format: register the Agent Log as a managed log in bob-cli, with one entry forma
 
 - **Blocks:** [dev-35.1.3](dev-35.1.3.md) ◐ · ⧖ 2026-12-28
 - **Blocks:** [dev-35.1.4](dev-35.1.4.md) ◐ · ⧖ 2026-12-28
-- **Blocks:** [dev-35.1.7](dev-35.1.7.md) ◐ · ⧖ 2026-12-28
+- **Blocks:** [dev-35.1.7](dev-35.1.7.md) ✓ · ⧖ 2026-12-28
 
 ## Agents
 
@@ -38,7 +38,9 @@ format: register the Agent Log as a managed log in bob-cli, with one entry forma
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-35.1.1][1] | Need the phase scope and design file | 3 |
+| read-by | [agent:dev-35.1.5][2] | Sibling phase status and notes | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.1/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.5/README.md
 
 <!-- sase:referenced-by:end -->

@@ -38,7 +38,9 @@ recipe: save the exact SASE block on the agent note at pickup in bob-cli, and ad
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-35.1.2][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:dev-35.1.5][2] | What the predecessor phase landed | 2 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.2/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.5/README.md
 
 <!-- sase:referenced-by:end -->
