@@ -58,7 +58,7 @@ flowchart TD
     n3["dev-2z.1.2: Send each linked report's address (bob-cli) [closed]"]
     n4["dev-2z.1.3: Fill in addresses for older reports (bob-cli) [closed]"]
     n5["dev-2z.1.4: Report rows in Linked Tasks (sase-bob) [closed]"]
-    n6["dev-2z.1.5: The same words inside the task text (sase-bob) [in_progress]"]
+    n6["dev-2z.1.5: The same words inside the task text (sase-bob) [closed]"]
     n7["dev-2z.1.6: Prove it on two real tasks, install, and link the research [in_progress]"]
     n0 --> n1
     n1 --> n2

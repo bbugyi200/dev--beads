@@ -14,7 +14,7 @@ rollout: preview the two acceptance tasks with the landed code, time the lookup,
 ## Dependencies
 
 - **Depends on:** [dev-2z.1.3](dev-2z.1.3.md) ✓ · ⧖ 2026-12-27
-- **Depends on:** [dev-2z.1.5](dev-2z.1.5.md) ◐ · ⧖ 2026-12-27
+- **Depends on:** [dev-2z.1.5](dev-2z.1.5.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 
