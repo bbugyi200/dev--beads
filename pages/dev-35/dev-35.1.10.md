@@ -28,3 +28,15 @@ guide: write the user guide for repeat runs in the three repositories and make t
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-35.1.10](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.10/README.md) | [dev-35.1.10](dev-35.1.10.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-35.1.10][1] | Check for any updates on dev-35.1.10 | 2 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.10/README.md
+
+<!-- sase:referenced-by:end -->
