@@ -31,3 +31,15 @@ bob-plugins (base aa9f398f): new obsidian-agent-run-log-e2e.cjs passes 7/7 with 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-35.1.9](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.9/README.md) | [dev-35.1.9](dev-35.1.9.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-35.1.9][1] | Need the phase scope and design file | 3 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.9/README.md
+
+<!-- sase:referenced-by:end -->

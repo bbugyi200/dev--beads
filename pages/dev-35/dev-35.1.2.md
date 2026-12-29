@@ -41,10 +41,12 @@ recipe: save the exact SASE block on the agent note at pickup in bob-cli, and ad
 | read-by | [agent:dev-35.1.3][2] | Prior phase notes | 1 |
 | read-by | [agent:dev-35.1.4][3] | Sibling phase notes for the requests phase | 2 |
 | read-by | [agent:dev-35.1.5][4] | What the predecessor phase landed | 2 |
+| read-by | [agent:dev-35.1.9][5] | See what earlier phase landed and its notes | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.2/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.3/README.md
 [3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.4/README.md
 [4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.5/README.md
+[5]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.9/README.md
 
 <!-- sase:referenced-by:end -->
