@@ -13,7 +13,7 @@ pilot: transfer gtd's six repos, switch its clones on both servers, and pass or 
 
 ## Dependencies
 
-- **Depends on:** [dev-3w.1.3](dev-3w.1.3.md) ◐ · ⧖ 2026-12-29
+- **Depends on:** [dev-3w.1.3](dev-3w.1.3.md) ✓ · ⧖ 2026-12-29
 - **Blocks:** [dev-3w.1.5](dev-3w.1.5.md) ◐ · ⧖ 2026-12-29
 
 ## Agents

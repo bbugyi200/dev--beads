@@ -21,7 +21,7 @@ tool: write one script that records, transfers, switches, checks and rolls back 
 
 ## Dependencies
 
-- **Blocks:** [dev-3w.1.3](dev-3w.1.3.md) ◐ · ⧖ 2026-12-29
+- **Blocks:** [dev-3w.1.3](dev-3w.1.3.md) ✓ · ⧖ 2026-12-29
 
 ## Agents
 
@@ -34,3 +34,15 @@ tool: write one script that records, transfers, switches, checks and rolls back 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | dev | [`44e6572`](https://github.com/bbugyi200/dev/commit/44e65725f5a2865e1c8c8558124a0669776efa9e) | feat(area-move): add a tool that moves area repos to bugyi-life | [dev-3w.1.1](dev-3w.1.1.md) | 2026-12-29 13:48:59 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-3w.1.1][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.1/README.md
+
+<!-- sase:referenced-by:end -->

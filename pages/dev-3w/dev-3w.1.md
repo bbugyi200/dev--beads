@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/move_area_repos_to_bugyi_life.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/move_area_repos_to_bugyi_life.md
 
 <!-- sase:links:end -->
@@ -28,3 +30,15 @@ All 43 area and sidecar repos belong to the bugyi-life organization, `+<area>` s
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.dev-3w.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.land/README.md) | [dev-3w.1](dev-3w.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-3w.1.1][1] | Need sibling phase context | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.1/README.md
+
+<!-- sase:referenced-by:end -->
