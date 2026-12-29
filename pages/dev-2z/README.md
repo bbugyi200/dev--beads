@@ -84,13 +84,14 @@ flowchart TD
 | [bbugyi200.apollo.dev-2z.1.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-2z.1.4/README.md) | [dev-2z.1.4](dev-2z.1.4.md) | 0 |
 | [bbugyi200.apollo.dev-2z.1.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-2z.1.5/README.md) | [dev-2z.1.5](dev-2z.1.5.md) | 0 |
 | [bbugyi200.apollo.dev-2z.1.6](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-2z.1.6.md) | [dev-2z.1.6](dev-2z.1.6.md) | 1 |
-| [bbugyi200.apollo.dev-2z.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-2z.1.land/README.md) | [dev-2z.1](dev-2z.1.md) | 0 |
+| [bbugyi200.apollo.dev-2z.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-2z.1.land/README.md) | [dev-2z.1](dev-2z.1.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | dev--research | [`dev--research@46592d5`](https://github.com/bbugyi200/dev--research/commit/46592d530d6f8056966bebc90f6d03b8a395b413) | docs(research): index Bob task report links study under sase-bob with back-links | [dev-2z.1.6](dev-2z.1.6.md) | 2026-12-29 02:56:31 EST |
+| dev--plans | [`dev--plans@496bdef`](https://github.com/bbugyi200/dev--plans/commit/496bdefea86e78b7ee799c35060ce83bb67f3dc3) | docs(plans): mark the Bob task report links plan done | [dev-2z.1](dev-2z.1.md) | 2026-12-29 09:21:23 EST |
 
 <!-- sase:referenced-by:start -->
 

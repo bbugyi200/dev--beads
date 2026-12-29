@@ -47,7 +47,13 @@ LEFT FOR BRYAN: reports linked before this epic need `bob ref recatalog` once pe
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.dev-2z.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-2z.1.land/README.md) | [dev-2z.1](dev-2z.1.md) | 0 |
+| [bbugyi200.apollo.dev-2z.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-2z.1.land/README.md) | [dev-2z.1](dev-2z.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| dev--plans | [`dev--plans@496bdef`](https://github.com/bbugyi200/dev--plans/commit/496bdefea86e78b7ee799c35060ce83bb67f3dc3) | docs(plans): mark the Bob task report links plan done | [dev-2z.1](dev-2z.1.md) | 2026-12-29 09:21:23 EST |
 
 <!-- sase:referenced-by:start -->
 
