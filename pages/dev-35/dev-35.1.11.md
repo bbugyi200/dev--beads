@@ -13,7 +13,7 @@ turn_on: prove that every dispatch machine is ready, then set agents.run_log in 
 
 ## Dependencies
 
-- **Depends on:** [dev-35.1.10](dev-35.1.10.md) ◐ · ⧖ 2026-12-28
+- **Depends on:** [dev-35.1.10](dev-35.1.10.md) ✓ · ⧖ 2026-12-28
 - **Depends on:** [dev-35.1.9](dev-35.1.9.md) ◐ · ⧖ 2026-12-28
 
 ## Agents

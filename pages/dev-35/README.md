@@ -15,7 +15,7 @@
 | related | [bead:bob-cli-19l][1] | bob-cli-19l — mentions → dev-35 |
 | related | [bead:dev-34][2] | dev-34 — mentions → dev-35 |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--beads/blob/HEAD/pages/bob-cli-19l/README.md
 [2]: https://github.com/bbugyi200/dev--beads/blob/main/pages/dev-34/README.md
@@ -90,7 +90,7 @@ flowchart TD
     n0["dev-35: Multiple SASE Blocks for a single Obsidian Task [in_progress]"]
     n1["dev-35.1: Run several agents on one Obsidian task, one after another [in_progress]"]
     n2["dev-35.1.1: Bob knows the Agent Log [closed]"]
-    n3["dev-35.1.10: Docs and memory [in_progress]"]
+    n3["dev-35.1.10: Docs and memory [closed]"]
     n4["dev-35.1.11: Turn it on [in_progress]"]
     n5["dev-35.1.2: Agent notes keep the recipe and the log stamps [closed]"]
     n6["dev-35.1.3: bob agents drop --log [closed]"]
@@ -158,10 +158,12 @@ flowchart TD
 | read-by | [agent:dev-35.final][2] | Lead research for dev-35 | 1 |
 | read-by | [agent:dev-35.gem][3] | Inspect dev-35 full record and linked dev-34 context | 1 |
 | read-by | [agent:dev-35.grk][4] | Load the multiple SASE blocks task and its instructions | 1 |
+| read-by | [agent:dev-3b.cld][5] | How long will dev work stay live | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.cld/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.final/README.md
 [3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.gem/README.md
 [4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.grk/README.md
+[5]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3b.cld/README.md
 
 <!-- sase:referenced-by:end -->

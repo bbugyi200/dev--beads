@@ -41,9 +41,11 @@ settle: teach sase-bob's cancel desk to finish logged runs in any state, and kee
 | read-by | [agent:dev-35.1.3][1] | Sibling settle notes | 1 |
 | read-by | [agent:dev-35.1.4][2] | settle phase notes that touch the contract | 2 |
 | read-by | [agent:dev-35.1.5][3] | Check for changes and notes before closing | 2 |
+| read-by | [agent:dev-35.1.6][4] | Cite its note on the known e2e failures | 3 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.3/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.4/README.md
 [3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.5/README.md
+[4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.6/README.md
 
 <!-- sase:referenced-by:end -->

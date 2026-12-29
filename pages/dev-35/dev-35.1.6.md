@@ -21,7 +21,7 @@ next_run: hold a new tag until the logged run is settled, accept it without the 
 
 ## Dependencies
 
-- **Blocks:** [dev-35.1.10](dev-35.1.10.md) ◐ · ⧖ 2026-12-28
+- **Blocks:** [dev-35.1.10](dev-35.1.10.md) ✓ · ⧖ 2026-12-28
 - **Depends on:** [dev-35.1.4](dev-35.1.4.md) ✓ · ⧖ 2026-12-28
 - **Depends on:** [dev-35.1.5](dev-35.1.5.md) ✓ · ⧖ 2026-12-28
 - **Blocks:** [dev-35.1.9](dev-35.1.9.md) ◐ · ⧖ 2026-12-28
@@ -39,7 +39,9 @@ next_run: hold a new tag until the logged run is settled, accept it without the 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-35.1.5][1] | Sibling phase status and notes | 1 |
+| read-by | [agent:dev-35.1.6][2] | Re-check the phase scope and notes before closing | 2 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.5/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.6/README.md
 
 <!-- sase:referenced-by:end -->
