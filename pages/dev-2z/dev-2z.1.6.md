@@ -36,4 +36,10 @@ rollout: preview the two acceptance tasks with the landed code, time the lookup,
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.dev-2z.1.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-2z.1.6/README.md) | [dev-2z.1.6](dev-2z.1.6.md) | 0 |
+| [bbugyi200.apollo.dev-2z.1.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-2z.1.6/README.md) | [dev-2z.1.6](dev-2z.1.6.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| dev--research | [`dev--research@46592d5`](https://github.com/bbugyi200/dev--research/commit/46592d530d6f8056966bebc90f6d03b8a395b413) | docs(research): index Bob task report links study under sase-bob with back-links | [dev-2z.1.6](dev-2z.1.6.md) | 2026-12-29 02:56:31 EST |
