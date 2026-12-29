@@ -17,10 +17,22 @@ bob_resume: In bob-cli, add one dispatch-only option to `bob agents update` that
 
 ## Dependencies
 
-- **Blocks:** [dev-3m.1.4](dev-3m.1.4.md) ◐ · ⧖ 2026-12-29
+- **Blocks:** [dev-3m.1.4](dev-3m.1.4.md) ✓ · ⧖ 2026-12-29
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-3m.1.2](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-3m.1.2.md) | [dev-3m.1.2](dev-3m.1.2.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-3m.1.2--1][1] | Check current bead status and any updated instructions before closing | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-3m.1.2.md
+
+<!-- sase:referenced-by:end -->

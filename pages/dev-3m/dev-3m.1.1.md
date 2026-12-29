@@ -17,7 +17,7 @@ credit: In sase-bob, read who recorded a bead's return and in which run, and jud
 
 ## Dependencies
 
-- **Blocks:** [dev-3m.1.4](dev-3m.1.4.md) ◐ · ⧖ 2026-12-29
+- **Blocks:** [dev-3m.1.4](dev-3m.1.4.md) ✓ · ⧖ 2026-12-29
 
 ## Agents
 

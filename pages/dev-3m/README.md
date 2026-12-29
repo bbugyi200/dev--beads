@@ -72,7 +72,7 @@ flowchart TD
     n2["dev-3m.1.1: Judge the card by the agent that returned the work [closed]"]
     n3["dev-3m.1.2: Add a resume option to bob agents update [closed]"]
     n4["dev-3m.1.3: Put the takeover rule in sase-core [closed]"]
-    n5["dev-3m.1.4: Return the card to Running when a new agent takes over [in_progress]"]
+    n5["dev-3m.1.4: Return the card to Running when a new agent takes over [closed]"]
     n6["dev-3m.1.5: Take over a dead agent's bead at launch [in_progress]"]
     n7["dev-3m.1.6: Tie a typed coder launch to its plan's bead [in_progress]"]
     n8["dev-3m.1.7: Let a running agent claim by bead ID or plan [in_progress]"]

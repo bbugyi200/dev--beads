@@ -14,7 +14,7 @@ takeover: In sase, check the takeover rule before a bead launch starts and again
 ## Dependencies
 
 - **Depends on:** [dev-3m.1.3](dev-3m.1.3.md) ✓ · ⧖ 2026-12-29
-- **Depends on:** [dev-3m.1.4](dev-3m.1.4.md) ◐ · ⧖ 2026-12-29
+- **Depends on:** [dev-3m.1.4](dev-3m.1.4.md) ✓ · ⧖ 2026-12-29
 - **Blocks:** [dev-3m.1.6](dev-3m.1.6.md) ◐ · ⧖ 2026-12-29
 
 ## Agents
