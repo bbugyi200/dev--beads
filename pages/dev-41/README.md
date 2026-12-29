@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / dev-41
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
-**Created:** 2026-12-29 14:22:47 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-41` · **Size:** large
+**Created:** 2026-12-29 14:22:47 EST · **Closed:** 2026-12-29 18:31:24 EST
 
 ## Bob Task
 
@@ -49,6 +49,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 [image-1.png](https://raw.githubusercontent.com/bbugyi200/dev--attachments/main/files/objects/sha256/a9/a99259ff46576d848cb8f72d0d2a3ae26f5ef7afffdb63519842fc2239f7cc03.png)
 
+[2026-12-29T23:31:24Z · dev-41--code] Implemented plan:202612/answer_angle_tokens.md in sase-bob (src/bob_sase/prompt.py, src/bob_sase/cli.py, docs/commands.md, docs/dispatch.md, and tests). Verified rendered question vs ordinary bead descriptions and sase bob answer --help. With source sase, sase-core, and sase-research-artifacts in .venv: ruff check, ruff format --check, and mypy passed; targeted pytest passed (549/549 across test_prompt_and_journal.py, test_draft.py, test_claim.py, test_cli.py); sase tool run check (0a6f86df4cab6ef9bc45775495e42598) passed lint, mypy, 92.33% coverage, and 4397/4411 tests (185 skipped), with the 14 test_sase_api.py failures caused solely by ambient GIT_EDITOR=false breaking git rebase --continue (all 14/14 passed when rerun with env -u GIT_EDITOR -u EDITOR).
+
 ## Attachments
 
 - 🌐 [image-1.png](https://raw.githubusercontent.com/bbugyi200/dev--attachments/main/files/objects/sha256/a9/a99259ff46576d848cb8f72d0d2a3ae26f5ef7afffdb63519842fc2239f7cc03.png) · image/png · 2880×1740 · 473.903 KiB
@@ -58,5 +60,11 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["dev-41: Fix answer task agent instructions by telling agents to always wrap `&lt;foo&gt;` tokens in backticks! [open]"]
+    n0["dev-41: Fix answer task agent instructions by telling agents to always wrap `&lt;foo&gt;` tokens in backticks! [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-41](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-41.md) | [dev-41](README.md) | 0 |
