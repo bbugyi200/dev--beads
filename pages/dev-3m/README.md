@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / dev-3m
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-3m.plan` · **Size:** large
 **Created:** 2026-12-29 09:35:11 EST
 
 ## Bob Task
@@ -67,5 +67,66 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["dev-3m: Make it so agents automatically re-claim bob task beads when asked to work them or to implement corresponding plans! [open]"]
+    n0["dev-3m: Make it so agents automatically re-claim bob task beads when asked to work them or to implement corresponding plans! [in_progress]"]
+    n1["dev-3m.1: Let a new agent finish a failed Bob task [in_progress]"]
+    n2["dev-3m.1.1: Judge the card by the agent that returned the work [closed]"]
+    n3["dev-3m.1.2: Add a resume option to bob agents update [in_progress]"]
+    n4["dev-3m.1.3: Put the takeover rule in sase-core [in_progress]"]
+    n5["dev-3m.1.4: Return the card to Running when a new agent takes over [in_progress]"]
+    n6["dev-3m.1.5: Take over a dead agent's bead at launch [in_progress]"]
+    n7["dev-3m.1.6: Tie a typed coder launch to its plan's bead [in_progress]"]
+    n8["dev-3m.1.7: Let a running agent claim by bead ID or plan [in_progress]"]
+    n9["dev-3m.1.8: Prove the rescue with real bob and SASE [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n1 --> n7
+    n1 --> n8
+    n1 --> n9
+    n2 -.-> n5
+    n3 -.-> n5
+    n4 -.-> n6
+    n5 -.-> n6
+    n6 -.-> n7
+    n7 -.-> n8
+    n8 -.-> n9
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-3m.1.1](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-3m.1.1.md) | [dev-3m.1.1](dev-3m.1.1.md) | 0 |
+| [bbugyi200.athena.dev-3m.1.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3m.1.2/README.md) | [dev-3m.1.2](dev-3m.1.2.md) | 0 |
+| [bbugyi200.athena.dev-3m.1.3](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-3m.1.3.md) | [dev-3m.1.3](dev-3m.1.3.md) | 0 |
+| [bbugyi200.athena.dev-3m.1.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3m.1.4/README.md) | [dev-3m.1.4](dev-3m.1.4.md) | 0 |
+| [bbugyi200.athena.dev-3m.1.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3m.1.5/README.md) | [dev-3m.1.5](dev-3m.1.5.md) | 0 |
+| [bbugyi200.athena.dev-3m.1.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3m.1.6/README.md) | [dev-3m.1.6](dev-3m.1.6.md) | 0 |
+| [bbugyi200.athena.dev-3m.1.7](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3m.1.7/README.md) | [dev-3m.1.7](dev-3m.1.7.md) | 0 |
+| [bbugyi200.athena.dev-3m.1.8](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3m.1.8/README.md) | [dev-3m.1.8](dev-3m.1.8.md) | 0 |
+| [bbugyi200.athena.dev-3m.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3m.1.land/README.md) | [dev-3m.1](dev-3m.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-3m.cdx][1] | Check for actionable attachment identifiers and instructions for independent Bob reclaim research | 5 |
+| read-by | [agent:dev-3m.cld][2] | Research the assigned bead | 1 |
+| read-by | [agent:dev-3m.final][3] | Lead research on this bead | 1 |
+| read-by | [agent:dev-3m.gem][4] | Inspect task brief, notes, attachments, and references for dev-3m | 1 |
+| read-by | [agent:dev-3m.grk][5] | Need the bob re-claim task text, instructions, and attachments | 1 |
+| read-by | [agent:dev-3v][6] | Compare its plan with dev-3l | 2 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3m.cdx/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3m.cld/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3m.final/README.md
+[4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3m.gem/README.md
+[5]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3m.grk/README.md
+[6]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3v/README.md
+
+<!-- sase:referenced-by:end -->

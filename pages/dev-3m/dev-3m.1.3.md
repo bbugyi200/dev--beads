@@ -14,3 +14,9 @@ rule: In sase-core, add a pure function and its Python binding that turn a bead'
 ## Dependencies
 
 - **Blocks:** [dev-3m.1.5](dev-3m.1.5.md) ◐ · ⧖ 2026-12-29
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-3m.1.3](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-3m.1.3.md) | [dev-3m.1.3](dev-3m.1.3.md) | 0 |

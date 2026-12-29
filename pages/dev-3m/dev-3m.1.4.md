@@ -13,6 +13,12 @@ card_resume: In sase-bob, add one guarded ledger operation that points a Failed 
 
 ## Dependencies
 
-- **Depends on:** [dev-3m.1.1](dev-3m.1.1.md) ◐ · ⧖ 2026-12-29
+- **Depends on:** [dev-3m.1.1](dev-3m.1.1.md) ✓ · ⧖ 2026-12-29
 - **Depends on:** [dev-3m.1.2](dev-3m.1.2.md) ◐ · ⧖ 2026-12-29
 - **Blocks:** [dev-3m.1.5](dev-3m.1.5.md) ◐ · ⧖ 2026-12-29
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-3m.1.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3m.1.4/README.md) | [dev-3m.1.4](dev-3m.1.4.md) | 0 |

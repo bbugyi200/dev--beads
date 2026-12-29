@@ -14,3 +14,9 @@ proof: In sase-bob's end-to-end suite, replay the failed-run rescue and its refu
 ## Dependencies
 
 - **Depends on:** [dev-3m.1.7](dev-3m.1.7.md) ◐ · ⧖ 2026-12-29
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-3m.1.8](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3m.1.8/README.md) | [dev-3m.1.8](dev-3m.1.8.md) | 0 |

@@ -15,3 +15,9 @@ coder_bind: In sase, resolve `#coder:<plan>` to the plan's project, planner sess
 
 - **Depends on:** [dev-3m.1.5](dev-3m.1.5.md) ◐ · ⧖ 2026-12-29
 - **Blocks:** [dev-3m.1.7](dev-3m.1.7.md) ◐ · ⧖ 2026-12-29
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-3m.1.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3m.1.6/README.md) | [dev-3m.1.6](dev-3m.1.6.md) | 0 |

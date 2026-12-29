@@ -15,3 +15,9 @@ bob_claim: In sase-bob, let `sase bob claim` accept a Bob bead ID or a plan, app
 
 - **Depends on:** [dev-3m.1.6](dev-3m.1.6.md) ◐ · ⧖ 2026-12-29
 - **Blocks:** [dev-3m.1.8](dev-3m.1.8.md) ◐ · ⧖ 2026-12-29
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-3m.1.7](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3m.1.7/README.md) | [dev-3m.1.7](dev-3m.1.7.md) | 0 |

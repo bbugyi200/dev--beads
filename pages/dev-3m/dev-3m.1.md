@@ -7,6 +7,24 @@
 **Created:** 2026-12-29 10:25:31 EST
 **Plan:** [202612/bob\_failed\_run\_takeover.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/bob_failed_run_takeover.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/bob_failed_run_takeover.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/bob_failed_run_takeover.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 When a Bob task's agent has failed, launching another agent on its plan or bead takes over the same bead, the same Agent Card goes back to Running and then Review, and a launch is refused while the earlier agent may still be working.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-3m.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3m.1.land/README.md) | [dev-3m.1](dev-3m.1.md) | 0 |
