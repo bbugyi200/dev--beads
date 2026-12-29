@@ -70,7 +70,7 @@ flowchart TD
     n0["dev-3m: Make it so agents automatically re-claim bob task beads when asked to work them or to implement corresponding plans! [in_progress]"]
     n1["dev-3m.1: Let a new agent finish a failed Bob task [in_progress]"]
     n2["dev-3m.1.1: Judge the card by the agent that returned the work [closed]"]
-    n3["dev-3m.1.2: Add a resume option to bob agents update [in_progress]"]
+    n3["dev-3m.1.2: Add a resume option to bob agents update [closed]"]
     n4["dev-3m.1.3: Put the takeover rule in sase-core [closed]"]
     n5["dev-3m.1.4: Return the card to Running when a new agent takes over [in_progress]"]
     n6["dev-3m.1.5: Take over a dead agent's bead at launch [in_progress]"]

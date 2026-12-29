@@ -14,7 +14,7 @@ card_resume: In sase-bob, add one guarded ledger operation that points a Failed 
 ## Dependencies
 
 - **Depends on:** [dev-3m.1.1](dev-3m.1.1.md) ✓ · ⧖ 2026-12-29
-- **Depends on:** [dev-3m.1.2](dev-3m.1.2.md) ◐ · ⧖ 2026-12-29
+- **Depends on:** [dev-3m.1.2](dev-3m.1.2.md) ✓ · ⧖ 2026-12-29
 - **Blocks:** [dev-3m.1.5](dev-3m.1.5.md) ◐ · ⧖ 2026-12-29
 
 ## Agents
