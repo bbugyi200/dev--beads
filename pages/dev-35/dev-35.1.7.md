@@ -27,3 +27,15 @@ look: copy the log grammar into the plugin twins and give the Agent Log its icon
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-35.1.7](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.7/README.md) | [dev-35.1.7](dev-35.1.7.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-35.1.7][1] | Confirm the close | 3 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-35.1.7/README.md
+
+<!-- sase:referenced-by:end -->
