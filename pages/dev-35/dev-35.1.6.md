@@ -11,6 +11,12 @@
 
 next_run: hold a new tag until the logged run is settled, accept it without the old link, and link and quote the previous run on the new bead, in sase-bob.
 
+## Notes
+
+[2026-12-29T01:35:05Z · dev-35.1.6] For prove, card and guide: names this phase added in sase-bob. Hold: observation reason 'stops:<agent>\t<machine>', wait state 'stopping'; text 'waiting for <agent> to stop on <machine>'. dispatch status JSON waits.by_state.stopping and waits.stopping[{agent,machine}]; scan and preview JSON stopping[] in the same shape. sase bob claim refuses with reason run_stopping; #bob then runs unbound with the same reason. Refusal row: 'this request already ran · keep its 🤖 link or log the run, or remove the tag'. The new bead gets a derives-from link ('next run on the same Bob task') and the section field previous_run ('Previous Run'). Reference docs: docs/dispatch.md '### The next run on a task' and '#### The previous run', docs/bob-contracts.md '### Logged runs of a task'. bind --supersedes is left out when the last run is logged, because bob refuses a link that is not on the line.
+
+[2026-12-29T01:35:09Z · dev-35.1.6] PROPOSED FOLLOW-UP: 5 sase-bob e2e cases still fail identically on clean base 957d0c5 — test_real_sase_capture (3 cases), test_real_sase_privacy sentinels, test_real_sase_mirror flicker cli; same failures and causes as the PROPOSED FOLLOW-UP note on dev-35.1.5 (a6e5caa), so one task bead covers both.
+
 ## Dependencies
 
 - **Blocks:** [dev-35.1.10](dev-35.1.10.md) ◐ · ⧖ 2026-12-28
