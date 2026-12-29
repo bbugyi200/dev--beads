@@ -32,7 +32,9 @@ bob_resume: In bob-cli, add one dispatch-only option to `bob agents update` that
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-3m.1.2--1][1] | Check current bead status and any updated instructions before closing | 1 |
+| read-by | [agent:dev-3m.1.4][2] | Sibling phase results | 2 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-3m.1.2.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3m.1.4/README.md
 
 <!-- sase:referenced-by:end -->

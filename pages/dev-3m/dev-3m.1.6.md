@@ -13,7 +13,7 @@ coder_bind: In sase, resolve `#coder:<plan>` to the plan's project, planner sess
 
 ## Dependencies
 
-- **Depends on:** [dev-3m.1.5](dev-3m.1.5.md) ◐ · ⧖ 2026-12-29
+- **Depends on:** [dev-3m.1.5](dev-3m.1.5.md) ✓ · ⧖ 2026-12-29
 - **Blocks:** [dev-3m.1.7](dev-3m.1.7.md) ◐ · ⧖ 2026-12-29
 
 ## Agents

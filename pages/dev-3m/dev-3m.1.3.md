@@ -17,7 +17,7 @@ rule: In sase-core, add a pure function and its Python binding that turn a bead'
 
 ## Dependencies
 
-- **Blocks:** [dev-3m.1.5](dev-3m.1.5.md) ◐ · ⧖ 2026-12-29
+- **Blocks:** [dev-3m.1.5](dev-3m.1.5.md) ✓ · ⧖ 2026-12-29
 
 ## Agents
 
@@ -32,7 +32,9 @@ rule: In sase-core, add a pure function and its Python binding that turn a bead'
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-3m.1.3--1][1] | Verify phase scope, decisions, and current state before closing dev-3m.1.3 | 1 |
+| read-by | [agent:dev-3m.1.4][2] | Sibling phase results | 2 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-3m.1.3.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3m.1.4/README.md
 
 <!-- sase:referenced-by:end -->
