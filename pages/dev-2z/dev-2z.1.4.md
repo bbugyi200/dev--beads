@@ -36,7 +36,9 @@ rows: turn a linked report into one confirmed Linked Tasks row, leave out report
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-2z.1.4][1] | Cross-check implementation and verification against the phase and final decisions | 2 |
+| read-by | [agent:dev-2z.1.5][2] | Predecessor phase notes needed for the words phase | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-2z.1.4/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-2z.1.5/README.md
 
 <!-- sase:referenced-by:end -->
