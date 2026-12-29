@@ -22,7 +22,7 @@ bob-plugins (base aa9f398f): new obsidian-agent-run-log-e2e.cjs passes 7/7 with 
 
 ## Dependencies
 
-- **Blocks:** [dev-35.1.11](dev-35.1.11.md) ◐ · ⧖ 2026-12-28
+- **Blocks:** [dev-35.1.11](dev-35.1.11.md) ✓ · ⧖ 2026-12-28
 - **Depends on:** [dev-35.1.6](dev-35.1.6.md) ✓ · ⧖ 2026-12-28
 - **Depends on:** [dev-35.1.8](dev-35.1.8.md) ✓ · ⧖ 2026-12-28
 

@@ -91,7 +91,7 @@ flowchart TD
     n1["dev-35.1: Run several agents on one Obsidian task, one after another [in_progress]"]
     n2["dev-35.1.1: Bob knows the Agent Log [closed]"]
     n3["dev-35.1.10: Docs and memory [closed]"]
-    n4["dev-35.1.11: Turn it on [in_progress]"]
+    n4["dev-35.1.11: Turn it on [closed]"]
     n5["dev-35.1.2: Agent notes keep the recipe and the log stamps [closed]"]
     n6["dev-35.1.3: bob agents drop --log [closed]"]
     n7["dev-35.1.4: Bob reports logged runs [closed]"]

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [dev-35.1](dev-35.1.md) / dev-35.1.11
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.dev-35.plan](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-35.plan.md) · **Assignee:** `dev-35.1.11` · **Size:** small
-**Created:** 2026-12-28 14:22:46 EST
+**Created:** 2026-12-28 14:22:46 EST · **Closed:** 2026-12-29 07:37:30 EST
 **Plan:** [202612/obsidian\_agent\_log.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/obsidian_agent_log.md)
 
 ## Description
@@ -31,6 +31,8 @@ Set agents.run_log: true in chezmoi home/dot_config/bob/config.yml (rebased onto
 
 [2026-12-29T12:16:42Z · dev-35.1.11--1] PROPOSED FOLLOW-UP: Redirect </dev/null in chezmoi doctl_login_test.sh when USE_INPUT=0 — tests/bash/doctl_login_test.sh assumes stdin is non-TTY when USE_INPUT=0, causing just test-bash / just check to block forever on an interactive prompt when run from a terminal or PTY without </dev/null.
 
+[2026-12-29T12:37:30Z · dev-35.1.11--2] Applied chezmoi dotfiles commit 6e018c8a (agents.run_log: true in ~/.config/bob/config.yml) via chezmoi update -a --force across athena, apollo, and mac (monitor c0tc4sgcs7d5, exit 0). Confirmed line 104 run_log: true and post-apply sase bob doctor passed with 0 errors on all three machines (1 standing dispatch.start_times warning each; dispatch.logged_runs ok).
+
 ## Dependencies
 
 - **Depends on:** [dev-35.1.10](dev-35.1.10.md) ✓ · ⧖ 2026-12-28
@@ -47,3 +49,15 @@ Set agents.run_log: true in chezmoi home/dot_config/bob/config.yml (rebased onto
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | chezmoi | [`chezmoi@6e018c8`](https://github.com/bbugyi200/dotfiles/commit/6e018c8ab45859ab489fb4f9c374c88acae1fcfd) | feat(bob): enable agents.run\_log across dispatch machines | [dev-35.1.11](dev-35.1.11.md) | 2026-12-29 07:19:16 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-35.1.11--1][1] | Need phase scope, decisions, and recorded readiness notes after question gate answer | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-35.1.11.md
+
+<!-- sase:referenced-by:end -->
