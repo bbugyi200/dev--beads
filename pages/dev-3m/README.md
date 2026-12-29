@@ -71,7 +71,7 @@ flowchart TD
     n1["dev-3m.1: Let a new agent finish a failed Bob task [in_progress]"]
     n2["dev-3m.1.1: Judge the card by the agent that returned the work [closed]"]
     n3["dev-3m.1.2: Add a resume option to bob agents update [in_progress]"]
-    n4["dev-3m.1.3: Put the takeover rule in sase-core [in_progress]"]
+    n4["dev-3m.1.3: Put the takeover rule in sase-core [closed]"]
     n5["dev-3m.1.4: Return the card to Running when a new agent takes over [in_progress]"]
     n6["dev-3m.1.5: Take over a dead agent's bead at launch [in_progress]"]
     n7["dev-3m.1.6: Tie a typed coder launch to its plan's bead [in_progress]"]
@@ -100,7 +100,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-3m.1.1](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-3m.1.1.md) | [dev-3m.1.1](dev-3m.1.1.md) | 0 |
-| [bbugyi200.athena.dev-3m.1.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3m.1.2/README.md) | [dev-3m.1.2](dev-3m.1.2.md) | 0 |
+| [bbugyi200.athena.dev-3m.1.2](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-3m.1.2.md) | [dev-3m.1.2](dev-3m.1.2.md) | 0 |
 | [bbugyi200.athena.dev-3m.1.3](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-3m.1.3.md) | [dev-3m.1.3](dev-3m.1.3.md) | 0 |
 | [bbugyi200.athena.dev-3m.1.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3m.1.4/README.md) | [dev-3m.1.4](dev-3m.1.4.md) | 0 |
 | [bbugyi200.athena.dev-3m.1.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3m.1.5/README.md) | [dev-3m.1.5](dev-3m.1.5.md) | 0 |

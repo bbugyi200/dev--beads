@@ -2,14 +2,18 @@
 
 [Bead Pages](../README.md) / [dev-3m.1](dev-3m.1.md) / dev-3m.1.3
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.dev-3m.plan](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-3m.plan.md) · **Assignee:** `dev-3m.1.3` · **Size:** small
-**Created:** 2026-12-29 10:25:31 EST
+**Created:** 2026-12-29 10:25:31 EST · **Closed:** 2026-12-29 12:38:41 EST
 **Plan:** [202612/bob\_failed\_run\_takeover.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/bob_failed_run_takeover.md)
 
 ## Description
 
 rule: In sase-core, add a pure function and its Python binding that turn a bead's status and stranded-work verdict into take over, ordinary claim, or a refusal with a reason code. No sase change here. See "Phase rule" in the epic plan.
+
+## Notes
+
+[2026-12-29T17:38:41Z · dev-3m.1.3--1] Implemented pure seven-step bead takeover rule in crates/sase_core/src/bead_takeover/ (24 unit tests) and bead_takeover_evaluate PyO3 binding in crates/sase_core_py/src/stranded_work/ (3 tests); verified full sase-core check gate (just check, ToolRun 8542b852be92607fb4aa94eca451f27f, monitor 5v9s9dkw7w82) passed with exit 0 and no --epic-symbol entries.
 
 ## Dependencies
 

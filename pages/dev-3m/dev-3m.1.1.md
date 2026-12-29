@@ -24,3 +24,15 @@ credit: In sase-bob, read who recorded a bead's return and in which run, and jud
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-3m.1.1](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-3m.1.1.md) | [dev-3m.1.1](dev-3m.1.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-3m.1.1--1][1] | Verify bead state, notes, and epic decisions before closing | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-3m.1.1.md
+
+<!-- sase:referenced-by:end -->
