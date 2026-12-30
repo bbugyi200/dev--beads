@@ -19,7 +19,7 @@ lineage: make both redo checks in sase-bob look only at links to other beads.
 
 ## Dependencies
 
-- **Blocks:** [dev-48.1.6](dev-48.1.6.md) ◐ · ⧖ 2026-12-30
+- **Blocks:** [dev-48.1.6](dev-48.1.6.md) ✓ · ⧖ 2026-12-30
 
 ## Agents
 

@@ -22,10 +22,22 @@ beads: the RESEARCH section in text and JSON, a checked bead-to-research link, a
 ## Dependencies
 
 - **Depends on:** [dev-48.1.3](dev-48.1.3.md) ✓ · ⧖ 2026-12-30
-- **Blocks:** [dev-48.1.6](dev-48.1.6.md) ◐ · ⧖ 2026-12-30
+- **Blocks:** [dev-48.1.6](dev-48.1.6.md) ✓ · ⧖ 2026-12-30
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-48.1.5](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-48.1.5/README.md) | [dev-48.1.5](dev-48.1.5.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-48.1.5][1] | Check the new RESEARCH section on a phase | 3 |
+
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-48.1.5/README.md
+
+<!-- sase:referenced-by:end -->

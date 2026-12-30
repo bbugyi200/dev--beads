@@ -15,7 +15,7 @@
 | implemented-by | [plan:202612/research_reasons.md][1] | approved plan for this task |
 | related | [bead:dev-44][2] | dev-48 — starts after → dev-44 · Best begun once the other task ends; a reminder, not a blocker. |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bugyi-life/dev--plans/blob/main/202612/research_reasons.md
 [2]: https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-44/README.md
@@ -86,7 +86,7 @@ flowchart TD
     n4["dev-48.1.3: Read, link and check a plan's research (sase) [closed]"]
     n5["dev-48.1.4: Show the reason at approval and remind planners (sase) [closed]"]
     n6["dev-48.1.5: Add a RESEARCH section to every bead (sase) [closed]"]
-    n7["dev-48.1.6: Give swarm and Bob agents the exact lines (sase-research-artifacts, sase-bob) [in_progress]"]
+    n7["dev-48.1.6: Give swarm and Bob agents the exact lines (sase-research-artifacts, sase-bob) [closed]"]
     n8["dev-48.1.7: Prove the whole path with real SASE (sase-bob) [in_progress]"]
     n0 --> n1
     n1 --> n2
@@ -115,7 +115,7 @@ flowchart TD
 | [bbugyi200.athena.dev-48.1.3](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-48.1.3/README.md) | [dev-48.1.3](dev-48.1.3.md) | 0 |
 | [bbugyi200.athena.dev-48.1.4](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-48.1.4/README.md) | [dev-48.1.4](dev-48.1.4.md) | 0 |
 | [bbugyi200.athena.dev-48.1.5](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-48.1.5/README.md) | [dev-48.1.5](dev-48.1.5.md) | 0 |
-| [bbugyi200.athena.dev-48.1.6](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-48.1.6/README.md) | [dev-48.1.6](dev-48.1.6.md) | 0 |
+| [bbugyi200.athena.dev-48.1.6](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-48.1.6.md) | [dev-48.1.6](dev-48.1.6.md) | 0 |
 | [bbugyi200.athena.dev-48.1.7](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-48.1.7/README.md) | [dev-48.1.7](dev-48.1.7.md) | 0 |
 | [bbugyi200.athena.dev-48.1.land](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-48.1.land/README.md) | [dev-48.1](dev-48.1.md) | 0 |
 
@@ -125,14 +125,16 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:dev-48.cld][1] | Task under research | 1 |
-| read-by | [agent:dev-48.final][2] | Lead research: read the task bead | 1 |
-| read-by | [agent:dev-48.gem][3] | Read task brief and metadata for dev-48 | 1 |
-| read-by | [agent:dev-48.grk][4] | Read bob task and instructions for research-link design | 1 |
+| read-by | [agent:dev-48.1.5][1] | Check the new RESEARCH section on a task | 1 |
+| read-by | [agent:dev-48.cld][2] | Task under research | 1 |
+| read-by | [agent:dev-48.final][3] | Lead research: read the task bead | 1 |
+| read-by | [agent:dev-48.gem][4] | Read task brief and metadata for dev-48 | 1 |
+| read-by | [agent:dev-48.grk][5] | Read bob task and instructions for research-link design | 1 |
 
-[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-48.cld/README.md
-[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-48.final/README.md
-[3]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-48.gem/README.md
-[4]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-48.grk/README.md
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-48.1.5/README.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-48.cld/README.md
+[3]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-48.final/README.md
+[4]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-48.gem/README.md
+[5]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-48.grk/README.md
 
 <!-- sase:referenced-by:end -->
