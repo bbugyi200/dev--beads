@@ -14,3 +14,9 @@ field: add optional research entries with a ref and a reason to tales and epics 
 ## Dependencies
 
 - **Blocks:** [dev-48.1.3](dev-48.1.3.md) ◐ · ⧖ 2026-12-30
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-48.1.2](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-48.1.2/README.md) | [dev-48.1.2](dev-48.1.2.md) | 0 |

@@ -15,3 +15,9 @@ proof: end-to-end tests from an approved plan to the bead, a second checkout, a 
 
 - **Depends on:** [dev-48.1.4](dev-48.1.4.md) ◐ · ⧖ 2026-12-30
 - **Depends on:** [dev-48.1.6](dev-48.1.6.md) ◐ · ⧖ 2026-12-30
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-48.1.7](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-48.1.7/README.md) | [dev-48.1.7](dev-48.1.7.md) | 0 |

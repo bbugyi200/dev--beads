@@ -17,3 +17,9 @@ plans: one shared parser, the reason on the derived link, and checks for missing
 - **Blocks:** [dev-48.1.4](dev-48.1.4.md) ◐ · ⧖ 2026-12-30
 - **Blocks:** [dev-48.1.5](dev-48.1.5.md) ◐ · ⧖ 2026-12-30
 - **Blocks:** [dev-48.1.6](dev-48.1.6.md) ◐ · ⧖ 2026-12-30
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-48.1.3](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-48.1.3/README.md) | [dev-48.1.3](dev-48.1.3.md) | 0 |

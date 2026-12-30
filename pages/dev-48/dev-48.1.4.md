@@ -15,3 +15,9 @@ review: reasons on the approval screen and TUI panes, the validate reminder, and
 
 - **Depends on:** [dev-48.1.3](dev-48.1.3.md) ◐ · ⧖ 2026-12-30
 - **Blocks:** [dev-48.1.7](dev-48.1.7.md) ◐ · ⧖ 2026-12-30
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-48.1.4](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-48.1.4/README.md) | [dev-48.1.4](dev-48.1.4.md) | 0 |

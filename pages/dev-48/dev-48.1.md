@@ -7,6 +7,24 @@
 **Created:** 2026-12-30 09:00:00 EST
 **Plan:** [202612/research\_reasons.md](https://github.com/bugyi-life/dev--plans/blob/main/202612/research_reasons.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/research_reasons.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bugyi-life/dev--plans/blob/main/202612/research_reasons.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 A plan names the reports that shaped it and what it took from each, and anyone who opens the bead or the approval screen sees those reasons without hunting for them.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-48.1.land](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-48.1.land/README.md) | [dev-48.1](dev-48.1.md) | 0 |
