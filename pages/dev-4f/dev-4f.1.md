@@ -7,6 +7,24 @@
 **Created:** 2026-12-30 16:19:53 EST
 **Plan:** [202612/swarm\_blocks.md](https://github.com/bugyi-life/dev--plans/blob/main/202612/swarm_blocks.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/swarm_blocks.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bugyi-life/dev--plans/blob/main/202612/swarm_blocks.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 A Bob task's sase block can start several agents, the preview shows who runs and who finishes, and exactly one agent returns the task.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-4f.1.land](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.land/README.md) | [dev-4f.1](dev-4f.1.md) | 0 |

@@ -11,7 +11,19 @@
 
 guard: refuse undeclared macro swarms, script guards and processes in a block, and give every saved diff its own file.
 
+## Notes
+
+[2026-12-30T21:59:59Z · dev-4f.1.1] PROPOSED FOLLOW-UP: Fix has_typed_launch_directive false positives on bare %if/%proc prose — sase/src/sase/macro/_directive_scan.py:has_typed_launch_directive returns True for bare prose like "%if is plain text" or "Fix %proc timeout handling", disagreeing with _directive_collect_code.py and docs/reference/macros/directive-syntax.md (which treat %if/%proc without (, :, or + as literal prose)
+
+[2026-12-30T22:14:18Z · dev-4f.1.1] PROPOSED FOLLOW-UP: Override GIT_EDITOR=true alongside -c core.editor=true in git rebase --continue — under Antigravity CLI (GIT_EDITOR=false in env), git -c core.editor=true rebase --continue fails because $GIT_EDITOR takes precedence over core.editor, breaking 17 rebase/bead-sync tests in sase (e.g. test_create_commit_resolves_artifact_link_add_add_rebase_conflict, test_epic_launch_collision_chain, test_bead_cancel_e2e, test_bead_change_e2e) that all pass when GIT_EDITOR is unset
+
 ## Dependencies
 
 - **Blocks:** [dev-4f.1.3](dev-4f.1.3.md) ◐ · ⧖ 2026-12-30
 - **Blocks:** [dev-4f.1.6](dev-4f.1.6.md) ◐ · ⧖ 2026-12-30
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-4f.1.1](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.1/README.md) | [dev-4f.1.1](dev-4f.1.1.md) | 0 |

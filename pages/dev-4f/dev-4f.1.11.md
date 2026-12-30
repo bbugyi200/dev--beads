@@ -17,3 +17,9 @@ launch: the bob_sase.swarms settings, delivery text for members and the owner, e
 - **Blocks:** [dev-4f.1.12](dev-4f.1.12.md) ◐ · ⧖ 2026-12-30
 - **Depends on:** [dev-4f.1.5](dev-4f.1.5.md) ◐ · ⧖ 2026-12-30
 - **Depends on:** [dev-4f.1.9](dev-4f.1.9.md) ◐ · ⧖ 2026-12-30
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-4f.1.11](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.11/README.md) | [dev-4f.1.11](dev-4f.1.11.md) | 0 |

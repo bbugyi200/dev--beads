@@ -15,3 +15,9 @@ track: one agent note per swarm with progress, questions from any member, a name
 
 - **Depends on:** [dev-4f.1.11](dev-4f.1.11.md) ◐ · ⧖ 2026-12-30
 - **Blocks:** [dev-4f.1.13](dev-4f.1.13.md) ◐ · ⧖ 2026-12-30
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-4f.1.12](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.12/README.md) | [dev-4f.1.12](dev-4f.1.12.md) | 0 |

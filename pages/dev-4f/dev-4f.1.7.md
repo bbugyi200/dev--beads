@@ -15,3 +15,9 @@ results: add wait.results with each agent's outcome, reply, artifacts, commits, 
 
 - **Blocks:** [dev-4f.1.10](dev-4f.1.10.md) ◐ · ⧖ 2026-12-30
 - **Depends on:** [dev-4f.1.6](dev-4f.1.6.md) ◐ · ⧖ 2026-12-30
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-4f.1.7](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.7/README.md) | [dev-4f.1.7](dev-4f.1.7.md) | 0 |
