@@ -2,9 +2,25 @@
 
 [Bead Pages](../README.md) / dev-4c
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-4c` · **Size:** large
 **Created:** 2026-12-30 13:55:50 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/macrec_slow_start_uploads.md][1] | approved plan for this task |
+| related | [bead:dev-4d][2] | Discovered while measuring macrec slow-start timing in dev-4c |
+| related | [bead:dev-4e][3] | Discovered while measuring macrec slow-start timing in dev-4c |
+
+[1]: https://github.com/bugyi-life/dev--plans/blob/main/202612/macrec_slow_start_uploads.md
+[2]: https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-4d/README.md
+[3]: https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-4e/README.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -35,5 +51,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["dev-4c: Video uploads have been failing sometimes using the `&lt;ctrl+shift+option+v&gt;` keymap (configured in my chezmoi repo I believe)! [open]"]
+    n0["dev-4c: Video uploads have been failing sometimes using the `&lt;ctrl+shift+option+v&gt;` keymap (configured in my chezmoi repo I believe)! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-4c](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-4c.md) | [dev-4c](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| chezmoi | [`chezmoi@223f0ef`](https://github.com/bbugyi200/dotfiles/commit/223f0efe0b7a719bc8648134978b561064aa0362) | fix(macrec): ship playable slow-start clips and report unsaved failure reasons | [dev-4c](README.md) | 2026-12-30 14:32:08 EST |
