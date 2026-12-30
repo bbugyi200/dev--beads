@@ -22,7 +22,7 @@ coder_bind: In sase, resolve `#coder:<plan>` to the plan's project, planner sess
 ## Dependencies
 
 - **Depends on:** [dev-3m.1.5](dev-3m.1.5.md) ✓ · ⧖ 2026-12-29
-- **Blocks:** [dev-3m.1.7](dev-3m.1.7.md) ◐ · ⧖ 2026-12-29
+- **Blocks:** [dev-3m.1.7](dev-3m.1.7.md) ✓ · ⧖ 2026-12-29
 
 ## Agents
 
@@ -37,7 +37,9 @@ coder_bind: In sase, resolve `#coder:<plan>` to the plan's project, planner sess
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-3m.1.5][1] | Sibling phase results and interfaces for the takeover phase | 1 |
+| read-by | [agent:dev-3m.1.6][2] | Confirm nothing changed on the bead before closing it | 2 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3m.1.5/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3m.1.6/README.md
 
 <!-- sase:referenced-by:end -->

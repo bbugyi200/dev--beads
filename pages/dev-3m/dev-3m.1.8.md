@@ -13,7 +13,7 @@ proof: In sase-bob's end-to-end suite, replay the failed-run rescue and its refu
 
 ## Dependencies
 
-- **Depends on:** [dev-3m.1.7](dev-3m.1.7.md) ◐ · ⧖ 2026-12-29
+- **Depends on:** [dev-3m.1.7](dev-3m.1.7.md) ✓ · ⧖ 2026-12-29
 
 ## Agents
 

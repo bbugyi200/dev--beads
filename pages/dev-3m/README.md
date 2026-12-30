@@ -75,7 +75,7 @@ flowchart TD
     n5["dev-3m.1.4: Return the card to Running when a new agent takes over [closed]"]
     n6["dev-3m.1.5: Take over a dead agent's bead at launch [closed]"]
     n7["dev-3m.1.6: Tie a typed coder launch to its plan's bead [closed]"]
-    n8["dev-3m.1.7: Let a running agent claim by bead ID or plan [in_progress]"]
+    n8["dev-3m.1.7: Let a running agent claim by bead ID or plan [closed]"]
     n9["dev-3m.1.8: Prove the rescue with real bob and SASE [in_progress]"]
     n0 --> n1
     n1 --> n2
