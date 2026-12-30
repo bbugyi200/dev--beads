@@ -18,7 +18,7 @@ setup: In sase-bob, let `just install-venv` install a prebuilt sase-core wheel n
 ## Dependencies
 
 - **Blocks:** [dev-43.1.3](dev-43.1.3.md) ◐ · ⧖ 2026-12-29
-- **Blocks:** [dev-43.1.6](dev-43.1.6.md) ◐ · ⧖ 2026-12-29
+- **Blocks:** [dev-43.1.6](dev-43.1.6.md) ✓ · ⧖ 2026-12-29
 
 ## Agents
 

@@ -63,7 +63,7 @@ flowchart TD
     n4["dev-43.1.3: Read the owner in sase-bob instead of probing for it [in_progress]"]
     n5["dev-43.1.4: Say which agents bob task relate starts [closed]"]
     n6["dev-43.1.5: Show the started agents in Obsidian's relate notice [closed]"]
-    n7["dev-43.1.6: Link the public research and the Bob docs both ways [in_progress]"]
+    n7["dev-43.1.6: Link the public research and the Bob docs both ways [closed]"]
     n0 --> n1
     n1 --> n2
     n1 --> n3
@@ -88,5 +88,11 @@ flowchart TD
 | [bbugyi200.athena.dev-43.1.3](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-43.1.3.md) | [dev-43.1.3](dev-43.1.3.md) | 0 |
 | [bbugyi200.athena.dev-43.1.4](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-43.1.4.md) | [dev-43.1.4](dev-43.1.4.md) | 0 |
 | [bbugyi200.athena.dev-43.1.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-43.1.5/README.md) | [dev-43.1.5](dev-43.1.5.md) | 0 |
-| [bbugyi200.athena.dev-43.1.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-43.1.6/README.md) | [dev-43.1.6](dev-43.1.6.md) | 0 |
+| [bbugyi200.athena.dev-43.1.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-43.1.6/README.md) | [dev-43.1.6](dev-43.1.6.md) | 1 |
 | [bbugyi200.athena.dev-43.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-43.1.land/README.md) | [dev-43.1](dev-43.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| dev | [`1afc4e7`](https://github.com/bbugyi200/dev/commit/1afc4e72961ec430667ced566b539e374017aabc) | docs(readme): add bob-plugins and the agent loop design to public research | [dev-43.1.6](dev-43.1.6.md) | 2026-12-30 03:56:15 EST |

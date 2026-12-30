@@ -32,7 +32,9 @@ starts_cli: In bob-cli, add `agent_starts[]` to the JSON of `bob task relate` an
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-43.1.4--1][1] | Verify phase scope, decisions, and current state before closing | 1 |
+| read-by | [agent:dev-43.1.5][2] | Check upstream starts_cli delivery and contract notes for starts_notice | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-43.1.4.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-43.1.5/README.md
 
 <!-- sase:referenced-by:end -->
