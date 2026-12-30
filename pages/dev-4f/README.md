@@ -98,7 +98,7 @@ Before you recommend or plan anything that touches a linked task, check for its 
 flowchart TD
     n0["dev-4f: Swarms in SASE Blocks [in_progress]"]
     n1["dev-4f.1: Run any SASE swarm from a Bob task, with one agent that returns it [in_progress]"]
-    n2["dev-4f.1.1: Refuse blocks that run as the wrong thing (sase-core, sase) [in_progress]"]
+    n2["dev-4f.1.1: Refuse blocks that run as the wrong thing (sase-core, sase) [closed]"]
     n3["dev-4f.1.10: Add the land agent and its macro (sase) [in_progress]"]
     n4["dev-4f.1.11: Launch swarms from Bob tasks, switched off (sase-bob) [in_progress]"]
     n5["dev-4f.1.12: Follow a swarm on one card (sase, sase-bob) [in_progress]"]

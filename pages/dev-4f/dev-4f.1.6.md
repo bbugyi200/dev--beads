@@ -13,7 +13,7 @@ save: record one saved diff per code repository, keep committing to sidecars, an
 
 ## Dependencies
 
-- **Depends on:** [dev-4f.1.1](dev-4f.1.1.md) ◐ · ⧖ 2026-12-30
+- **Depends on:** [dev-4f.1.1](dev-4f.1.1.md) ✓ · ⧖ 2026-12-30
 - **Blocks:** [dev-4f.1.7](dev-4f.1.7.md) ◐ · ⧖ 2026-12-30
 
 ## Agents

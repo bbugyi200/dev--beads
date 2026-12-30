@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [dev-4f.1](dev-4f.1.md) / dev-4f.1.1
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.dev-4f.plan](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-4f.plan.md) · **Assignee:** `dev-4f.1.1` · **Size:** small
-**Created:** 2026-12-30 16:19:54 EST
+**Created:** 2026-12-30 16:19:54 EST · **Closed:** 2026-12-30 18:14:21 EST
 **Plan:** [202612/swarm\_blocks.md](https://github.com/bugyi-life/dev--plans/blob/main/202612/swarm_blocks.md)
 
 ## Description
@@ -17,6 +17,8 @@ guard: refuse undeclared macro swarms, script guards and processes in a block, a
 
 [2026-12-30T22:14:18Z · dev-4f.1.1] PROPOSED FOLLOW-UP: Override GIT_EDITOR=true alongside -c core.editor=true in git rebase --continue — under Antigravity CLI (GIT_EDITOR=false in env), git -c core.editor=true rebase --continue fails because $GIT_EDITOR takes precedence over core.editor, breaking 17 rebase/bead-sync tests in sase (e.g. test_create_commit_resolves_artifact_link_add_add_rebase_conflict, test_epic_launch_collision_chain, test_bead_cancel_e2e, test_bead_change_e2e) that all pass when GIT_EDITOR is unset
 
+[2026-12-30T23:14:21Z · dev-4f.1.1] Implemented phase guard across sase-core and sase: sase-core analyze_sase_block now reports missing_task_dispatch from macro_bodies (replacing the un-authorable swarm tag) plus unsupported_if_directive and unsupported_proc_directive (direct and via macro bodies) while keeping static %if(should_run=...) and bare prose legal; sase enforces the same refusals in compile_sase_block_task_prompt, verify_rendered_block, validate_and_probe_directives, and declared-swarm validation, keeps #research_swarm unchanged, updates Reference docs, and makes save_diff create files exclusively with a random suffix on same-second collision. Verified with sase tool run check passing in both repos (sase-core run 86e50a2a1fce0f1cbd7401b54e1ab12c, sase run 85d3ec0f5ccbc5e6d97ce8ee7a7239fa).
+
 ## Dependencies
 
 - **Blocks:** [dev-4f.1.3](dev-4f.1.3.md) ◐ · ⧖ 2026-12-30
@@ -27,3 +29,15 @@ guard: refuse undeclared macro swarms, script guards and processes in a block, a
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-4f.1.1](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.1/README.md) | [dev-4f.1.1](dev-4f.1.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-4f.1.2][1] | Check if sibling phase hit the same clean-base bead rebase test failure | 1 |
+
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.2/README.md
+
+<!-- sase:referenced-by:end -->
