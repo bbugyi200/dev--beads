@@ -26,3 +26,15 @@ proof: Add one end-to-end test in sase-bob that approves a plan and reads it fro
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-44.1.4](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-44.1.4.md) | [dev-44.1.4](dev-44.1.4.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-44.1.4--2][1] | Verify prior dev-44.1.4 details and notes before closing | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-44.1.4.md
+
+<!-- sase:referenced-by:end -->
