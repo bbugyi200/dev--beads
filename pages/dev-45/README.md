@@ -2,9 +2,21 @@
 
 [Bead Pages](../README.md) / dev-45
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-45` · **Size:** large
 **Created:** 2026-12-29 23:18:09 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/sase_recipe_line.md][1] | approved plan for this task |
+
+[1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/sase_recipe_line.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -46,5 +58,11 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["dev-45: The `%sase` directive and everything that comes after it (the sase recipe) should be on an indented line beneath the first capture line. 💡 &lt;https://keep.google… [open]"]
+    n0["dev-45: The `%sase` directive and everything that comes after it (the sase recipe) should be on an indented line beneath the first capture line. 💡 &lt;https://keep.google… [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-45](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-45.md) | [dev-45](README.md) | 0 |
