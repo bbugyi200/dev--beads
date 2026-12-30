@@ -69,7 +69,7 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 flowchart TD
     n0["dev-44: Start automatically linking approved plans to bob task beads so other agents know about them when they look at those beads! [in_progress]"]
     n1["dev-44.1: Show a Bob task's approved plans on its bead [in_progress]"]
-    n2["dev-44.1.1: Link an approved plan to its task bead right after approval (sase) [in_progress]"]
+    n2["dev-44.1.1: Link an approved plan to its task bead right after approval (sase) [closed]"]
     n3["dev-44.1.2: Add an Approved Plans section to bead reads (sase) [closed]"]
     n4["dev-44.1.3: Name approved plans in Linked Tasks rows (sase-bob) [in_progress]"]
     n5["dev-44.1.4: Prove the whole path with real SASE and existing beads [in_progress]"]

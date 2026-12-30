@@ -13,7 +13,7 @@ proof: Add one end-to-end test in sase-bob that approves a plan and reads it fro
 
 ## Dependencies
 
-- **Depends on:** [dev-44.1.1](dev-44.1.1.md) ◐ · ⧖ 2026-12-29
+- **Depends on:** [dev-44.1.1](dev-44.1.1.md) ✓ · ⧖ 2026-12-29
 - **Depends on:** [dev-44.1.2](dev-44.1.2.md) ✓ · ⧖ 2026-12-29
 - **Depends on:** [dev-44.1.3](dev-44.1.3.md) ◐ · ⧖ 2026-12-29
 

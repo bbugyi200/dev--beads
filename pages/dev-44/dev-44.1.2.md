@@ -28,3 +28,15 @@ show: In sase, give `sase bead read` and `sase bead show` an APPROVED PLANS sect
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-44.1.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-44.1.2/README.md) | [dev-44.1.2](dev-44.1.2.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-44.1.2][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-44.1.2/README.md
+
+<!-- sase:referenced-by:end -->
