@@ -14,3 +14,9 @@ starts_cli: In bob-cli, add `agent_starts[]` to the JSON of `bob task relate` an
 ## Dependencies
 
 - **Blocks:** [dev-43.1.5](dev-43.1.5.md) ◐ · ⧖ 2026-12-29
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-43.1.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-43.1.4/README.md) | [dev-43.1.4](dev-43.1.4.md) | 0 |

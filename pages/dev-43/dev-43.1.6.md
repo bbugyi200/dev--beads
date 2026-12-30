@@ -15,3 +15,9 @@ links: Index the plan review study under bob-plugins, link it and its docs page 
 
 - **Depends on:** [dev-43.1.1](dev-43.1.1.md) ◐ · ⧖ 2026-12-29
 - **Depends on:** [dev-43.1.5](dev-43.1.5.md) ◐ · ⧖ 2026-12-29
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-43.1.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-43.1.6/README.md) | [dev-43.1.6](dev-43.1.6.md) | 0 |

@@ -15,3 +15,9 @@ starts_notice: In bob-plugins, add "starts 1 agent" to the notice that follows a
 
 - **Depends on:** [dev-43.1.4](dev-43.1.4.md) ◐ · ⧖ 2026-12-29
 - **Blocks:** [dev-43.1.6](dev-43.1.6.md) ◐ · ⧖ 2026-12-29
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-43.1.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-43.1.5/README.md) | [dev-43.1.5](dev-43.1.5.md) | 0 |
