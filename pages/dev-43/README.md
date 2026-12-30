@@ -62,7 +62,7 @@ flowchart TD
     n3["dev-43.1.2: Name the owning machine in bob agents list and show [closed]"]
     n4["dev-43.1.3: Read the owner in sase-bob instead of probing for it [in_progress]"]
     n5["dev-43.1.4: Say which agents bob task relate starts [closed]"]
-    n6["dev-43.1.5: Show the started agents in Obsidian's relate notice [in_progress]"]
+    n6["dev-43.1.5: Show the started agents in Obsidian's relate notice [closed]"]
     n7["dev-43.1.6: Link the public research and the Bob docs both ways [in_progress]"]
     n0 --> n1
     n1 --> n2
