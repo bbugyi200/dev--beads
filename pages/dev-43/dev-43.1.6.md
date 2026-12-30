@@ -24,7 +24,14 @@ links: Index the plan review study under bob-plugins, link it and its docs page 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.dev-43.1.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-43.1.6/README.md) | [dev-43.1.6](dev-43.1.6.md) | 0 |
+| [bbugyi200.athena.dev-43.1.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-43.1.6/README.md) | [dev-43.1.6](dev-43.1.6.md) | 2 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| dev | [`1afc4e7`](https://github.com/bbugyi200/dev/commit/1afc4e72961ec430667ced566b539e374017aabc) | docs(readme): add bob-plugins and the agent loop design to public research | [dev-43.1.6](dev-43.1.6.md) | 2026-12-30 03:56:15 EST |
+| dev--research | [`dev--research@cd39199`](https://github.com/bbugyi200/dev--research/commit/cd3919952b174ae75afe85c972a106cd9e2c7f76) | docs(research): publish the sase-bob design study and index bob-plugins | [dev-43.1.6](dev-43.1.6.md) | 2026-12-30 03:56:59 EST |
 
 <!-- sase:referenced-by:start -->
 
