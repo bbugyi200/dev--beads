@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / dev-4h
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
-**Created:** 2026-12-30 15:45:15 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-4h` · **Size:** medium
+**Created:** 2026-12-30 15:45:15 EST · **Closed:** 2026-12-30 16:02:40 EST
 
 <!-- sase:links:start -->
 
@@ -14,9 +14,11 @@
 | --- | --- | --- |
 | related | [bead:dev-4f][1] | dev-4h — mentions → dev-4f |
 | related | [bead:dev-4g][2] | dev-4h — mentions → dev-4g |
+| related | [bead:dev-4i][3] | The question that found this bug |
 
 [1]: https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-4f/README.md
 [2]: https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-4g/README.md
+[3]: https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-4i/README.md
 
 <!-- sase:links:end -->
 
@@ -87,6 +89,8 @@ Before you recommend or plan anything that touches a linked task, check for its 
 
 [image-1.png](https://raw.githubusercontent.com/bugyi-life/dev--attachments/main/files/objects/sha256/e5/e5cd7ff5f53195e3476a9dd1f4f8f5d7790cfb0ff77254e00a964bee9febe2b7.png)
 
+[2026-12-30T21:02:40Z · dev-4h] Traced the launch record, service logs, bead history and push times, and reproduced the behavior in the sase-bob test harness. The answer is on the Bob task; the report is research:202612/bob_launch_lost_auto_approval.md; the bug is dev-4i.
+
 ## Attachments
 
 - 🌐 [image-1.png](https://raw.githubusercontent.com/bugyi-life/dev--attachments/main/files/objects/sha256/e5/e5cd7ff5f53195e3476a9dd1f4f8f5d7790cfb0ff77254e00a964bee9febe2b7.png) · image/png · 844×748 · 97.0527 KiB
@@ -96,5 +100,17 @@ Before you recommend or plan anything that touches a linked task, check for its 
 
 ```mermaid
 flowchart TD
-    n0["dev-4h: Why did “I’m getting ready to implement sase_bob. Wdyt about this? Is this a good idea? If not, how would you approach things differently? If so, are there any… [open]"]
+    n0["dev-4h: Why did “I’m getting ready to implement sase_bob. Wdyt about this? Is this a good idea? If not, how would you approach things differently? If so, are there any… [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-4h](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4h/README.md) | [dev-4h](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| dev--research | [`dev--research@e3af031`](https://github.com/bugyi-life/dev--research/commit/e3af031d089b91c01bc4e7c64561f7795c399417) | docs(research): explain why an approved Bob launch asked for approval | [dev-4h](README.md) | 2026-12-30 16:03:23 EST |
