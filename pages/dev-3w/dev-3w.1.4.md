@@ -27,3 +27,15 @@ pilot: transfer gtd's six repos, switch its clones on both servers, and pass or 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.dev-3w.1.4](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-3w.1.4.md) | [dev-3w.1.4](dev-3w.1.4.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-3w.1.9--1][1] | Check dev-3w disk note, pilot page publishing behavior, and links chezmoi workflow | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-3w.1.9.md
+
+<!-- sase:referenced-by:end -->

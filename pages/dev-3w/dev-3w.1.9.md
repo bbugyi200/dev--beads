@@ -32,3 +32,15 @@ verify: launch agents on all three machines, add the switched areas to the share
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | chezmoi | [`chezmoi@43599b9`](https://github.com/bbugyi200/dotfiles/commit/43599b99308ca9ab69022537a821d48c6202583a) | feat(sase): add six switched areas to shared projects config | [dev-3w.1.9](dev-3w.1.9.md) | 2026-12-30 07:42:04 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-3w.1.9--1][1] | Need phase scope, design file, and notes on resumed turn | 2 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-3w.1.9.md
+
+<!-- sase:referenced-by:end -->

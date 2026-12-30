@@ -36,3 +36,15 @@ Zero new push refusals and no rollback needed. The 73 prior refusals comprise 16
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.dev-3w.1.8](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-3w.1.8.md) | [dev-3w.1.8](dev-3w.1.8.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-3w.1.9--1][1] | Check chezmoi repo ref, links changes, and switch results from prior phases | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-3w.1.9.md
+
+<!-- sase:referenced-by:end -->

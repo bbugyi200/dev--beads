@@ -40,8 +40,10 @@ prepare: set the organization's default permission to none, record all 43 repos,
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-3w.1.3][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:dev-3w.1.7][2] | Check how prepare handled chezmoi edits and finalization | 1 |
+| read-by | [agent:dev-3w.1.9--1][3] | Check chezmoi repo ref, links changes, and switch results from prior phases | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.3/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.7/README.md
+[3]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-3w.1.9.md
 
 <!-- sase:referenced-by:end -->
