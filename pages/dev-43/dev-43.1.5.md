@@ -33,7 +33,9 @@ starts_notice: In bob-plugins, add "starts 1 agent" to the notice that follows a
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-43.1.5][1] | Check if bead state or notes changed before closing | 2 |
+| read-by | [agent:dev-43.1.6][2] | See what earlier phases landed | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-43.1.5/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-43.1.6/README.md
 
 <!-- sase:referenced-by:end -->

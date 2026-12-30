@@ -17,7 +17,7 @@ setup: In sase-bob, let `just install-venv` install a prebuilt sase-core wheel n
 
 ## Dependencies
 
-- **Blocks:** [dev-43.1.3](dev-43.1.3.md) ◐ · ⧖ 2026-12-29
+- **Blocks:** [dev-43.1.3](dev-43.1.3.md) ✓ · ⧖ 2026-12-29
 - **Blocks:** [dev-43.1.6](dev-43.1.6.md) ✓ · ⧖ 2026-12-29
 
 ## Agents
@@ -33,7 +33,9 @@ setup: In sase-bob, let `just install-venv` install a prebuilt sase-core wheel n
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-43.1.1--1][1] | Verify phase scope, DECISIONS, notes, and acceptance criteria before closing | 1 |
+| read-by | [agent:dev-43.1.6][2] | See what earlier phases landed | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-43.1.1.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-43.1.6/README.md
 
 <!-- sase:referenced-by:end -->

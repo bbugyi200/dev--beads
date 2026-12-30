@@ -17,7 +17,7 @@ owner_view: In bob-cli, add `owner` and `owned` to every agent note's JSON, and 
 
 ## Dependencies
 
-- **Blocks:** [dev-43.1.3](dev-43.1.3.md) ◐ · ⧖ 2026-12-29
+- **Blocks:** [dev-43.1.3](dev-43.1.3.md) ✓ · ⧖ 2026-12-29
 
 ## Agents
 
