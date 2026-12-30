@@ -58,7 +58,7 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 flowchart TD
     n0["dev-43: Implement all of the feature beads recommended by “What are, in your opinion, the most useful feature task beads that have been proposed by agents over the las… [in_progress]"]
     n1["dev-43.1: Build the four feature beads that dev-42 recommended [in_progress]"]
-    n2["dev-43.1.1: Set up sase-bob from a prebuilt core, with the research provider [in_progress]"]
+    n2["dev-43.1.1: Set up sase-bob from a prebuilt core, with the research provider [closed]"]
     n3["dev-43.1.2: Name the owning machine in bob agents list and show [closed]"]
     n4["dev-43.1.3: Read the owner in sase-bob instead of probing for it [in_progress]"]
     n5["dev-43.1.4: Say which agents bob task relate starts [in_progress]"]
@@ -83,10 +83,10 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-43](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-43.md) | [dev-43](README.md) | 0 |
-| [bbugyi200.athena.dev-43.1.1](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-43.1.1/README.md) | [dev-43.1.1](dev-43.1.1.md) | 0 |
+| [bbugyi200.athena.dev-43.1.1](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-43.1.1.md) | [dev-43.1.1](dev-43.1.1.md) | 0 |
 | [bbugyi200.athena.dev-43.1.2](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-43.1.2.md) | [dev-43.1.2](dev-43.1.2.md) | 0 |
 | [bbugyi200.athena.dev-43.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-43.1.3/README.md) | [dev-43.1.3](dev-43.1.3.md) | 0 |
-| [bbugyi200.athena.dev-43.1.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-43.1.4/README.md) | [dev-43.1.4](dev-43.1.4.md) | 0 |
+| [bbugyi200.athena.dev-43.1.4](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-43.1.4.md) | [dev-43.1.4](dev-43.1.4.md) | 0 |
 | [bbugyi200.athena.dev-43.1.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-43.1.5/README.md) | [dev-43.1.5](dev-43.1.5.md) | 0 |
 | [bbugyi200.athena.dev-43.1.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-43.1.6/README.md) | [dev-43.1.6](dev-43.1.6.md) | 0 |
 | [bbugyi200.athena.dev-43.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-43.1.land/README.md) | [dev-43.1](dev-43.1.md) | 0 |

@@ -13,7 +13,7 @@ owner_use: In sase-bob, decide whether a logged run is this machine's from the n
 
 ## Dependencies
 
-- **Depends on:** [dev-43.1.1](dev-43.1.1.md) ◐ · ⧖ 2026-12-29
+- **Depends on:** [dev-43.1.1](dev-43.1.1.md) ✓ · ⧖ 2026-12-29
 - **Depends on:** [dev-43.1.2](dev-43.1.2.md) ✓ · ⧖ 2026-12-29
 
 ## Agents

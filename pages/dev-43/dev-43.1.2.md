@@ -24,3 +24,15 @@ owner_view: In bob-cli, add `owner` and `owned` to every agent note's JSON, and 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-43.1.2](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-43.1.2.md) | [dev-43.1.2](dev-43.1.2.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-43.1.2--1][1] | Verify phase scope, decisions, and current status before closing | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-43.1.2.md
+
+<!-- sase:referenced-by:end -->
