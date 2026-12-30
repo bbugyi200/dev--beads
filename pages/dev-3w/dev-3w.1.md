@@ -43,13 +43,14 @@ FOLLOW-UPS: (1) launching by the new repo name creates a second project (file_sa
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.dev-3w.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-3w.1.land.md) | [dev-3w.1](dev-3w.1.md) | 1 |
+| [bbugyi200.apollo.dev-3w.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-3w.1.land.md) | [dev-3w.1](dev-3w.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | dev | [`a5a0349`](https://github.com/bbugyi200/dev/commit/a5a0349dc5cd0509f7796531f70ed92076852cf8) | fix(area-move): detect bare attachment stores in git\_config\_path | [dev-3w.1](dev-3w.1.md) | 2026-12-30 08:47:01 EST |
+| dev--plans | [`dev--plans@39bdce2`](https://github.com/bbugyi200/dev--plans/commit/39bdce27fb750312cd7a7e9702aa7fadd91933fa) | docs(plans): mark move\_area\_repos\_to\_bugyi\_life epic plan done | [dev-3w.1](dev-3w.1.md) | 2026-12-30 08:47:26 EST |
 
 <!-- sase:referenced-by:start -->
 

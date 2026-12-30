@@ -119,7 +119,7 @@ flowchart TD
 | [bbugyi200.apollo.dev-3w.1.7](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.7/README.md) | [dev-3w.1.7](dev-3w.1.7.md) | 2 |
 | [bbugyi200.apollo.dev-3w.1.8](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-3w.1.8.md) | [dev-3w.1.8](dev-3w.1.8.md) | 0 |
 | [bbugyi200.apollo.dev-3w.1.9](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-3w.1.9.md) | [dev-3w.1.9](dev-3w.1.9.md) | 1 |
-| [bbugyi200.apollo.dev-3w.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-3w.1.land.md) | [dev-3w.1](dev-3w.1.md) | 1 |
+| [bbugyi200.apollo.dev-3w.1.land](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-3w.1.land.md) | [dev-3w.1](dev-3w.1.md) | 2 |
 
 ## Commits
 
@@ -131,6 +131,7 @@ flowchart TD
 | chezmoi | [`chezmoi@0d865bb`](https://github.com/bbugyi200/dotfiles/commit/0d865bb17c88a55f905dc8f2706278defe48f2c0) | docs(links): update research links and alertctl clone URL to bugyi-life | [dev-3w.1.7](dev-3w.1.7.md) | 2026-12-29 16:08:47 EST |
 | chezmoi | [`chezmoi@43599b9`](https://github.com/bbugyi200/dotfiles/commit/43599b99308ca9ab69022537a821d48c6202583a) | feat(sase): add six switched areas to shared projects config | [dev-3w.1.9](dev-3w.1.9.md) | 2026-12-30 07:42:04 EST |
 | dev | [`a5a0349`](https://github.com/bbugyi200/dev/commit/a5a0349dc5cd0509f7796531f70ed92076852cf8) | fix(area-move): detect bare attachment stores in git\_config\_path | [dev-3w.1](dev-3w.1.md) | 2026-12-30 08:47:01 EST |
+| dev--plans | [`dev--plans@39bdce2`](https://github.com/bbugyi200/dev--plans/commit/39bdce27fb750312cd7a7e9702aa7fadd91933fa) | docs(plans): mark move\_area\_repos\_to\_bugyi\_life epic plan done | [dev-3w.1](dev-3w.1.md) | 2026-12-30 08:47:26 EST |
 
 <!-- sase:referenced-by:start -->
 
