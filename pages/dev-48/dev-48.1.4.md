@@ -20,7 +20,7 @@ review: reasons on the approval screen and TUI panes, the validate reminder, and
 ## Dependencies
 
 - **Depends on:** [dev-48.1.3](dev-48.1.3.md) ✓ · ⧖ 2026-12-30
-- **Blocks:** [dev-48.1.7](dev-48.1.7.md) ◐ · ⧖ 2026-12-30
+- **Blocks:** [dev-48.1.7](dev-48.1.7.md) ✓ · ⧖ 2026-12-30
 
 ## Agents
 

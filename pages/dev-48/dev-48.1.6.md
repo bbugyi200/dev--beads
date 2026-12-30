@@ -20,10 +20,22 @@ prompts: move the swarm planner to the research field, add the lead's bead link,
 - **Depends on:** [dev-48.1.1](dev-48.1.1.md) ✓ · ⧖ 2026-12-30
 - **Depends on:** [dev-48.1.3](dev-48.1.3.md) ✓ · ⧖ 2026-12-30
 - **Depends on:** [dev-48.1.5](dev-48.1.5.md) ✓ · ⧖ 2026-12-30
-- **Blocks:** [dev-48.1.7](dev-48.1.7.md) ◐ · ⧖ 2026-12-30
+- **Blocks:** [dev-48.1.7](dev-48.1.7.md) ✓ · ⧖ 2026-12-30
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-48.1.6](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-48.1.6.md) | [dev-48.1.6](dev-48.1.6.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-48.1.6--1][1] | Verify current phase bead state, scope, and notes before closing | 1 |
+
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-48.1.6.md
+
+<!-- sase:referenced-by:end -->

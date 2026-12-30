@@ -87,7 +87,7 @@ flowchart TD
     n5["dev-48.1.4: Show the reason at approval and remind planners (sase) [closed]"]
     n6["dev-48.1.5: Add a RESEARCH section to every bead (sase) [closed]"]
     n7["dev-48.1.6: Give swarm and Bob agents the exact lines (sase-research-artifacts, sase-bob) [closed]"]
-    n8["dev-48.1.7: Prove the whole path with real SASE (sase-bob) [in_progress]"]
+    n8["dev-48.1.7: Prove the whole path with real SASE (sase-bob) [closed]"]
     n0 --> n1
     n1 --> n2
     n1 --> n3
