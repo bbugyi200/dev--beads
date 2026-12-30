@@ -18,7 +18,7 @@ life: write and publish the README for bugyi-life/life, modeled on the vault's l
 ## Dependencies
 
 - **Depends on:** [dev-3w.1.5](dev-3w.1.5.md) ✓ · ⧖ 2026-12-29
-- **Blocks:** [dev-3w.1.9](dev-3w.1.9.md) ◐ · ⧖ 2026-12-29
+- **Blocks:** [dev-3w.1.9](dev-3w.1.9.md) ✓ · ⧖ 2026-12-29
 
 ## Agents
 
@@ -33,7 +33,9 @@ life: write and publish the README for bugyi-life/life, modeled on the vault's l
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-3w.1.6][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:dev-3w.1.7][2] | Check sibling life README phase status and notes | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.6/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.7/README.md
 
 <!-- sase:referenced-by:end -->

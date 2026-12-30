@@ -13,6 +13,7 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | related | [bead:dev-3b][1] | dev-3b — duplicate of → dev-3w · The same work written down twice; the other task is the one to keep. |
+| related | file:explicit:5bfbcee49790990a7b4ca1a4 | attached via sase artifact create --bead |
 
 _Plus 8 automatic references — see [Referenced By](#referenced-by)._
 
@@ -81,8 +82,8 @@ flowchart TD
     n6["dev-3w.1.5: Transfer the other 37 repos [closed]"]
     n7["dev-3w.1.6: Publish the life README [closed]"]
     n8["dev-3w.1.7: Update links to the new owner [closed]"]
-    n9["dev-3w.1.8: Switch local clones for six areas [in_progress]"]
-    n10["dev-3w.1.9: Prove every area works on every machine [in_progress]"]
+    n9["dev-3w.1.8: Switch local clones for six areas [closed]"]
+    n10["dev-3w.1.9: Prove every area works on every machine [closed]"]
     n0 --> n1
     n1 --> n2
     n1 --> n3
@@ -117,7 +118,7 @@ flowchart TD
 | [bbugyi200.apollo.dev-3w.1.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.6/README.md) | [dev-3w.1.6](dev-3w.1.6.md) | 0 |
 | [bbugyi200.apollo.dev-3w.1.7](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.7/README.md) | [dev-3w.1.7](dev-3w.1.7.md) | 2 |
 | [bbugyi200.apollo.dev-3w.1.8](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-3w.1.8.md) | [dev-3w.1.8](dev-3w.1.8.md) | 0 |
-| [bbugyi200.apollo.dev-3w.1.9](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.9/README.md) | [dev-3w.1.9](dev-3w.1.9.md) | 0 |
+| [bbugyi200.apollo.dev-3w.1.9](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-3w.1.9.md) | [dev-3w.1.9](dev-3w.1.9.md) | 1 |
 | [bbugyi200.apollo.dev-3w.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.land/README.md) | [dev-3w.1](dev-3w.1.md) | 0 |
 
 ## Commits
@@ -128,6 +129,7 @@ flowchart TD
 | chezmoi | [`chezmoi@be5a26a`](https://github.com/bbugyi200/dotfiles/commit/be5a26af869c97762b9f80772152726dceb23efb) | feat(sase): add bugyi-life to github\_orgs | [dev-3w.1.3](dev-3w.1.3.md) | 2026-12-29 14:09:34 EST |
 | dev | [`f96548e`](https://github.com/bbugyi200/dev/commit/f96548ee2065fd9dab0340e685c6321f022df57d) | docs(links): update README and public\_research\_links.md to bugyi-life | [dev-3w.1.7](dev-3w.1.7.md) | 2026-12-29 16:08:13 EST |
 | chezmoi | [`chezmoi@0d865bb`](https://github.com/bbugyi200/dotfiles/commit/0d865bb17c88a55f905dc8f2706278defe48f2c0) | docs(links): update research links and alertctl clone URL to bugyi-life | [dev-3w.1.7](dev-3w.1.7.md) | 2026-12-29 16:08:47 EST |
+| chezmoi | [`chezmoi@43599b9`](https://github.com/bbugyi200/dotfiles/commit/43599b99308ca9ab69022537a821d48c6202583a) | feat(sase): add six switched areas to shared projects config | [dev-3w.1.9](dev-3w.1.9.md) | 2026-12-30 07:42:04 EST |
 
 <!-- sase:referenced-by:start -->
 

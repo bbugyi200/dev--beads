@@ -18,7 +18,7 @@ links: replace old-owner links in the dev README, the dotfiles and the public re
 ## Dependencies
 
 - **Depends on:** [dev-3w.1.5](dev-3w.1.5.md) ✓ · ⧖ 2026-12-29
-- **Blocks:** [dev-3w.1.9](dev-3w.1.9.md) ◐ · ⧖ 2026-12-29
+- **Blocks:** [dev-3w.1.9](dev-3w.1.9.md) ✓ · ⧖ 2026-12-29
 
 ## Agents
 
@@ -39,8 +39,10 @@ links: replace old-owner links in the dev README, the dotfiles and the public re
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:dev-42][1] | Sequencing dev-23 with related index and link work | 1 |
+| read-by | [agent:dev-3w.1.7][1] | Verify no concurrent changes on dev-3w.1.7 before finishing | 2 |
+| read-by | [agent:dev-42][2] | Sequencing dev-23 with related index and link work | 1 |
 
-[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-42/README.md
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-3w.1.7/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.apollo.dev-42/README.md
 
 <!-- sase:referenced-by:end -->

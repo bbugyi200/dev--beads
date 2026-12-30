@@ -23,7 +23,7 @@ Prior close: 2026-12-29T18:54:36Z · done.
 
 ## Dependencies
 
-- **Blocks:** [dev-3w.1.8](dev-3w.1.8.md) ◐ · ⧖ 2026-12-29
+- **Blocks:** [dev-3w.1.8](dev-3w.1.8.md) ✓ · ⧖ 2026-12-29
 
 ## Agents
 
