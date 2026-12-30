@@ -20,4 +20,4 @@ owner_use: In sase-bob, decide whether a logged run is this machine's from the n
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.dev-43.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-43.1.3/README.md) | [dev-43.1.3](dev-43.1.3.md) | 0 |
+| [bbugyi200.athena.dev-43.1.3](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-43.1.3.md) | [dev-43.1.3](dev-43.1.3.md) | 0 |

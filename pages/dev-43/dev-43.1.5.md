@@ -13,7 +13,7 @@ starts_notice: In bob-plugins, add "starts 1 agent" to the notice that follows a
 
 ## Dependencies
 
-- **Depends on:** [dev-43.1.4](dev-43.1.4.md) ◐ · ⧖ 2026-12-29
+- **Depends on:** [dev-43.1.4](dev-43.1.4.md) ✓ · ⧖ 2026-12-29
 - **Blocks:** [dev-43.1.6](dev-43.1.6.md) ◐ · ⧖ 2026-12-29
 
 ## Agents

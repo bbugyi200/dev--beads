@@ -25,3 +25,15 @@ setup: In sase-bob, let `just install-venv` install a prebuilt sase-core wheel n
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-43.1.1](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-43.1.1.md) | [dev-43.1.1](dev-43.1.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-43.1.1--1][1] | Verify phase scope, DECISIONS, notes, and acceptance criteria before closing | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-43.1.1.md
+
+<!-- sase:referenced-by:end -->

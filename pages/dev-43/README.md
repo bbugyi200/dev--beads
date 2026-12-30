@@ -61,7 +61,7 @@ flowchart TD
     n2["dev-43.1.1: Set up sase-bob from a prebuilt core, with the research provider [closed]"]
     n3["dev-43.1.2: Name the owning machine in bob agents list and show [closed]"]
     n4["dev-43.1.3: Read the owner in sase-bob instead of probing for it [in_progress]"]
-    n5["dev-43.1.4: Say which agents bob task relate starts [in_progress]"]
+    n5["dev-43.1.4: Say which agents bob task relate starts [closed]"]
     n6["dev-43.1.5: Show the started agents in Obsidian's relate notice [in_progress]"]
     n7["dev-43.1.6: Link the public research and the Bob docs both ways [in_progress]"]
     n0 --> n1
@@ -85,7 +85,7 @@ flowchart TD
 | [bbugyi200.athena.dev-43](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-43.md) | [dev-43](README.md) | 0 |
 | [bbugyi200.athena.dev-43.1.1](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-43.1.1.md) | [dev-43.1.1](dev-43.1.1.md) | 0 |
 | [bbugyi200.athena.dev-43.1.2](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-43.1.2.md) | [dev-43.1.2](dev-43.1.2.md) | 0 |
-| [bbugyi200.athena.dev-43.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-43.1.3/README.md) | [dev-43.1.3](dev-43.1.3.md) | 0 |
+| [bbugyi200.athena.dev-43.1.3](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-43.1.3.md) | [dev-43.1.3](dev-43.1.3.md) | 0 |
 | [bbugyi200.athena.dev-43.1.4](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-43.1.4.md) | [dev-43.1.4](dev-43.1.4.md) | 0 |
 | [bbugyi200.athena.dev-43.1.5](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-43.1.5/README.md) | [dev-43.1.5](dev-43.1.5.md) | 0 |
 | [bbugyi200.athena.dev-43.1.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-43.1.6/README.md) | [dev-43.1.6](dev-43.1.6.md) | 0 |
