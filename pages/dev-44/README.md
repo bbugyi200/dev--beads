@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / dev-44
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-44` · **Size:** large
 **Created:** 2026-12-29 18:44:58 EST
 
 <!-- sase:links:start -->
@@ -67,5 +67,29 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["dev-44: Start automatically linking approved plans to bob task beads so other agents know about them when they look at those beads! [open]"]
+    n0["dev-44: Start automatically linking approved plans to bob task beads so other agents know about them when they look at those beads! [in_progress]"]
+    n1["dev-44.1: Show a Bob task's approved plans on its bead [in_progress]"]
+    n2["dev-44.1.1: Link an approved plan to its task bead right after approval (sase) [in_progress]"]
+    n3["dev-44.1.2: Add an Approved Plans section to bead reads (sase) [closed]"]
+    n4["dev-44.1.3: Name approved plans in Linked Tasks rows (sase-bob) [in_progress]"]
+    n5["dev-44.1.4: Prove the whole path with real SASE and existing beads [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n2 -.-> n5
+    n3 -.-> n5
+    n4 -.-> n5
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-44](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-44.md) | [dev-44](README.md) | 0 |
+| [bbugyi200.athena.dev-44.1.1](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-44.1.1/README.md) | [dev-44.1.1](dev-44.1.1.md) | 0 |
+| [bbugyi200.athena.dev-44.1.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-44.1.2/README.md) | [dev-44.1.2](dev-44.1.2.md) | 0 |
+| [bbugyi200.athena.dev-44.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-44.1.3/README.md) | [dev-44.1.3](dev-44.1.3.md) | 0 |
+| [bbugyi200.athena.dev-44.1.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-44.1.4/README.md) | [dev-44.1.4](dev-44.1.4.md) | 0 |
+| [bbugyi200.athena.dev-44.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-44.1.land/README.md) | [dev-44.1](dev-44.1.md) | 0 |

@@ -14,5 +14,11 @@ proof: Add one end-to-end test in sase-bob that approves a plan and reads it fro
 ## Dependencies
 
 - **Depends on:** [dev-44.1.1](dev-44.1.1.md) ◐ · ⧖ 2026-12-29
-- **Depends on:** [dev-44.1.2](dev-44.1.2.md) ◐ · ⧖ 2026-12-29
+- **Depends on:** [dev-44.1.2](dev-44.1.2.md) ✓ · ⧖ 2026-12-29
 - **Depends on:** [dev-44.1.3](dev-44.1.3.md) ◐ · ⧖ 2026-12-29
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-44.1.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-44.1.4/README.md) | [dev-44.1.4](dev-44.1.4.md) | 0 |

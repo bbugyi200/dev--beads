@@ -10,3 +10,9 @@
 ## Description
 
 Publish a Bob task's plan link about a minute after approval. Once a machine syncs, an agent reading the bead sees the plan's title, goal and the command that opens it.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-44.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-44.1.land/README.md) | [dev-44.1](dev-44.1.md) | 0 |

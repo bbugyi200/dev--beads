@@ -14,3 +14,9 @@ link: In sase, derive an `implements` link from an approved plan to the task bea
 ## Dependencies
 
 - **Blocks:** [dev-44.1.4](dev-44.1.4.md) ◐ · ⧖ 2026-12-29
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-44.1.1](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-44.1.1/README.md) | [dev-44.1.1](dev-44.1.1.md) | 0 |
