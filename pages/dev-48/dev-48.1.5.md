@@ -13,7 +13,7 @@ beads: the RESEARCH section in text and JSON, a checked bead-to-research link, a
 
 ## Dependencies
 
-- **Depends on:** [dev-48.1.3](dev-48.1.3.md) ◐ · ⧖ 2026-12-30
+- **Depends on:** [dev-48.1.3](dev-48.1.3.md) ✓ · ⧖ 2026-12-30
 - **Blocks:** [dev-48.1.6](dev-48.1.6.md) ◐ · ⧖ 2026-12-30
 
 ## Agents

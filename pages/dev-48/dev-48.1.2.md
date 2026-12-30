@@ -19,10 +19,22 @@ field: add optional research entries with a ref and a reason to tales and epics 
 
 ## Dependencies
 
-- **Blocks:** [dev-48.1.3](dev-48.1.3.md) ◐ · ⧖ 2026-12-30
+- **Blocks:** [dev-48.1.3](dev-48.1.3.md) ✓ · ⧖ 2026-12-30
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-48.1.2](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-48.1.2/README.md) | [dev-48.1.2](dev-48.1.2.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-48.1.2][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-48.1.2/README.md
+
+<!-- sase:referenced-by:end -->

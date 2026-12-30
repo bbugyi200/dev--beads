@@ -14,7 +14,7 @@ prompts: move the swarm planner to the research field, add the lead's bead link,
 ## Dependencies
 
 - **Depends on:** [dev-48.1.1](dev-48.1.1.md) ✓ · ⧖ 2026-12-30
-- **Depends on:** [dev-48.1.3](dev-48.1.3.md) ◐ · ⧖ 2026-12-30
+- **Depends on:** [dev-48.1.3](dev-48.1.3.md) ✓ · ⧖ 2026-12-30
 - **Depends on:** [dev-48.1.5](dev-48.1.5.md) ◐ · ⧖ 2026-12-30
 - **Blocks:** [dev-48.1.7](dev-48.1.7.md) ◐ · ⧖ 2026-12-30
 
