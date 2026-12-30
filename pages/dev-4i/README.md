@@ -2,9 +2,25 @@
 
 [Bead Pages](../README.md) / dev-4i
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ⨯ bug
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ⨯ bug
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.dev-4h](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4h/README.md) · **Size:** medium
-**Created:** 2026-12-30 15:57:29 EST
+**Created:** 2026-12-30 15:57:29 EST · **Closed:** 2026-12-30 18:42:24 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:dev-4g][1] | The launch that lost its automatic approval |
+| related | [bead:dev-4h][2] | The question that found this bug |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-4g/README.md
+[2]: https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-4h/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -56,5 +72,21 @@ ended at 15:33:12 revoked the grant.
 
 ```mermaid
 flowchart TD
-    n0["dev-4i: sase-bob: a bead that one tick cannot find loses its automatic launch and asks for approval [open]"]
+    n0["dev-4i: sase-bob: a bead that one tick cannot find loses its automatic launch and asks for approval [closed]"]
 ```
+
+## Runs
+
+- [dev-4j](../dev-4j/README.md) ✓ done · 2026-12-30
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-4h][1] | Check whether the timed-out link writes landed | 2 |
+
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4h/README.md
+
+<!-- sase:referenced-by:end -->

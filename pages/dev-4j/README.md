@@ -2,10 +2,10 @@
 
 [Bead Pages](../README.md) / dev-4j
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **For:** [dev-4i](../dev-4i/README.md) · sase-bob: a bead that one tick cannot find loses its automatic launch and asks for approval · closes when done
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
-**Created:** 2026-12-30 16:06:41 EST
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-4j` · **Size:** large
+**Created:** 2026-12-30 16:06:41 EST · **Closed:** 2026-12-30 18:42:24 EST
 
 <!-- sase:links:start -->
 
@@ -13,9 +13,11 @@
 
 | Relation | Artifact | Why |
 | --- | --- | --- |
-| related | [bead:dev-4h][1] | dev-4j — mentions → dev-4h |
+| implemented-by | [plan:202612/bob_missing_bead_keeps_approval.md][1] | approved plan for this task |
+| related | [bead:dev-4h][2] | dev-4j — mentions → dev-4h |
 
-[1]: https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-4h/README.md
+[1]: https://github.com/bugyi-life/dev--plans/blob/main/202612/bob_missing_bead_keeps_approval.md
+[2]: https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-4h/README.md
 
 <!-- sase:links:end -->
 
@@ -64,9 +66,23 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 Before you recommend or plan anything that touches a linked task, check for its approved plans with `sase bead read <bead> -r "<why>"`. A row may omit a plan or predate its approval. Open a plan with `sase artifact read -p <project> <plan ref> "<why>"`.
 
+## Notes
+
+[2026-12-30T23:42:24Z · dev-4j--2] sase-bob full check b1e88766ddcf0768df0a353f85848220 passed (exit 0). Ruff, formatting, strict mypy and git diff --check passed. Pytest had 4,725 passes, 196 skips, 2 fork deprecation warnings and 92.89% coverage. Verified publication after a crash, automatic recovery from a missing bead, revocation on actual changes and accurate expiry after the default 24-hour hold.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["dev-4j: Fix the issue identified by “Why did sase_bob require me to approve the launch? I thought all bob dispatched launches were auto-approved now (they are supposed… [open]"]
+    n0["dev-4j: Fix the issue identified by “Why did sase_bob require me to approve the launch? I thought all bob dispatched launches were auto-approved now (they are supposed… [closed]"]
 ```
+
+## Dependencies
+
+- **Blocks:** [dev-4i](../dev-4i/README.md) ✓ · ⧖ 2026-12-30
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-4j](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-4j.md) | [dev-4j](README.md) | 0 |
