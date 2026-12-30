@@ -13,7 +13,7 @@ plans: one shared parser, the reason on the derived link, and checks for missing
 
 ## Dependencies
 
-- **Depends on:** [dev-48.1.2](dev-48.1.2.md) ◐ · ⧖ 2026-12-30
+- **Depends on:** [dev-48.1.2](dev-48.1.2.md) ✓ · ⧖ 2026-12-30
 - **Blocks:** [dev-48.1.4](dev-48.1.4.md) ◐ · ⧖ 2026-12-30
 - **Blocks:** [dev-48.1.5](dev-48.1.5.md) ◐ · ⧖ 2026-12-30
 - **Blocks:** [dev-48.1.6](dev-48.1.6.md) ◐ · ⧖ 2026-12-30

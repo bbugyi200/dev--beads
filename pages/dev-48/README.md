@@ -82,7 +82,7 @@ flowchart TD
     n0["dev-48: We should also encourage agents to link beads directly to research files that inspired the work (with a good link description)! [in_progress]"]
     n1["dev-48.1: Show the research behind a plan or bead, and why it matters [in_progress]"]
     n2["dev-48.1.1: Let a Bob redo ignore research links (sase-bob) [closed]"]
-    n3["dev-48.1.2: Accept research with a reason on every plan tier (sase-core) [in_progress]"]
+    n3["dev-48.1.2: Accept research with a reason on every plan tier (sase-core) [closed]"]
     n4["dev-48.1.3: Read, link and check a plan's research (sase) [in_progress]"]
     n5["dev-48.1.4: Show the reason at approval and remind planners (sase) [in_progress]"]
     n6["dev-48.1.5: Add a RESEARCH section to every bead (sase) [in_progress]"]
