@@ -26,3 +26,15 @@ link: In sase, derive an `implements` link from an approved plan to the task bea
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-44.1.1](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-44.1.1/README.md) | [dev-44.1.1](dev-44.1.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-44.1.1][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-44.1.1/README.md
+
+<!-- sase:referenced-by:end -->
