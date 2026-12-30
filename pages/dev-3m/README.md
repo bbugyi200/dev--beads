@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / dev-3m
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-3m.plan` · **Size:** large
-**Created:** 2026-12-29 09:35:11 EST
+**Created:** 2026-12-29 09:35:11 EST · **Closed:** 2026-12-30 01:16:20 EST
 
 ## Bob Task
 
@@ -67,8 +67,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["dev-3m: Make it so agents automatically re-claim bob task beads when asked to work them or to implement corresponding plans! [in_progress]"]
-    n1["dev-3m.1: Let a new agent finish a failed Bob task [in_progress]"]
+    n0["dev-3m: Make it so agents automatically re-claim bob task beads when asked to work them or to implement corresponding plans! [closed]"]
+    n1["dev-3m.1: Let a new agent finish a failed Bob task [closed]"]
     n2["dev-3m.1.1: Judge the card by the agent that returned the work [closed]"]
     n3["dev-3m.1.2: Add a resume option to bob agents update [closed]"]
     n4["dev-3m.1.3: Put the takeover rule in sase-core [closed]"]
@@ -107,7 +107,13 @@ flowchart TD
 | [bbugyi200.athena.dev-3m.1.6](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3m.1.6/README.md) | [dev-3m.1.6](dev-3m.1.6.md) | 0 |
 | [bbugyi200.athena.dev-3m.1.7](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3m.1.7/README.md) | [dev-3m.1.7](dev-3m.1.7.md) | 0 |
 | [bbugyi200.athena.dev-3m.1.8](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3m.1.8/README.md) | [dev-3m.1.8](dev-3m.1.8.md) | 0 |
-| [bbugyi200.athena.dev-3m.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3m.1.land/README.md) | [dev-3m.1](dev-3m.1.md) | 0 |
+| [bbugyi200.athena.dev-3m.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3m.1.land/README.md) | [dev-3m.1](dev-3m.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| dev--plans | [`dev--plans@97621bc`](https://github.com/bbugyi200/dev--plans/commit/97621bcaa047a604459fac2136297ab8b63eb43b) | chore(plans): mark bob\_failed\_run\_takeover done | [dev-3m.1](dev-3m.1.md) | 2026-12-30 01:18:09 EST |
 
 <!-- sase:referenced-by:start -->
 

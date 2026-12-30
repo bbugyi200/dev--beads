@@ -35,10 +35,12 @@ rule: In sase-core, add a pure function and its Python binding that turn a bead'
 | read-by | [agent:dev-3m.1.4][2] | Sibling phase results | 2 |
 | read-by | [agent:dev-3m.1.5][3] | Sibling phase results and interfaces for the takeover phase | 1 |
 | read-by | [agent:dev-3m.1.6][4] | Sibling phase results and interfaces for coder_bind | 1 |
+| read-by | [agent:dev-3m.1.8][5] | Need earlier phase notes for proof phase | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-3m.1.3.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3m.1.4/README.md
 [3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3m.1.5/README.md
 [4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3m.1.6/README.md
+[5]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3m.1.8/README.md
 
 <!-- sase:referenced-by:end -->

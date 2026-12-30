@@ -49,7 +49,9 @@ Handoff for dev-3m.1.8 (proof): sase bob claim <bead-id> and sase bob claim <pla
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-3m.1.7][1] | Need the phase scope and design file | 3 |
+| read-by | [agent:dev-3m.1.8][2] | Need earlier phase notes for proof phase | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3m.1.7/README.md
+[2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3m.1.8/README.md
 
 <!-- sase:referenced-by:end -->

@@ -34,9 +34,11 @@ credit: In sase-bob, read who recorded a bead's return and in which run, and jud
 | read-by | [agent:dev-3m.1.1--1][1] | Verify bead state, notes, and epic decisions before closing | 1 |
 | read-by | [agent:dev-3m.1.4][2] | Sibling phase results | 2 |
 | read-by | [agent:dev-3m.1.6][3] | Sibling phase results and interfaces for coder_bind | 1 |
+| read-by | [agent:dev-3m.1.8][4] | Need earlier phase notes for proof phase | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-3m.1.1.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3m.1.4/README.md
 [3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3m.1.6/README.md
+[4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3m.1.8/README.md
 
 <!-- sase:referenced-by:end -->

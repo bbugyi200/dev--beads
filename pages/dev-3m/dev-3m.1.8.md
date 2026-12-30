@@ -28,3 +28,15 @@ Two small defects found and fixed: (1) sase-bob: 'sase bob claim' replaced bead 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-3m.1.8](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3m.1.8/README.md) | [dev-3m.1.8](dev-3m.1.8.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-3m.1.8][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3m.1.8/README.md
+
+<!-- sase:referenced-by:end -->
