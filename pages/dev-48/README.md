@@ -84,7 +84,7 @@ flowchart TD
     n2["dev-48.1.1: Let a Bob redo ignore research links (sase-bob) [closed]"]
     n3["dev-48.1.2: Accept research with a reason on every plan tier (sase-core) [closed]"]
     n4["dev-48.1.3: Read, link and check a plan's research (sase) [closed]"]
-    n5["dev-48.1.4: Show the reason at approval and remind planners (sase) [in_progress]"]
+    n5["dev-48.1.4: Show the reason at approval and remind planners (sase) [closed]"]
     n6["dev-48.1.5: Add a RESEARCH section to every bead (sase) [in_progress]"]
     n7["dev-48.1.6: Give swarm and Bob agents the exact lines (sase-research-artifacts, sase-bob) [in_progress]"]
     n8["dev-48.1.7: Prove the whole path with real SASE (sase-bob) [in_progress]"]

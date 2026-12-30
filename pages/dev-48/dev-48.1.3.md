@@ -24,7 +24,7 @@ plans: one shared parser, the reason on the derived link, and checks for missing
 ## Dependencies
 
 - **Depends on:** [dev-48.1.2](dev-48.1.2.md) ✓ · ⧖ 2026-12-30
-- **Blocks:** [dev-48.1.4](dev-48.1.4.md) ◐ · ⧖ 2026-12-30
+- **Blocks:** [dev-48.1.4](dev-48.1.4.md) ✓ · ⧖ 2026-12-30
 - **Blocks:** [dev-48.1.5](dev-48.1.5.md) ◐ · ⧖ 2026-12-30
 - **Blocks:** [dev-48.1.6](dev-48.1.6.md) ◐ · ⧖ 2026-12-30
 
@@ -33,3 +33,15 @@ plans: one shared parser, the reason on the derived link, and checks for missing
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-48.1.3](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-48.1.3/README.md) | [dev-48.1.3](dev-48.1.3.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-48.1.3][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-48.1.3/README.md
+
+<!-- sase:referenced-by:end -->
