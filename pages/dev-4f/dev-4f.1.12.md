@@ -1,0 +1,17 @@
+# Bead: dev-4f.1.12 — Follow a swarm on one card (sase, sase-bob)
+
+[Bead Pages](../README.md) / [dev-4f.1](dev-4f.1.md) / dev-4f.1.12
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.dev-4f.plan](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-4f.plan.md) · **Assignee:** `dev-4f.1.12` · **Size:** medium
+**Created:** 2026-12-30 16:19:55 EST
+**Plan:** [202612/swarm\_blocks.md](https://github.com/bugyi-life/dev--plans/blob/main/202612/swarm_blocks.md)
+
+## Description
+
+track: one agent note per swarm with progress, questions from any member, a named failure, and recovery after a retry.
+
+## Dependencies
+
+- **Depends on:** [dev-4f.1.11](dev-4f.1.11.md) ◐ · ⧖ 2026-12-30
+- **Blocks:** [dev-4f.1.13](dev-4f.1.13.md) ◐ · ⧖ 2026-12-30
