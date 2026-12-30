@@ -34,10 +34,22 @@ Handoff for dev-3m.1.8 (proof): sase bob claim <bead-id> and sase bob claim <pla
 ## Dependencies
 
 - **Depends on:** [dev-3m.1.6](dev-3m.1.6.md) ✓ · ⧖ 2026-12-29
-- **Blocks:** [dev-3m.1.8](dev-3m.1.8.md) ◐ · ⧖ 2026-12-29
+- **Blocks:** [dev-3m.1.8](dev-3m.1.8.md) ✓ · ⧖ 2026-12-29
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-3m.1.7](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3m.1.7/README.md) | [dev-3m.1.7](dev-3m.1.7.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-3m.1.7][1] | Need the phase scope and design file | 3 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3m.1.7/README.md
+
+<!-- sase:referenced-by:end -->

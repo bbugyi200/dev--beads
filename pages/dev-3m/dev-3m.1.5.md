@@ -40,9 +40,11 @@ takeover: In sase, check the takeover rule before a bead launch starts and again
 | read-by | [agent:dev-3m.1.4][1] | Sibling phase results | 1 |
 | read-by | [agent:dev-3m.1.5][2] | Need the phase scope and design file | 1 |
 | read-by | [agent:dev-3m.1.6][3] | How the previous phase got its check past the sase-bob symbol references | 2 |
+| read-by | [agent:dev-3m.1.7][4] | Check takeover API | 1 |
 
 [1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3m.1.4/README.md
 [2]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3m.1.5/README.md
 [3]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3m.1.6/README.md
+[4]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-3m.1.7/README.md
 
 <!-- sase:referenced-by:end -->
