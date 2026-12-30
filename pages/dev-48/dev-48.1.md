@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/research_reasons.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bugyi-life/dev--plans/blob/main/202612/research_reasons.md
 
 <!-- sase:links:end -->
@@ -28,3 +30,15 @@ A plan names the reports that shaped it and what it took from each, and anyone w
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-48.1.land](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-48.1.land/README.md) | [dev-48.1](dev-48.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-48.1.4][1] | Need epic context and notes | 2 |
+
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-48.1.4/README.md
+
+<!-- sase:referenced-by:end -->
