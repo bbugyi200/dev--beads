@@ -21,7 +21,7 @@ show: In sase, give `sase bead read` and `sase bead show` an APPROVED PLANS sect
 
 ## Dependencies
 
-- **Blocks:** [dev-44.1.4](dev-44.1.4.md) ◐ · ⧖ 2026-12-29
+- **Blocks:** [dev-44.1.4](dev-44.1.4.md) ✓ · ⧖ 2026-12-29
 
 ## Agents
 

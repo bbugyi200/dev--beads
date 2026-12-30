@@ -19,10 +19,22 @@ rows: In sase-bob, name a linked task's approved plans in its Linked Tasks row a
 
 ## Dependencies
 
-- **Blocks:** [dev-44.1.4](dev-44.1.4.md) ◐ · ⧖ 2026-12-29
+- **Blocks:** [dev-44.1.4](dev-44.1.4.md) ✓ · ⧖ 2026-12-29
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-44.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-44.1.3/README.md) | [dev-44.1.3](dev-44.1.3.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-44.1.3][1] | Confirm the assigned phase and any new notes before closing after verification | 2 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-44.1.3/README.md
+
+<!-- sase:referenced-by:end -->

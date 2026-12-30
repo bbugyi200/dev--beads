@@ -7,6 +7,18 @@
 **Created:** 2026-12-29 19:57:57 EST
 **Plan:** [202612/bob\_bead\_approved\_plans.md](https://github.com/bbugyi200/dev--plans/blob/main/202612/bob_bead_approved_plans.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/bob_bead_approved_plans.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bbugyi200/dev--plans/blob/main/202612/bob_bead_approved_plans.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Publish a Bob task's plan link about a minute after approval. Once a machine syncs, an agent reading the bead sees the plan's title, goal and the command that opens it.

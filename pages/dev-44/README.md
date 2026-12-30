@@ -14,6 +14,8 @@
 | --- | --- | --- |
 | related | [bead:bob-cli-1as][1] | dev-44 — mentions → bob-cli-1as |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bobs-org/bob-cli--beads/blob/HEAD/pages/bob-cli-1as/README.md
 
 <!-- sase:links:end -->
@@ -72,7 +74,7 @@ flowchart TD
     n2["dev-44.1.1: Link an approved plan to its task bead right after approval (sase) [closed]"]
     n3["dev-44.1.2: Add an Approved Plans section to bead reads (sase) [closed]"]
     n4["dev-44.1.3: Name approved plans in Linked Tasks rows (sase-bob) [closed]"]
-    n5["dev-44.1.4: Prove the whole path with real SASE and existing beads [in_progress]"]
+    n5["dev-44.1.4: Prove the whole path with real SASE and existing beads [closed]"]
     n0 --> n1
     n1 --> n2
     n1 --> n3
@@ -91,5 +93,17 @@ flowchart TD
 | [bbugyi200.athena.dev-44.1.1](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-44.1.1/README.md) | [dev-44.1.1](dev-44.1.1.md) | 0 |
 | [bbugyi200.athena.dev-44.1.2](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-44.1.2/README.md) | [dev-44.1.2](dev-44.1.2.md) | 0 |
 | [bbugyi200.athena.dev-44.1.3](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-44.1.3/README.md) | [dev-44.1.3](dev-44.1.3.md) | 0 |
-| [bbugyi200.athena.dev-44.1.4](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-44.1.4/README.md) | [dev-44.1.4](dev-44.1.4.md) | 0 |
+| [bbugyi200.athena.dev-44.1.4](https://github.com/bbugyi200/dev--agents/blob/main/sessions/bbugyi200.athena.dev-44.1.4.md) | [dev-44.1.4](dev-44.1.4.md) | 0 |
 | [bbugyi200.athena.dev-44.1.land](https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-44.1.land/README.md) | [dev-44.1](dev-44.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-44.1.3][1] | Check sponsor expectations for Linked Tasks references per the epic design | 1 |
+
+[1]: https://github.com/bbugyi200/dev--agents/blob/main/agents/bbugyi200.athena.dev-44.1.3/README.md
+
+<!-- sase:referenced-by:end -->
