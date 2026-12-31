@@ -29,3 +29,15 @@ card: add a count such as 7 agents to the card's host facts.
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-4s.1.10](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.10/README.md) | [dev-4s.1.10](dev-4s.1.10.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-4s.1.10][1] | Need the phase scope and design file for the assigned phase bead | 1 |
+
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.10/README.md
+
+<!-- sase:referenced-by:end -->

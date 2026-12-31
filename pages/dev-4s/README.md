@@ -104,7 +104,7 @@ flowchart TD
     n6["dev-4s.1.3: Make swarm members follow their bead (sase) [in_progress]"]
     n7["dev-4s.1.4: Show followers in sase bead (sase) [in_progress]"]
     n8["dev-4s.1.5: Shorten what sase bead prints about readers (sase) [in_progress]"]
-    n9["dev-4s.1.6: Teach every reader about contributions (sase-core, sase) [in_progress]"]
+    n9["dev-4s.1.6: Teach every reader about contributions (sase-core, sase) [closed]"]
     n10["dev-4s.1.7: Save each follower's contribution (sase) [in_progress]"]
     n11["dev-4s.1.8: Add the Contributions callout to agent pages (bob-cli) [closed]"]
     n12["dev-4s.1.9: Copy contributions to Obsidian (sase-bob) [in_progress]"]
