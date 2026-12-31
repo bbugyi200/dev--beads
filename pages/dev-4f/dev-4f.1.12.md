@@ -28,8 +28,12 @@ track: one agent note per swarm with progress, questions from any member, a name
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:dev-4s.final][1] | Follower display overlaps the swarm lookup phase | 1 |
+| read-by | [agent:dev-4s.1.2][1] | Check sponsor intent and overlapping swarm work before implementing dev-4s.1.2 | 1 |
+| read-by | [agent:dev-4s.1.8][2] | Neighbor epic also touches agent pages | 1 |
+| read-by | [agent:dev-4s.final][3] | Follower display overlaps the swarm lookup phase | 1 |
 
-[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.final/README.md
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.2/README.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.8/README.md
+[3]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.final/README.md
 
 <!-- sase:referenced-by:end -->
