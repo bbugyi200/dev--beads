@@ -22,7 +22,7 @@ guard: refuse undeclared macro swarms, script guards and processes in a block, a
 ## Dependencies
 
 - **Blocks:** [dev-4f.1.3](dev-4f.1.3.md) ✓ · ⧖ 2026-12-30
-- **Blocks:** [dev-4f.1.6](dev-4f.1.6.md) ◐ · ⧖ 2026-12-30
+- **Blocks:** [dev-4f.1.6](dev-4f.1.6.md) ✓ · ⧖ 2026-12-30
 
 ## Agents
 

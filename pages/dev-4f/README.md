@@ -16,13 +16,15 @@
 | related | [bead:dev-2a][2] | dev-4f — mentions → dev-2a |
 | related | [bead:dev-4g][3] | dev-4g — mentions → dev-4f |
 | related | [bead:dev-4h][4] | dev-4h — mentions → dev-4f |
+| related | [bead:dev-4s][5] | dev-4s — inspired by → dev-4f · The idea came from the other task; neither one waits on the other. |
 
-_Plus 8 automatic references — see [Referenced By](#referenced-by)._
+_Plus 13 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bugyi-life/dev--plans/blob/main/202612/swarm_blocks.md
 [2]: https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-2a/README.md
 [3]: https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-4g/README.md
 [4]: https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-4h/README.md
+[5]: https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-4s/README.md
 
 <!-- sase:links:end -->
 
@@ -107,8 +109,8 @@ flowchart TD
     n8["dev-4f.1.3: Add the one-owner rule to the core (sase-core) [closed]"]
     n9["dev-4f.1.4: Plan a block's agents without starting any (sase) [in_progress]"]
     n10["dev-4f.1.5: Show the agents before launch (sase-bob) [in_progress]"]
-    n11["dev-4f.1.6: Prove the saved-diff path (sase) [in_progress]"]
-    n12["dev-4f.1.7: Give waiting agents a list of results (sase) [in_progress]"]
+    n11["dev-4f.1.6: Prove the saved-diff path (sase) [closed]"]
+    n12["dev-4f.1.7: Give waiting agents a list of results (sase) [closed]"]
     n13["dev-4f.1.8: Launch any supported swarm for a task (sase) [in_progress]"]
     n14["dev-4f.1.9: Let only the owner return the task (sase) [in_progress]"]
     n0 --> n1
@@ -155,7 +157,7 @@ flowchart TD
 | [bbugyi200.athena.dev-4f.1.3](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.3/README.md) | [dev-4f.1.3](dev-4f.1.3.md) | 0 |
 | [bbugyi200.athena.dev-4f.1.4](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.4/README.md) | [dev-4f.1.4](dev-4f.1.4.md) | 0 |
 | [bbugyi200.athena.dev-4f.1.5](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.5/README.md) | [dev-4f.1.5](dev-4f.1.5.md) | 0 |
-| [bbugyi200.athena.dev-4f.1.6](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.6/README.md) | [dev-4f.1.6](dev-4f.1.6.md) | 0 |
+| [bbugyi200.athena.dev-4f.1.6](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-4f.1.6.md) | [dev-4f.1.6](dev-4f.1.6.md) | 0 |
 | [bbugyi200.athena.dev-4f.1.7](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.7/README.md) | [dev-4f.1.7](dev-4f.1.7.md) | 0 |
 | [bbugyi200.athena.dev-4f.1.8](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.8/README.md) | [dev-4f.1.8](dev-4f.1.8.md) | 0 |
 | [bbugyi200.athena.dev-4f.1.9](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.9/README.md) | [dev-4f.1.9](dev-4f.1.9.md) | 0 |
@@ -169,20 +171,30 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-4f.1.1][1] | Sponsor bead for epic dev-4f.1; need context | 1 |
 | read-by | [agent:dev-4f.1.3][2] | Read the original swarm request and design constraints as directed by the epic | 1 |
-| read-by | [agent:dev-4f.cdx][3] | Confirm constraints and linked predecessor IDs for independent research | 2 |
-| read-by | [agent:dev-4f.cld][4] | Task context for swarm-blocks research | 1 |
-| read-by | [agent:dev-4f.final][5] | Read the sponsoring task brief | 1 |
-| read-by | [agent:dev-4f.gem][6] | Check full bead dev-4f details and linked tasks | 1 |
-| read-by | [agent:dev-4f.grk][7] | Read swarm-blocks task brief and linked context | 1 |
-| read-by | [agent:dev-4h][8] | Check whether swarms work can fix approval; linked from dev-4h | 1 |
+| read-by | [agent:dev-4f.1.6][3] | Confirm sponsor scope for the saved-diff phase of the approved swarm plan | 1 |
+| read-by | [agent:dev-4f.cdx][4] | Confirm constraints and linked predecessor IDs for independent research | 2 |
+| read-by | [agent:dev-4f.cld][5] | Task context for swarm-blocks research | 1 |
+| read-by | [agent:dev-4f.final][6] | Read the sponsoring task brief | 1 |
+| read-by | [agent:dev-4f.gem][7] | Check full bead dev-4f details and linked tasks | 1 |
+| read-by | [agent:dev-4f.grk][8] | Read swarm-blocks task brief and linked context | 1 |
+| read-by | [agent:dev-4h][9] | Check whether swarms work can fix approval; linked from dev-4h | 1 |
+| read-by | [agent:dev-4s.cdx][10] | Check approved swarm launch and owner contracts to avoid duplicating linked work | 1 |
+| read-by | [agent:dev-4s.cld][11] | See JSON shape for followers design | 2 |
+| read-by | [agent:dev-4s.gem][12] | Inspect linked task Swarms in SASE Blocks including its approved plan and research | 1 |
+| read-by | [agent:dev-4s.grk][13] | The followers task was inspired by swarms in sase blocks; need that bead's plan and scope before recommending | 1 |
 
 [1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.1/README.md
 [2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.3/README.md
-[3]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.cdx/README.md
-[4]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.cld/README.md
-[5]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.final/README.md
-[6]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.gem/README.md
-[7]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.grk/README.md
-[8]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4h/README.md
+[3]: https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-4f.1.6.md
+[4]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.cdx/README.md
+[5]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.cld/README.md
+[6]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.final/README.md
+[7]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.gem/README.md
+[8]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.grk/README.md
+[9]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4h/README.md
+[10]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.cdx/README.md
+[11]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.cld/README.md
+[12]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.gem/README.md
+[13]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.grk/README.md
 
 <!-- sase:referenced-by:end -->

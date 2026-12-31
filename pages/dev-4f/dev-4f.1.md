@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/swarm_blocks.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bugyi-life/dev--plans/blob/main/202612/swarm_blocks.md
 
@@ -24,6 +24,10 @@ _Plus 2 automatic references — see [Referenced By](#referenced-by)._
 ## Description
 
 A Bob task's sase block can start several agents, the preview shows who runs and who finishes, and exactly one agent returns the task.
+
+## Notes
+
+[2026-12-31T02:20:48Z · toobig-eh.plan_research_host.0] DISCOVERED ISSUE: ten sase tests on master 3602067333 fail against sase-core 75afad7c (dev-4f.1.3), which returns new wording and codes (unsupported_dispatch_directive, user_identity_directive, competing_workers). Files: tests/test_bead/test_work_sase_block.py (3), test_work_sase_block_cli.py (2), test_work_sase_swarm.py (5). They still expect 'cannot be combined', 'reserved', 'declared swarms' and 'added or removed'. The same ten fail on a clean export of HEAD, so sase tool run check is red in checkouts that build this core (run c9278e2b71ec0cb4b50d47ee7e80960b). sase-core-revision.txt still pins 9c5844c2, so update these tests with the core pin ratchet.
 
 ## Agents
 
@@ -39,8 +43,10 @@ A Bob task's sase block can start several agents, the preview shows who runs and
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-4f.1.1][1] | Need parent epic context and any notes or epic symbols | 1 |
 | read-by | [agent:dev-4f.1.2][2] | Need parent epic context and sibling phase status | 1 |
+| read-by | [agent:dev-4s.cld][3] | Check status of the swarm epic followers build on | 1 |
 
 [1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.1/README.md
 [2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.2/README.md
+[3]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.cld/README.md
 
 <!-- sase:referenced-by:end -->
