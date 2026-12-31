@@ -17,7 +17,7 @@
 | related | [bead:dev-4g][3] | dev-4g — mentions → dev-4f |
 | related | [bead:dev-4h][4] | dev-4h — mentions → dev-4f |
 
-_Plus 7 automatic references — see [Referenced By](#referenced-by)._
+_Plus 8 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bugyi-life/dev--plans/blob/main/202612/swarm_blocks.md
 [2]: https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-2a/README.md
@@ -168,19 +168,21 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-4f.1.1][1] | Sponsor bead for epic dev-4f.1; need context | 1 |
-| read-by | [agent:dev-4f.cdx][2] | Confirm constraints and linked predecessor IDs for independent research | 2 |
-| read-by | [agent:dev-4f.cld][3] | Task context for swarm-blocks research | 1 |
-| read-by | [agent:dev-4f.final][4] | Read the sponsoring task brief | 1 |
-| read-by | [agent:dev-4f.gem][5] | Check full bead dev-4f details and linked tasks | 1 |
-| read-by | [agent:dev-4f.grk][6] | Read swarm-blocks task brief and linked context | 1 |
-| read-by | [agent:dev-4h][7] | Check whether swarms work can fix approval; linked from dev-4h | 1 |
+| read-by | [agent:dev-4f.1.3][2] | Read the original swarm request and design constraints as directed by the epic | 1 |
+| read-by | [agent:dev-4f.cdx][3] | Confirm constraints and linked predecessor IDs for independent research | 2 |
+| read-by | [agent:dev-4f.cld][4] | Task context for swarm-blocks research | 1 |
+| read-by | [agent:dev-4f.final][5] | Read the sponsoring task brief | 1 |
+| read-by | [agent:dev-4f.gem][6] | Check full bead dev-4f details and linked tasks | 1 |
+| read-by | [agent:dev-4f.grk][7] | Read swarm-blocks task brief and linked context | 1 |
+| read-by | [agent:dev-4h][8] | Check whether swarms work can fix approval; linked from dev-4h | 1 |
 
 [1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.1/README.md
-[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.cdx/README.md
-[3]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.cld/README.md
-[4]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.final/README.md
-[5]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.gem/README.md
-[6]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.grk/README.md
-[7]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4h/README.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.3/README.md
+[3]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.cdx/README.md
+[4]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.cld/README.md
+[5]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.final/README.md
+[6]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.gem/README.md
+[7]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.grk/README.md
+[8]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4h/README.md
 
 <!-- sase:referenced-by:end -->
