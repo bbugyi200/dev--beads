@@ -21,7 +21,7 @@ Verified: sase tool run check passed (run a603ff57bb886e41d676c737109ad7d2), doc
 
 ## Dependencies
 
-- **Blocks:** [dev-4s.1.10](dev-4s.1.10.md) ◐ · ⧖ 2026-12-30
+- **Blocks:** [dev-4s.1.10](dev-4s.1.10.md) ✓ · ⧖ 2026-12-30
 - **Blocks:** [dev-4s.1.9](dev-4s.1.9.md) ◐ · ⧖ 2026-12-30
 
 ## Agents

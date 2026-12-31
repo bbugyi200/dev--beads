@@ -24,3 +24,15 @@ launch: start each agent's change record at the bead text its prompt was built f
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-4s.1.1](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-4s.1.1.md) | [dev-4s.1.1](dev-4s.1.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-4s.1.1--1][1] | Check bead state, requirements, and notes before closing | 1 |
+
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-4s.1.1.md
+
+<!-- sase:referenced-by:end -->

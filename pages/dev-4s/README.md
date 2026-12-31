@@ -98,7 +98,7 @@ flowchart TD
     n0["dev-4s: Every agent associated with a swarm launched from a sase block should \"follow\" that bob task bead! [in_progress]"]
     n1["dev-4s.1: Bead followers: every agent in a swarm hears you, one agent answers [in_progress]"]
     n2["dev-4s.1.1: Count changes from launch, not from the first turn (sase) [closed]"]
-    n3["dev-4s.1.10: Show the number of agents on the Agent Card (bob-plugins) [in_progress]"]
+    n3["dev-4s.1.10: Show the number of agents on the Agent Card (bob-plugins) [closed]"]
     n4["dev-4s.1.11: Prove it with a real swarm (sase-bob, sase) [in_progress]"]
     n5["dev-4s.1.2: Tell the owner apart from other readers (sase-core, sase) [closed]"]
     n6["dev-4s.1.3: Make swarm members follow their bead (sase) [in_progress]"]
