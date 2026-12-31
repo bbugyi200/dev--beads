@@ -78,7 +78,7 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 flowchart TD
     n0["dev-4y: Start adding the total number of sase commits, approved plans, and bob beads opened/closed to every daily file the next day! [in_progress]"]
     n1["dev-4y.1: Daily numbers in Bob notes [in_progress]"]
-    n2["dev-4y.1.1: sase bob stats counts Bob beads by day [in_progress]"]
+    n2["dev-4y.1.1: sase bob stats counts Bob beads by day [closed]"]
     n3["dev-4y.1.2: Configurable collection into daily notes [closed]"]
     n4["dev-4y.1.3: Numbers in Stats, period reports, and briefs [in_progress]"]
     n5["dev-4y.1.4: The numbers band in Obsidian [in_progress]"]

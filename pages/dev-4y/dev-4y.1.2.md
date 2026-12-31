@@ -29,3 +29,15 @@ collect: add `stats.numbers` and `stats.collect` config, `bob stats collect`, th
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.dev-4y.1.2](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-4y.1.2/README.md) | [dev-4y.1.2](dev-4y.1.2.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-4y.1.2][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-4y.1.2/README.md
+
+<!-- sase:referenced-by:end -->
