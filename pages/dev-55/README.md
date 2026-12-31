@@ -2,9 +2,25 @@
 
 [Bead Pages](../README.md) / dev-55
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-55.plan` · **Size:** large
 **Created:** 2026-12-31 16:27:40 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| derives-from | [research:202612/capacity_pacing_auto_machine/capacity_pacing_auto_machine__final.md][1] | Pick the machine once at capture: room first, then percentage free; queue only when all are full; additive fill edit for Backspace |
+| implemented-by | [plan:202612/capacity_pacing.md][2] | approved plan for this task |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bugyi-life/dev--research/blob/HEAD/202612/capacity_pacing_auto_machine/capacity_pacing_auto_machine__final.md
+[2]: https://github.com/bugyi-life/dev--plans/blob/main/202612/capacity_pacing.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -62,5 +78,46 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["dev-55: Capacity Pacing [open]"]
+    n0["dev-55: Capacity Pacing [in_progress]"]
+    n1["dev-55.1: Capacity pacing: let Bob pick the machine with %sase:auto [in_progress]"]
+    n2["dev-55.1.1: Config keys, the picker, and the auto line in bob agents capacity [closed]"]
+    n3["dev-55.1.2: Accept %sase:auto and save a real machine name [in_progress]"]
+    n4["dev-55.1.3: Offer auto from %o:a, %sa, and the MACHINE menu [in_progress]"]
+    n5["dev-55.1.4: Bob Mac Capture applies auto and takes it back with Backspace [in_progress]"]
+    n6["dev-55.1.5: Turn it on in chezmoi and write down the term [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n2 -.-> n3
+    n3 -.-> n4
+    n4 -.-> n5
+    n5 -.-> n6
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-55.1.1](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-55.1.1/README.md) | [dev-55.1.1](dev-55.1.1.md) | 0 |
+| [bbugyi200.athena.dev-55.1.2](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-55.1.2/README.md) | [dev-55.1.2](dev-55.1.2.md) | 0 |
+| [bbugyi200.athena.dev-55.1.3](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-55.1.3/README.md) | [dev-55.1.3](dev-55.1.3.md) | 0 |
+| [bbugyi200.athena.dev-55.1.4](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-55.1.4/README.md) | [dev-55.1.4](dev-55.1.4.md) | 0 |
+| [bbugyi200.athena.dev-55.1.5](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-55.1.5/README.md) | [dev-55.1.5](dev-55.1.5.md) | 0 |
+| [bbugyi200.athena.dev-55.1.land](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-55.1.land/README.md) | [dev-55.1](dev-55.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-55.cld][1] | Read the capacity pacing task brief | 1 |
+| read-by | [agent:dev-55.final][2] | Read the task's agent instructions and any feedback | 1 |
+
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-55.cld/README.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-55.final/README.md
+
+<!-- sase:referenced-by:end -->

@@ -15,3 +15,9 @@ mac: apply Bob's fill edit as its own undo step, make the first Backspace remove
 
 - **Depends on:** [dev-55.1.3](dev-55.1.3.md) ◐ · ⧖ 2026-12-31
 - **Blocks:** [dev-55.1.5](dev-55.1.5.md) ◐ · ⧖ 2026-12-31
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-55.1.4](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-55.1.4/README.md) | [dev-55.1.4](dev-55.1.4.md) | 0 |

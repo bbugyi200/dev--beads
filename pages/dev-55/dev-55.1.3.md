@@ -15,3 +15,9 @@ expand: add the optional fill edit to bob-cli's %o:a lead and %sa rewrite, list 
 
 - **Depends on:** [dev-55.1.2](dev-55.1.2.md) ◐ · ⧖ 2026-12-31
 - **Blocks:** [dev-55.1.4](dev-55.1.4.md) ◐ · ⧖ 2026-12-31
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-55.1.3](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-55.1.3/README.md) | [dev-55.1.3](dev-55.1.3.md) | 0 |

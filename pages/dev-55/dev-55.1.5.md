@@ -14,3 +14,9 @@ turn-on: enable pacing and exclude hypnos in the chezmoi Bob config, add the app
 ## Dependencies
 
 - **Depends on:** [dev-55.1.4](dev-55.1.4.md) ◐ · ⧖ 2026-12-31
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-55.1.5](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-55.1.5/README.md) | [dev-55.1.5](dev-55.1.5.md) | 0 |
