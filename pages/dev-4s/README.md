@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / dev-4s
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-4s.plan` · **Size:** large
 **Created:** 2026-12-30 21:54:53 EST
 
 <!-- sase:links:start -->
@@ -12,9 +12,15 @@
 
 | Relation | Artifact | Why |
 | --- | --- | --- |
-| related | [bead:dev-4f][1] | dev-4s — inspired by → dev-4f · The idea came from the other task; neither one waits on the other. |
+| derives-from | [research:202612/bead_followers/bead_followers__final.md][1] | Sets who follows, when tracking starts, the owner-only read rule, and the four build steps |
+| implemented-by | [plan:202612/bead_followers.md][2] | approved plan for this task |
+| related | [bead:dev-4f][3] | dev-4s — inspired by → dev-4f · The idea came from the other task; neither one waits on the other. |
 
-[1]: https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-4f/README.md
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bugyi-life/dev--research/blob/HEAD/202612/bead_followers/bead_followers__final.md
+[2]: https://github.com/bugyi-life/dev--plans/blob/main/202612/bead_followers.md
+[3]: https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-4f/README.md
 
 <!-- sase:links:end -->
 
@@ -89,5 +95,76 @@ Before you recommend or plan anything that touches a linked task, check for its 
 
 ```mermaid
 flowchart TD
-    n0["dev-4s: Every agent associated with a swarm launched from a sase block should \"follow\" that bob task bead! [open]"]
+    n0["dev-4s: Every agent associated with a swarm launched from a sase block should \"follow\" that bob task bead! [in_progress]"]
+    n1["dev-4s.1: Bead followers: every agent in a swarm hears you, one agent answers [in_progress]"]
+    n2["dev-4s.1.1: Count changes from launch, not from the first turn (sase) [in_progress]"]
+    n3["dev-4s.1.10: Show the number of agents on the Agent Card (bob-plugins) [in_progress]"]
+    n4["dev-4s.1.11: Prove it with a real swarm (sase-bob, sase) [in_progress]"]
+    n5["dev-4s.1.2: Tell the owner apart from other readers (sase-core, sase) [closed]"]
+    n6["dev-4s.1.3: Make swarm members follow their bead (sase) [in_progress]"]
+    n7["dev-4s.1.4: Show followers in sase bead (sase) [in_progress]"]
+    n8["dev-4s.1.5: Shorten what sase bead prints about readers (sase) [in_progress]"]
+    n9["dev-4s.1.6: Teach every reader about contributions (sase-core, sase) [in_progress]"]
+    n10["dev-4s.1.7: Save each follower's contribution (sase) [in_progress]"]
+    n11["dev-4s.1.8: Add the Contributions callout to agent pages (bob-cli) [in_progress]"]
+    n12["dev-4s.1.9: Copy contributions to Obsidian (sase-bob) [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n1 --> n7
+    n1 --> n8
+    n1 --> n9
+    n1 --> n10
+    n1 --> n11
+    n1 --> n12
+    n2 -.-> n6
+    n3 -.-> n4
+    n5 -.-> n6
+    n6 -.-> n7
+    n7 -.-> n8
+    n7 -.-> n10
+    n8 -.-> n4
+    n9 -.-> n10
+    n10 -.-> n12
+    n11 -.-> n3
+    n11 -.-> n12
+    n12 -.-> n4
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-4s.1.1](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-4s.1.1.md) | [dev-4s.1.1](dev-4s.1.1.md) | 0 |
+| [bbugyi200.athena.dev-4s.1.10](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.10/README.md) | [dev-4s.1.10](dev-4s.1.10.md) | 0 |
+| [bbugyi200.athena.dev-4s.1.11](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.11/README.md) | [dev-4s.1.11](dev-4s.1.11.md) | 0 |
+| [bbugyi200.athena.dev-4s.1.2](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.2/README.md) | [dev-4s.1.2](dev-4s.1.2.md) | 0 |
+| [bbugyi200.athena.dev-4s.1.3](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.3/README.md) | [dev-4s.1.3](dev-4s.1.3.md) | 0 |
+| [bbugyi200.athena.dev-4s.1.4](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.4/README.md) | [dev-4s.1.4](dev-4s.1.4.md) | 0 |
+| [bbugyi200.athena.dev-4s.1.5](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.5/README.md) | [dev-4s.1.5](dev-4s.1.5.md) | 0 |
+| [bbugyi200.athena.dev-4s.1.6](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.6/README.md) | [dev-4s.1.6](dev-4s.1.6.md) | 0 |
+| [bbugyi200.athena.dev-4s.1.7](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.7/README.md) | [dev-4s.1.7](dev-4s.1.7.md) | 0 |
+| [bbugyi200.athena.dev-4s.1.8](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.8/README.md) | [dev-4s.1.8](dev-4s.1.8.md) | 0 |
+| [bbugyi200.athena.dev-4s.1.9](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.9/README.md) | [dev-4s.1.9](dev-4s.1.9.md) | 0 |
+| [bbugyi200.athena.dev-4s.1.land](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.land/README.md) | [dev-4s.1](dev-4s.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-4s.cld][1] | Research the follower task | 1 |
+| read-by | [agent:dev-4s.final][2] | Consolidating follower research for this bead | 1 |
+| read-by | [agent:dev-4s.gem][3] | Inspect current task bead metadata and fields | 1 |
+| read-by | [agent:dev-4s.grk][4] | Read the bead-followers task, its instructions, and linked tasks before designing the feature | 1 |
+
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.cld/README.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.final/README.md
+[3]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.gem/README.md
+[4]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.grk/README.md
+
+<!-- sase:referenced-by:end -->

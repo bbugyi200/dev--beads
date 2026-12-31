@@ -14,3 +14,9 @@ event: add the contribution event and read it everywhere, without writing any ye
 ## Dependencies
 
 - **Blocks:** [dev-4s.1.7](dev-4s.1.7.md) ◐ · ⧖ 2026-12-30
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-4s.1.6](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.6/README.md) | [dev-4s.1.6](dev-4s.1.6.md) | 0 |

@@ -14,3 +14,9 @@ launch: start each agent's change record at the bead text its prompt was built f
 ## Dependencies
 
 - **Blocks:** [dev-4s.1.3](dev-4s.1.3.md) ◐ · ⧖ 2026-12-30
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-4s.1.1](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-4s.1.1.md) | [dev-4s.1.1](dev-4s.1.1.md) | 0 |

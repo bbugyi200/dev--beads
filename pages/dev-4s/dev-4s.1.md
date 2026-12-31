@@ -7,6 +7,24 @@
 **Created:** 2026-12-30 23:09:53 EST
 **Plan:** [202612/bead\_followers.md](https://github.com/bugyi-life/dev--plans/blob/main/202612/bead_followers.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/bead_followers.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bugyi-life/dev--plans/blob/main/202612/bead_followers.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 When Bryan edits a Bob task, every agent in its swarm that is still working reads the edit, one owner still returns the task, and both `sase bead` and the Obsidian agent page show what each agent did.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-4s.1.land](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.land/README.md) | [dev-4s.1](dev-4s.1.md) | 0 |

@@ -16,3 +16,9 @@ show: the FOLLOWERS section and followers[] JSON, with results hidden from agent
 - **Depends on:** [dev-4s.1.3](dev-4s.1.3.md) ◐ · ⧖ 2026-12-30
 - **Blocks:** [dev-4s.1.5](dev-4s.1.5.md) ◐ · ⧖ 2026-12-30
 - **Blocks:** [dev-4s.1.7](dev-4s.1.7.md) ◐ · ⧖ 2026-12-30
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-4s.1.4](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.4/README.md) | [dev-4s.1.4](dev-4s.1.4.md) | 0 |

@@ -15,3 +15,9 @@ tidy: one line per note instead of one per agent, one reply sentence per edit, a
 
 - **Blocks:** [dev-4s.1.11](dev-4s.1.11.md) ◐ · ⧖ 2026-12-30
 - **Depends on:** [dev-4s.1.4](dev-4s.1.4.md) ◐ · ⧖ 2026-12-30
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-4s.1.5](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.5/README.md) | [dev-4s.1.5](dev-4s.1.5.md) | 0 |

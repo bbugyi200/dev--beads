@@ -15,3 +15,9 @@ card: add a count such as 7 agents to the card's host facts.
 
 - **Blocks:** [dev-4s.1.11](dev-4s.1.11.md) ◐ · ⧖ 2026-12-30
 - **Depends on:** [dev-4s.1.8](dev-4s.1.8.md) ◐ · ⧖ 2026-12-30
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-4s.1.10](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.10/README.md) | [dev-4s.1.10](dev-4s.1.10.md) | 0 |
