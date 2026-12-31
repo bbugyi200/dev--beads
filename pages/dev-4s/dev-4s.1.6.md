@@ -34,3 +34,15 @@ event: add the contribution event and read it everywhere, without writing any ye
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-4s.1.6](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.6/README.md) | [dev-4s.1.6](dev-4s.1.6.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-4s.1.6][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.6/README.md
+
+<!-- sase:referenced-by:end -->

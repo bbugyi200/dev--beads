@@ -22,3 +22,15 @@ contribute: collect outcome, commits, diffs and reports when a follower ends, ad
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-4s.1.7](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.7/README.md) | [dev-4s.1.7](dev-4s.1.7.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-4s.1.6][1] | Check sibling state before the core change | 1 |
+
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.6/README.md
+
+<!-- sase:referenced-by:end -->

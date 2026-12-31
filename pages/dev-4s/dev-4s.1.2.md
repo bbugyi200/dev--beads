@@ -17,7 +17,7 @@ roles: give each change record an owner or follower role, and make the existing 
 
 ## Dependencies
 
-- **Blocks:** [dev-4s.1.3](dev-4s.1.3.md) ◐ · ⧖ 2026-12-30
+- **Blocks:** [dev-4s.1.3](dev-4s.1.3.md) ✓ · ⧖ 2026-12-30
 
 ## Agents
 
@@ -32,7 +32,9 @@ roles: give each change record an owner or follower role, and make the existing 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-4s.1.2][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:dev-4s.1.6][2] | Check sibling state before the core change | 1 |
 
 [1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.2/README.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.6/README.md
 
 <!-- sase:referenced-by:end -->

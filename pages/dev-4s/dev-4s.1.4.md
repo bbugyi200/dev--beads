@@ -13,7 +13,7 @@ show: the FOLLOWERS section and followers[] JSON, with results hidden from agent
 
 ## Dependencies
 
-- **Depends on:** [dev-4s.1.3](dev-4s.1.3.md) ◐ · ⧖ 2026-12-30
+- **Depends on:** [dev-4s.1.3](dev-4s.1.3.md) ✓ · ⧖ 2026-12-30
 - **Blocks:** [dev-4s.1.5](dev-4s.1.5.md) ◐ · ⧖ 2026-12-30
 - **Blocks:** [dev-4s.1.7](dev-4s.1.7.md) ◐ · ⧖ 2026-12-30
 
