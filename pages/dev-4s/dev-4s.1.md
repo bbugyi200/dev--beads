@@ -1,0 +1,12 @@
+# Bead: dev-4s.1 — Bead followers: every agent in a swarm hears you, one agent answers
+
+[Bead Pages](../README.md) / [dev-4s](README.md) / dev-4s.1
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.dev-4s.plan](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-4s.plan.md) · **Assignee:** `dev-4s.1.land`
+**Created:** 2026-12-30 23:09:53 EST
+**Plan:** [202612/bead\_followers.md](https://github.com/bugyi-life/dev--plans/blob/main/202612/bead_followers.md)
+
+## Description
+
+When Bryan edits a Bob task, every agent in its swarm that is still working reads the edit, one owner still returns the task, and both `sase bead` and the Obsidian agent page show what each agent did.
