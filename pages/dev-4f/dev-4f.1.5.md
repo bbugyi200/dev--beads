@@ -24,7 +24,7 @@ preview: sase bob preview lists each step, agent, model and the owner, or says w
 
 ## Dependencies
 
-- **Blocks:** [dev-4f.1.11](dev-4f.1.11.md) ◐ · ⧖ 2026-12-30
+- **Blocks:** [dev-4f.1.11](dev-4f.1.11.md) ✓ · ⧖ 2026-12-30
 - **Depends on:** [dev-4f.1.4](dev-4f.1.4.md) ✓ · ⧖ 2026-12-30
 
 ## Agents

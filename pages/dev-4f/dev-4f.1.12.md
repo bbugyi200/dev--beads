@@ -13,7 +13,7 @@ track: one agent note per swarm with progress, questions from any member, a name
 
 ## Dependencies
 
-- **Depends on:** [dev-4f.1.11](dev-4f.1.11.md) ◐ · ⧖ 2026-12-30
+- **Depends on:** [dev-4f.1.11](dev-4f.1.11.md) ✓ · ⧖ 2026-12-30
 - **Blocks:** [dev-4f.1.13](dev-4f.1.13.md) ◐ · ⧖ 2026-12-30
 
 ## Agents

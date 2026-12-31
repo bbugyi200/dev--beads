@@ -17,7 +17,7 @@ compile: turn the planned agents into a launchable task swarm with safe names, m
 
 ## Dependencies
 
-- **Blocks:** [dev-4f.1.10](dev-4f.1.10.md) ◐ · ⧖ 2026-12-30
+- **Blocks:** [dev-4f.1.10](dev-4f.1.10.md) ✓ · ⧖ 2026-12-30
 - **Depends on:** [dev-4f.1.2](dev-4f.1.2.md) ✓ · ⧖ 2026-12-30
 - **Depends on:** [dev-4f.1.4](dev-4f.1.4.md) ✓ · ⧖ 2026-12-30
 - **Blocks:** [dev-4f.1.9](dev-4f.1.9.md) ✓ · ⧖ 2026-12-30
@@ -38,10 +38,12 @@ compile: turn the planned agents into a launchable task swarm with safe names, m
 | read-by | [agent:dev-4f.1.4][2] | Sibling phase context for the plan phase | 1 |
 | read-by | [agent:dev-4f.1.8][3] | Need the phase scope and design file | 1 |
 | read-by | [agent:dev-4s.1.2][4] | Check sponsor intent and overlapping swarm work before implementing dev-4s.1.2 | 1 |
+| read-by | [agent:dev-4s.1.3][5] | Overlapping swarm launch changes | 1 |
 
 [1]: https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-4f.1.10.md
 [2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.4/README.md
 [3]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.8/README.md
 [4]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.2/README.md
+[5]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.3/README.md
 
 <!-- sase:referenced-by:end -->

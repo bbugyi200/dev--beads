@@ -21,7 +21,7 @@ results: add wait.results with each agent's outcome, reply, artifacts, commits, 
 
 ## Dependencies
 
-- **Blocks:** [dev-4f.1.10](dev-4f.1.10.md) ◐ · ⧖ 2026-12-30
+- **Blocks:** [dev-4f.1.10](dev-4f.1.10.md) ✓ · ⧖ 2026-12-30
 - **Depends on:** [dev-4f.1.6](dev-4f.1.6.md) ✓ · ⧖ 2026-12-30
 
 ## Agents
