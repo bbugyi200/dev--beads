@@ -2,9 +2,22 @@
 
 [Bead Pages](../README.md) / dev-4w
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-4w` · **Size:** large
 **Created:** 2026-12-31 09:11:53 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/capture_title_fleet_capacity.md][1] | approved plan for this task |
+| related | file:explicit:a8c493a1181a50e905a54a4c | attached via sase artifact create --bead |
+
+[1]: https://github.com/bugyi-life/dev--plans/blob/main/202612/capture_title_fleet_capacity.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -61,5 +74,11 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["dev-4w: Replace bob-mac-capture app version with total used capacity! [open]"]
+    n0["dev-4w: Replace bob-mac-capture app version with total used capacity! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.dev-4w](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-4w.md) | [dev-4w](README.md) | 0 |
