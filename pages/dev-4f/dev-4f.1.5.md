@@ -11,6 +11,10 @@
 
 preview: sase bob preview lists each step, agent, model and the owner, or says why the block is refused and what to write instead.
 
+## Notes
+
+[2026-12-31T04:15:05Z · dev-4f.1.5] PROPOSED FOLLOW-UP: mark_leading_refs in sase-core marks +project at the start of a later --- segment as leading — in crates/sase_core/src/editor/sase_block/scan.rs:788-809, mark_leading_refs iterates over every segment instead of only the first segment, so `A\n---\n+dev\nB` gets leading=true instead of misplaced_project_override and silently reroutes the whole block to dev.
+
 ## Dependencies
 
 - **Blocks:** [dev-4f.1.11](dev-4f.1.11.md) ◐ · ⧖ 2026-12-30
@@ -20,4 +24,16 @@ preview: sase bob preview lists each step, agent, model and the owner, or says w
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.dev-4f.1.5](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.5/README.md) | [dev-4f.1.5](dev-4f.1.5.md) | 0 |
+| [bbugyi200.athena.dev-4f.1.5](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-4f.1.5.md) | [dev-4f.1.5](dev-4f.1.5.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-4f.1.4][1] | Sibling phase context for the plan phase | 1 |
+
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.4/README.md
+
+<!-- sase:referenced-by:end -->

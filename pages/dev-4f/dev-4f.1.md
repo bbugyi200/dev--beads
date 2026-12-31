@@ -29,6 +29,8 @@ A Bob task's sase block can start several agents, the preview shows who runs and
 
 [2026-12-31T02:20:48Z · toobig-eh.plan_research_host.0] DISCOVERED ISSUE: ten sase tests on master 3602067333 fail against sase-core 75afad7c (dev-4f.1.3), which returns new wording and codes (unsupported_dispatch_directive, user_identity_directive, competing_workers). Files: tests/test_bead/test_work_sase_block.py (3), test_work_sase_block_cli.py (2), test_work_sase_swarm.py (5). They still expect 'cannot be combined', 'reserved', 'declared swarms' and 'added or removed'. The same ten fail on a clean export of HEAD, so sase tool run check is red in checkouts that build this core (run c9278e2b71ec0cb4b50d47ee7e80960b). sase-core-revision.txt still pins 9c5844c2, so update these tests with the core pin ratchet.
 
+[2026-12-31T04:26:42Z · toobig-ei.loading_delta_scaled.0] DISCOVERED ISSUE: tests/ace/tui/widgets/test_prompt_jinja_menu.py::test_member_slot_gives_members (sase) expects only chats and artifacts after 'wait.', but sase-core 3f08dc0f (dev-4f.1.7) also offers 'results'. It fails on unmodified sase origin/master 597d3e9587 with sase-core at 3f08dc0f. The current sase-core pin (75afad7c) does not include that commit, so the test should start failing in CI when the pin moves past it. Fix: add 'results' to the expected names together with the pin move. Seen in ToolRun 6e8042a2b406d5eb5074c166b7bd46a2.
+
 ## Agents
 
 | Agent | Bead | Commits |

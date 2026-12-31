@@ -15,7 +15,7 @@ land: the land_task tag, the built-in bd/land_task macro, saved diffs for forks,
 
 - **Blocks:** [dev-4f.1.11](dev-4f.1.11.md) ◐ · ⧖ 2026-12-30
 - **Depends on:** [dev-4f.1.7](dev-4f.1.7.md) ✓ · ⧖ 2026-12-30
-- **Depends on:** [dev-4f.1.8](dev-4f.1.8.md) ◐ · ⧖ 2026-12-30
+- **Depends on:** [dev-4f.1.8](dev-4f.1.8.md) ✓ · ⧖ 2026-12-30
 
 ## Agents
 

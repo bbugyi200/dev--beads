@@ -2,14 +2,18 @@
 
 [Bead Pages](../README.md) / [dev-4f.1](dev-4f.1.md) / dev-4f.1.8
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.dev-4f.plan](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-4f.plan.md) · **Assignee:** `dev-4f.1.8` · **Size:** medium
-**Created:** 2026-12-30 16:19:54 EST
+**Created:** 2026-12-30 16:19:54 EST · **Closed:** 2026-12-31 00:06:39 EST
 **Plan:** [202612/swarm\_blocks.md](https://github.com/bugyi-life/dev--plans/blob/main/202612/swarm_blocks.md)
 
 ## Description
 
 compile: turn the planned agents into a launchable task swarm with safe names, member and owner prompts, and per-member retry.
+
+## Notes
+
+[2026-12-31T05:06:39Z · dev-4f.1.8] Implemented task swarm launch through ResearchPromptPlan in +sase. Verified real name reservation and runner metadata, owner delivery and wait results, partial rollback, retry names, worker/swarm transitions and refusals including fingerprint drift. No epic symbols remain. The repository check passed lint, validation and docs, then reported 15,397 passed, 13 skipped and two runner boot fixture failures. Updated only those fixtures to include swarm_owner. Both failures passed on rerun, as did all 483 focused tests with current research plugin source. Ruff and formatting passed. The full suite was not repeated after the fixture correction.
 
 ## Dependencies
 
@@ -23,3 +27,15 @@ compile: turn the planned agents into a launchable task swarm with safe names, m
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-4f.1.8](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.8/README.md) | [dev-4f.1.8](dev-4f.1.8.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-4f.1.4][1] | Sibling phase context for the plan phase | 1 |
+
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.4/README.md
+
+<!-- sase:referenced-by:end -->

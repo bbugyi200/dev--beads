@@ -21,7 +21,7 @@ waits: after a fork, a bare %wait waits for every variant instead of the last on
 
 ## Dependencies
 
-- **Blocks:** [dev-4f.1.8](dev-4f.1.8.md) ◐ · ⧖ 2026-12-30
+- **Blocks:** [dev-4f.1.8](dev-4f.1.8.md) ✓ · ⧖ 2026-12-30
 
 ## Agents
 
@@ -36,7 +36,9 @@ waits: after a fork, a bare %wait waits for every variant instead of the last on
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-4f.1.2][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:dev-4f.1.4][2] | Sibling phase context for the plan phase | 2 |
 
 [1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.2/README.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.4/README.md
 
 <!-- sase:referenced-by:end -->

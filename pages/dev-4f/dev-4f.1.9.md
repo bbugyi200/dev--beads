@@ -14,7 +14,7 @@ returns: refuse a return or a close from a swarm member that is not the owner.
 ## Dependencies
 
 - **Blocks:** [dev-4f.1.11](dev-4f.1.11.md) ◐ · ⧖ 2026-12-30
-- **Depends on:** [dev-4f.1.8](dev-4f.1.8.md) ◐ · ⧖ 2026-12-30
+- **Depends on:** [dev-4f.1.8](dev-4f.1.8.md) ✓ · ⧖ 2026-12-30
 
 ## Agents
 

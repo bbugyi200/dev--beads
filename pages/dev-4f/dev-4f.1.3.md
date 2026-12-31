@@ -35,9 +35,11 @@ shape: one core function that finds a swarm's owner or its loose ends, plus an o
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-4f.1.3][1] | Need the phase scope and design file | 1 |
-| read-by | [agent:dev-4f.1.6][2] | Determine whether the core phase already documented the ten base SASE block test mismatches | 1 |
+| read-by | [agent:dev-4f.1.4][2] | Sibling phase context for the plan phase | 3 |
+| read-by | [agent:dev-4f.1.6][3] | Determine whether the core phase already documented the ten base SASE block test mismatches | 1 |
 
 [1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.3/README.md
-[2]: https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-4f.1.6.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.4/README.md
+[3]: https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-4f.1.6.md
 
 <!-- sase:referenced-by:end -->
