@@ -22,7 +22,7 @@ show: the FOLLOWERS section and followers[] JSON, with results hidden from agent
 ## Dependencies
 
 - **Depends on:** [dev-4s.1.3](dev-4s.1.3.md) ✓ · ⧖ 2026-12-30
-- **Blocks:** [dev-4s.1.5](dev-4s.1.5.md) ◐ · ⧖ 2026-12-30
+- **Blocks:** [dev-4s.1.5](dev-4s.1.5.md) ✓ · ⧖ 2026-12-30
 - **Blocks:** [dev-4s.1.7](dev-4s.1.7.md) ◐ · ⧖ 2026-12-30
 
 ## Agents
@@ -30,3 +30,15 @@ show: the FOLLOWERS section and followers[] JSON, with results hidden from agent
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-4s.1.4](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.4/README.md) | [dev-4s.1.4](dev-4s.1.4.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-4s.1.4][1] | Check for changes before closing | 2 |
+
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.4/README.md
+
+<!-- sase:referenced-by:end -->

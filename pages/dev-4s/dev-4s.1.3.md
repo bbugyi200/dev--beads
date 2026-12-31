@@ -42,7 +42,9 @@ follow: record follows at launch, send people's changes to followers, and never 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-4s.1.3][1] | Check for changes before closing | 4 |
+| read-by | [agent:dev-4s.1.4][2] | See what the previous phase landed | 3 |
 
 [1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.3/README.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.4/README.md
 
 <!-- sase:referenced-by:end -->

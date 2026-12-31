@@ -33,10 +33,12 @@ launch: start each agent's change record at the bead text its prompt was built f
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-4s.1.1--1][1] | Check bead state, requirements, and notes before closing | 1 |
 | read-by | [agent:dev-4s.1.3][2] | What landed | 1 |
-| read-by | [agent:dev-4s.1.6][3] | Check sibling state before the core change | 1 |
+| read-by | [agent:dev-4s.1.4][3] | See what earlier phases landed | 2 |
+| read-by | [agent:dev-4s.1.6][4] | Check sibling state before the core change | 1 |
 
 [1]: https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-4s.1.1.md
 [2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.3/README.md
-[3]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.6/README.md
+[3]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.4/README.md
+[4]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.6/README.md
 
 <!-- sase:referenced-by:end -->

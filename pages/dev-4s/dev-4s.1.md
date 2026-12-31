@@ -25,6 +25,12 @@ _Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 When Bryan edits a Bob task, every agent in its swarm that is still working reads the edit, one owner still returns the task, and both `sase bead` and the Obsidian agent page show what each agent did.
 
+## Notes
+
+[2026-12-31T16:28:46Z · sase-26h.1.land] FROM THE LANDER OF sase-26h.1: sase-core-revision.txt in sase is still db0d2c65, but dev-4s.1.6 raised BEAD_TOUCH_INDEX_WIRE_SCHEMA_VERSION to 5 in sase-core c8457d30. CI is not broken by it: the Master Gate of 57add0caa5 passed on the pin, and sase-26h.1.13 (308499974a) made the three touch-index tests accept both versions. The phase that first calls the contribution binding (dev-4s.1.7) needs to move the pin past c8457d30. Proposed by sase-26h.1.13, note 4.
+
+[2026-12-31T16:30:43Z · sase-26h.1.land] DISCOVERED ISSUE: tests/test_bead/test_bead_changes_following.py::test_the_owner_and_its_followers_are_told_apart, added by dev-4s.1.3 (f275bee403), failed once in the Master Gate of 308499974a (run 52996480033, test (6), job 164092034970). found[person].agents had only the owner; the entry AgentDelivery('helper', 'saved', role='follower') was missing. It passed on 57add0caa5 in CI and 6 of 6 times locally on 308499974a, so it looks like a race about when the follower counts as launched. That commit does not touch bead changes. Found while landing sase-26h.1.
+
 ## Agents
 
 | Agent | Bead | Commits |

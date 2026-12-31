@@ -33,10 +33,12 @@ roles: give each change record an owner or follower role, and make the existing 
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-4s.1.2][1] | Need the phase scope and design file | 2 |
 | read-by | [agent:dev-4s.1.3][2] | What landed | 1 |
-| read-by | [agent:dev-4s.1.6][3] | Check sibling state before the core change | 1 |
+| read-by | [agent:dev-4s.1.4][3] | See notes | 2 |
+| read-by | [agent:dev-4s.1.6][4] | Check sibling state before the core change | 1 |
 
 [1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.2/README.md
 [2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.3/README.md
-[3]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.6/README.md
+[3]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.4/README.md
+[4]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.6/README.md
 
 <!-- sase:referenced-by:end -->
