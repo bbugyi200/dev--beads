@@ -13,7 +13,7 @@ follow: record follows at launch, send people's changes to followers, and never 
 
 ## Dependencies
 
-- **Depends on:** [dev-4s.1.1](dev-4s.1.1.md) ◐ · ⧖ 2026-12-30
+- **Depends on:** [dev-4s.1.1](dev-4s.1.1.md) ✓ · ⧖ 2026-12-30
 - **Depends on:** [dev-4s.1.2](dev-4s.1.2.md) ✓ · ⧖ 2026-12-30
 - **Blocks:** [dev-4s.1.4](dev-4s.1.4.md) ◐ · ⧖ 2026-12-30
 

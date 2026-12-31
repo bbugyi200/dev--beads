@@ -2,14 +2,18 @@
 
 [Bead Pages](../README.md) / [dev-4s.1](dev-4s.1.md) / dev-4s.1.1
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.dev-4s.plan](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-4s.plan.md) · **Assignee:** `dev-4s.1.1` · **Size:** small
-**Created:** 2026-12-30 23:09:53 EST
+**Created:** 2026-12-30 23:09:53 EST · **Closed:** 2026-12-31 01:20:23 EST
 **Plan:** [202612/bead\_followers.md](https://github.com/bugyi-life/dev--plans/blob/main/202612/bead_followers.md)
 
 ## Description
 
 launch: start each agent's change record at the bead text its prompt was built from, so an edit made while it waits is reported.
+
+## Notes
+
+[2026-12-31T06:20:23Z · dev-4s.1.1--1] Implemented launch-time bead change baseline seeding for task launches in sase (bead_changes_facade.py, session.py, cli_work_task.py, docs/reference/work-units/bead-changes.md, tests/test_bead/test_bead_changes_launch.py). Verified with 17 new unit/integration tests, 329 focused tests across 17 tests/test_bead/ suites, and full sase tool run check (run 3ea35159bb845fdb9b81dd6aee5db6fb, exit 0, all lint/fmt/docs/validation gates + 915 scoped test files passed). Confirmed no --epic-symbol entries for dev-4s.1.1.
 
 ## Dependencies
 

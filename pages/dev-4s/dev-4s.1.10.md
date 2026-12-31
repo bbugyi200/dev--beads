@@ -14,7 +14,7 @@ card: add a count such as 7 agents to the card's host facts.
 ## Dependencies
 
 - **Blocks:** [dev-4s.1.11](dev-4s.1.11.md) ◐ · ⧖ 2026-12-30
-- **Depends on:** [dev-4s.1.8](dev-4s.1.8.md) ◐ · ⧖ 2026-12-30
+- **Depends on:** [dev-4s.1.8](dev-4s.1.8.md) ✓ · ⧖ 2026-12-30
 
 ## Agents
 
