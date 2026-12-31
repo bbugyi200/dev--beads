@@ -34,7 +34,9 @@ lineage: make both redo checks in sase-bob look only at links to other beads.
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-48.1.1][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:dev-48.1.7][2] | Check phase notes and outcomes before writing e2e proof tests | 1 |
 
 [1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-48.1.1/README.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-48.1.7/README.md
 
 <!-- sase:referenced-by:end -->

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / dev-48
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-48.plan` · **Size:** large
-**Created:** 2026-12-30 07:52:57 EST
+**Created:** 2026-12-30 07:52:57 EST · **Closed:** 2026-12-30 19:19:38 EST
 
 <!-- sase:links:start -->
 
@@ -79,8 +79,8 @@ Before you recommend or plan anything that touches a linked task, check for its 
 
 ```mermaid
 flowchart TD
-    n0["dev-48: We should also encourage agents to link beads directly to research files that inspired the work (with a good link description)! [in_progress]"]
-    n1["dev-48.1: Show the research behind a plan or bead, and why it matters [in_progress]"]
+    n0["dev-48: We should also encourage agents to link beads directly to research files that inspired the work (with a good link description)! [closed]"]
+    n1["dev-48.1: Show the research behind a plan or bead, and why it matters [closed]"]
     n2["dev-48.1.1: Let a Bob redo ignore research links (sase-bob) [closed]"]
     n3["dev-48.1.2: Accept research with a reason on every plan tier (sase-core) [closed]"]
     n4["dev-48.1.3: Read, link and check a plan's research (sase) [closed]"]

@@ -43,9 +43,11 @@ plans: one shared parser, the reason on the derived link, and checks for missing
 | read-by | [agent:dev-48.1.3][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:dev-48.1.4][2] | Need what the previous phase landed | 2 |
 | read-by | [agent:dev-48.1.5][3] | Baseline read time | 3 |
+| read-by | [agent:dev-48.1.7][4] | Check phase notes and outcomes before writing e2e proof tests | 1 |
 
 [1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-48.1.3/README.md
 [2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-48.1.4/README.md
 [3]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-48.1.5/README.md
+[4]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-48.1.7/README.md
 
 <!-- sase:referenced-by:end -->

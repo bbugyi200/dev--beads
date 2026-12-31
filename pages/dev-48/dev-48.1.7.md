@@ -27,3 +27,15 @@ proof: end-to-end tests from an approved plan to the bead, a second checkout, a 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-48.1.7](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-48.1.7/README.md) | [dev-48.1.7](dev-48.1.7.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-48.1.7][1] | Check current bead state and notes before closing | 2 |
+
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-48.1.7/README.md
+
+<!-- sase:referenced-by:end -->

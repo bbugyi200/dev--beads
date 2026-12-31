@@ -37,7 +37,9 @@ beads: the RESEARCH section in text and JSON, a checked bead-to-research link, a
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-48.1.5][1] | Check the new RESEARCH section on a phase | 3 |
+| read-by | [agent:dev-48.1.7][2] | Check phase notes and outcomes before writing e2e proof tests | 1 |
 
 [1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-48.1.5/README.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-48.1.7/README.md
 
 <!-- sase:referenced-by:end -->

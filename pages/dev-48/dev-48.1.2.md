@@ -35,8 +35,10 @@ field: add optional research entries with a ref and a reason to tales and epics 
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-48.1.2][1] | Need the phase scope and design file | 2 |
 | read-by | [agent:dev-48.1.3][2] | See what the core phase delivered | 1 |
+| read-by | [agent:dev-48.1.7][3] | Check phase notes and outcomes before writing e2e proof tests | 1 |
 
 [1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-48.1.2/README.md
 [2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-48.1.3/README.md
+[3]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-48.1.7/README.md
 
 <!-- sase:referenced-by:end -->

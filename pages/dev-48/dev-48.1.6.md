@@ -35,7 +35,9 @@ prompts: move the swarm planner to the research field, add the lead's bead link,
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-48.1.6--1][1] | Verify current phase bead state, scope, and notes before closing | 1 |
+| read-by | [agent:dev-48.1.7][2] | Check phase notes and outcomes before writing e2e proof tests | 1 |
 
 [1]: https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-48.1.6.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-48.1.7/README.md
 
 <!-- sase:referenced-by:end -->
