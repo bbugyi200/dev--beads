@@ -112,7 +112,7 @@ flowchart TD
     n11["dev-4f.1.6: Prove the saved-diff path (sase) [closed]"]
     n12["dev-4f.1.7: Give waiting agents a list of results (sase) [closed]"]
     n13["dev-4f.1.8: Launch any supported swarm for a task (sase) [closed]"]
-    n14["dev-4f.1.9: Let only the owner return the task (sase) [in_progress]"]
+    n14["dev-4f.1.9: Let only the owner return the task (sase) [closed]"]
     n0 --> n1
     n1 --> n2
     n1 --> n3
