@@ -42,11 +42,13 @@ plan: one read-only function that turns a block into named agents, an owner, a f
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-4f.1.10][1] | Need what earlier phases landed, for the land phase | 1 |
-| read-by | [agent:dev-4f.1.4][2] | Confirm it closed | 3 |
-| read-by | [agent:dev-4s.1.2][3] | Check how this cross-repo epic handles the host-owned core commit and subsequent SASE pin | 1 |
+| read-by | [agent:dev-4f.1.11][2] | Handoff notes on fingerprint and planning | 1 |
+| read-by | [agent:dev-4f.1.4][3] | Confirm it closed | 3 |
+| read-by | [agent:dev-4s.1.2][4] | Check how this cross-repo epic handles the host-owned core commit and subsequent SASE pin | 1 |
 
 [1]: https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-4f.1.10.md
-[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.4/README.md
-[3]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.2/README.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.11/README.md
+[3]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.4/README.md
+[4]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.2/README.md
 
 <!-- sase:referenced-by:end -->

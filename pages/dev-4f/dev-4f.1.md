@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/swarm_blocks.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 5 automatic references — see [Referenced By](#referenced-by)._
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bugyi-life/dev--plans/blob/main/202612/swarm_blocks.md
 
@@ -45,14 +45,16 @@ A Bob task's sase block can start several agents, the preview shows who runs and
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-4f.1.1][1] | Need parent epic context and any notes or epic symbols | 1 |
 | read-by | [agent:dev-4f.1.10][2] | Need epic notes and sibling phase status | 1 |
-| read-by | [agent:dev-4f.1.2][3] | Need parent epic context and sibling phase status | 1 |
-| read-by | [agent:dev-4s.cld][4] | Check status of the swarm epic followers build on | 1 |
-| read-by | [agent:dev-4s.final][5] | Check the state of the swarm blocks epic | 1 |
+| read-by | [agent:dev-4f.1.11][3] | Epic notes for launch phase | 1 |
+| read-by | [agent:dev-4f.1.2][4] | Need parent epic context and sibling phase status | 1 |
+| read-by | [agent:dev-4s.cld][5] | Check status of the swarm epic followers build on | 1 |
+| read-by | [agent:dev-4s.final][6] | Check the state of the swarm blocks epic | 1 |
 
 [1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.1/README.md
 [2]: https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-4f.1.10.md
-[3]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.2/README.md
-[4]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.cld/README.md
-[5]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.final/README.md
+[3]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.11/README.md
+[4]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.2/README.md
+[5]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.cld/README.md
+[6]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.final/README.md
 
 <!-- sase:referenced-by:end -->

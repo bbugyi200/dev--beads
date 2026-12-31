@@ -36,14 +36,16 @@ returns: refuse a return or a close from a swarm member that is not the owner.
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:dev-4f.1.9--1][1] | Confirm bead state, notes, and any updates before closing | 2 |
-| read-by | [agent:dev-4s.1.2][2] | Check sponsor intent and overlapping swarm work before implementing dev-4s.1.2 | 1 |
-| read-by | [agent:dev-4s.1.3][3] | Overlapping owner check changes | 1 |
-| read-by | [agent:dev-4s.final][4] | Follower role overlaps the owner check phase | 1 |
+| read-by | [agent:dev-4f.1.11][1] | Upstream ownership handoff notes | 1 |
+| read-by | [agent:dev-4f.1.9--1][2] | Confirm bead state, notes, and any updates before closing | 2 |
+| read-by | [agent:dev-4s.1.2][3] | Check sponsor intent and overlapping swarm work before implementing dev-4s.1.2 | 1 |
+| read-by | [agent:dev-4s.1.3][4] | Overlapping owner check changes | 1 |
+| read-by | [agent:dev-4s.final][5] | Follower role overlaps the owner check phase | 1 |
 
-[1]: https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-4f.1.9.md
-[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.2/README.md
-[3]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.3/README.md
-[4]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.final/README.md
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.11/README.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-4f.1.9.md
+[3]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.2/README.md
+[4]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.3/README.md
+[5]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.final/README.md
 
 <!-- sase:referenced-by:end -->

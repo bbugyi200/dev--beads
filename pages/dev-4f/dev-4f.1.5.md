@@ -39,10 +39,12 @@ preview: sase bob preview lists each step, agent, model and the owner, or says w
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:dev-4f.1.4][1] | Sibling phase context for the plan phase | 1 |
-| read-by | [agent:dev-4f.1.5--2][2] | Check phase details and existing notes before adding handoff note and closing | 1 |
+| read-by | [agent:dev-4f.1.11][1] | Upstream preview phase handoff notes | 1 |
+| read-by | [agent:dev-4f.1.4][2] | Sibling phase context for the plan phase | 1 |
+| read-by | [agent:dev-4f.1.5--2][3] | Check phase details and existing notes before adding handoff note and closing | 1 |
 
-[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.4/README.md
-[2]: https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-4f.1.5.md
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.11/README.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.4/README.md
+[3]: https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-4f.1.5.md
 
 <!-- sase:referenced-by:end -->

@@ -103,7 +103,7 @@ flowchart TD
     n2["dev-4f.1.1: Refuse blocks that run as the wrong thing (sase-core, sase) [closed]"]
     n3["dev-4f.1.10: Add the land agent and its macro (sase) [closed]"]
     n4["dev-4f.1.11: Launch swarms from Bob tasks, switched off (sase-bob) [closed]"]
-    n5["dev-4f.1.12: Follow a swarm on one card (sase, sase-bob) [in_progress]"]
+    n5["dev-4f.1.12: Follow a swarm on one card (sase, sase-bob) [closed]"]
     n6["dev-4f.1.13: Prove the eight cases and turn it on (sase-bob, sase-core) [in_progress]"]
     n7["dev-4f.1.2: Make a bare %wait cover the whole previous step (sase) [closed]"]
     n8["dev-4f.1.3: Add the one-owner rule to the core (sase-core) [closed]"]
