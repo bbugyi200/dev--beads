@@ -1,0 +1,12 @@
+# Bead: dev-4y.1 — Daily numbers in Bob notes
+
+[Bead Pages](../README.md) / [dev-4y](README.md) / dev-4y.1
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.dev-4y.plan](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-4y.plan.md) · **Assignee:** `dev-4y.1.land`
+**Created:** 2026-12-31 14:18:17 EST
+**Plan:** [202612/bob\_daily\_numbers.md](https://github.com/bugyi-life/dev--plans/blob/main/202612/bob_daily_numbers.md)
+
+## Description
+
+Every finished day's note holds its SASE commits, approved plans, and Bob beads opened and closed as plain whole numbers, collected overnight from a configurable list. Daily and period notes show those numbers in one tinted band, periods add them up, and a number Bob could not collect is shown as missing, never as zero.
