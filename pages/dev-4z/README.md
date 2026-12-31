@@ -2,9 +2,25 @@
 
 [Bead Pages](../README.md) / dev-4z
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-4z` · **Size:** large
 **Created:** 2026-12-31 13:44:24 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/agent_card_keymap.md][1] | approved plan for this task |
+| related | [bead:dev-52][2] | The Evidence rows of dev-4z copy a command for file: items until this exists |
+| related | [bead:dev-53][3] | Records the decision behind the key that dev-4z shipped |
+
+[1]: https://github.com/bugyi-life/dev--plans/blob/main/202612/agent_card_keymap.md
+[2]: https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-52/README.md
+[3]: https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-53/README.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -49,5 +65,11 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["dev-4z: Agent Card Keymap [open]"]
+    n0["dev-4z: Agent Card Keymap [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.dev-4z](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-4z.md) | [dev-4z](README.md) | 0 |
