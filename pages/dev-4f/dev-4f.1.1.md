@@ -21,7 +21,7 @@ guard: refuse undeclared macro swarms, script guards and processes in a block, a
 
 ## Dependencies
 
-- **Blocks:** [dev-4f.1.3](dev-4f.1.3.md) ◐ · ⧖ 2026-12-30
+- **Blocks:** [dev-4f.1.3](dev-4f.1.3.md) ✓ · ⧖ 2026-12-30
 - **Blocks:** [dev-4f.1.6](dev-4f.1.6.md) ◐ · ⧖ 2026-12-30
 
 ## Agents
@@ -36,8 +36,10 @@ guard: refuse undeclared macro swarms, script guards and processes in a block, a
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:dev-4f.1.2][1] | Check if sibling phase hit the same clean-base bead rebase test failure | 1 |
+| read-by | [agent:dev-4f.1.1][1] | Verify PROPOSED FOLLOW-UP notes formatting on dev-4f.1.1 | 6 |
+| read-by | [agent:dev-4f.1.2][2] | Check if sibling phase hit the same clean-base bead rebase test failure | 1 |
 
-[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.2/README.md
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.1/README.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.2/README.md
 
 <!-- sase:referenced-by:end -->

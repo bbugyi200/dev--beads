@@ -2,14 +2,20 @@
 
 [Bead Pages](../README.md) / [dev-4f.1](dev-4f.1.md) / dev-4f.1.3
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.dev-4f.plan](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-4f.plan.md) · **Assignee:** `dev-4f.1.3` · **Size:** medium
-**Created:** 2026-12-30 16:19:54 EST
+**Created:** 2026-12-30 16:19:54 EST · **Closed:** 2026-12-30 19:16:51 EST
 **Plan:** [202612/swarm\_blocks.md](https://github.com/bugyi-life/dev--plans/blob/main/202612/swarm_blocks.md)
 
 ## Description
 
 shape: one core function that finds a swarm's owner or its loose ends, plus an opt-in block analysis that allows swarms.
+
+## Notes
+
+[2026-12-30T23:56:40Z · dev-4f.1.3] PROPOSED FOLLOW-UP: Existing flake dev-13 recurred in sase-core — check ee9406ae4783092ba4d01ca023b4bbc0 failed only telemetry::timeout_tests::tool_run_show_releases_gil_while_waiting (145.167754 ms vs 100 ms), then the isolated test passed immediately on the unchanged tree. No new task needed.
+
+[2026-12-31T00:16:51Z · dev-4f.1.3] Implemented the one-owner rule and opt-in swarm block analysis in sase-core. For the planner, ratchet the core pin after this lands and call analyze_swarm_shape({"agents": [{"name": "...", "step": 1, "wait_for": [...]}]}) for undeclared swarms only. It returns owner or loose_ends, waves, external_waits, and problems with code. analyze_sase_block accepts allow_swarms (default false) and reports step_count and fork_count including known macro bodies. Verified all 33,867 ordered graphs of one to six agents, invalid graphs, external waits, compact forks, per-step models, restrictions, declared swarm compatibility and PyO3 round trips. Full sase tool run check f0af3b0023005be5bccececc264aa896 passed on the unchanged tree after the dev-13 flake. git diff --check passed and epic-symbols found no entries.
 
 ## Dependencies
 

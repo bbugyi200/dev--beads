@@ -13,7 +13,7 @@ plan: one read-only function that turns a block into named agents, an owner, a f
 
 ## Dependencies
 
-- **Depends on:** [dev-4f.1.3](dev-4f.1.3.md) ◐ · ⧖ 2026-12-30
+- **Depends on:** [dev-4f.1.3](dev-4f.1.3.md) ✓ · ⧖ 2026-12-30
 - **Blocks:** [dev-4f.1.5](dev-4f.1.5.md) ◐ · ⧖ 2026-12-30
 - **Blocks:** [dev-4f.1.8](dev-4f.1.8.md) ◐ · ⧖ 2026-12-30
 

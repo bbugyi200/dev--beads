@@ -17,7 +17,7 @@
 | related | [bead:dev-4g][3] | dev-4g — mentions → dev-4f |
 | related | [bead:dev-4h][4] | dev-4h — mentions → dev-4f |
 
-_Plus 6 automatic references — see [Referenced By](#referenced-by)._
+_Plus 7 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bugyi-life/dev--plans/blob/main/202612/swarm_blocks.md
 [2]: https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-2a/README.md
@@ -104,7 +104,7 @@ flowchart TD
     n5["dev-4f.1.12: Follow a swarm on one card (sase, sase-bob) [in_progress]"]
     n6["dev-4f.1.13: Prove the eight cases and turn it on (sase-bob, sase-core) [in_progress]"]
     n7["dev-4f.1.2: Make a bare %wait cover the whole previous step (sase) [closed]"]
-    n8["dev-4f.1.3: Add the one-owner rule to the core (sase-core) [in_progress]"]
+    n8["dev-4f.1.3: Add the one-owner rule to the core (sase-core) [closed]"]
     n9["dev-4f.1.4: Plan a block's agents without starting any (sase) [in_progress]"]
     n10["dev-4f.1.5: Show the agents before launch (sase-bob) [in_progress]"]
     n11["dev-4f.1.6: Prove the saved-diff path (sase) [in_progress]"]
@@ -167,18 +167,20 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:dev-4f.cdx][1] | Confirm constraints and linked predecessor IDs for independent research | 2 |
-| read-by | [agent:dev-4f.cld][2] | Task context for swarm-blocks research | 1 |
-| read-by | [agent:dev-4f.final][3] | Read the sponsoring task brief | 1 |
-| read-by | [agent:dev-4f.gem][4] | Check full bead dev-4f details and linked tasks | 1 |
-| read-by | [agent:dev-4f.grk][5] | Read swarm-blocks task brief and linked context | 1 |
-| read-by | [agent:dev-4h][6] | Check whether swarms work can fix approval; linked from dev-4h | 1 |
+| read-by | [agent:dev-4f.1.1][1] | Sponsor bead for epic dev-4f.1; need context | 1 |
+| read-by | [agent:dev-4f.cdx][2] | Confirm constraints and linked predecessor IDs for independent research | 2 |
+| read-by | [agent:dev-4f.cld][3] | Task context for swarm-blocks research | 1 |
+| read-by | [agent:dev-4f.final][4] | Read the sponsoring task brief | 1 |
+| read-by | [agent:dev-4f.gem][5] | Check full bead dev-4f details and linked tasks | 1 |
+| read-by | [agent:dev-4f.grk][6] | Read swarm-blocks task brief and linked context | 1 |
+| read-by | [agent:dev-4h][7] | Check whether swarms work can fix approval; linked from dev-4h | 1 |
 
-[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.cdx/README.md
-[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.cld/README.md
-[3]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.final/README.md
-[4]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.gem/README.md
-[5]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.grk/README.md
-[6]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4h/README.md
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.1/README.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.cdx/README.md
+[3]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.cld/README.md
+[4]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.final/README.md
+[5]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.gem/README.md
+[6]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.grk/README.md
+[7]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4h/README.md
 
 <!-- sase:referenced-by:end -->

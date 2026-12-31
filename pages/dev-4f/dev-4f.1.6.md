@@ -11,6 +11,10 @@
 
 save: record one saved diff per code repository, keep committing to sidecars, and prove the path end to end.
 
+## Notes
+
+[2026-12-30T23:29:38Z · dev-4f.1.6] Sandbox proof passed with a stub model and real host finalizers/stitch subprocesses. Both agents changed README.md with the same frozen filename second and added a binary file. The first also changed a linked repo and wrote a research report. All three patches applied to their clean bases and the report reached its bare remote as a commit. For results, read commit_results.json rows with method=create_proposal, repo_name (main or opened name), cwd, diff_path (absolute), diff_sha256, run_id and repository_digest. Skip ordinary commit diff snapshots. Cleanup/retry, corrupt proof and protected-path tests passed. Repository check and live LaunchApproval proof still pending.
+
 ## Dependencies
 
 - **Depends on:** [dev-4f.1.1](dev-4f.1.1.md) ✓ · ⧖ 2026-12-30
