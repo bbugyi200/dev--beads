@@ -13,7 +13,7 @@ contribute: collect outcome, commits, diffs and reports when a follower ends, ad
 
 ## Dependencies
 
-- **Depends on:** [dev-4s.1.4](dev-4s.1.4.md) ◐ · ⧖ 2026-12-30
+- **Depends on:** [dev-4s.1.4](dev-4s.1.4.md) ✓ · ⧖ 2026-12-30
 - **Depends on:** [dev-4s.1.6](dev-4s.1.6.md) ✓ · ⧖ 2026-12-30
 - **Blocks:** [dev-4s.1.9](dev-4s.1.9.md) ◐ · ⧖ 2026-12-30
 

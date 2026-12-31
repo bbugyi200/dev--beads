@@ -14,7 +14,7 @@ tidy: one line per note instead of one per agent, one reply sentence per edit, a
 ## Dependencies
 
 - **Blocks:** [dev-4s.1.11](dev-4s.1.11.md) ◐ · ⧖ 2026-12-30
-- **Depends on:** [dev-4s.1.4](dev-4s.1.4.md) ◐ · ⧖ 2026-12-30
+- **Depends on:** [dev-4s.1.4](dev-4s.1.4.md) ✓ · ⧖ 2026-12-30
 
 ## Agents
 
