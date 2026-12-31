@@ -14,3 +14,9 @@ bead-counts: add the read-only `sase bob stats` command to sase-bob, which count
 ## Dependencies
 
 - **Blocks:** [dev-4y.1.5](dev-4y.1.5.md) ◐ · ⧖ 2026-12-31
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.dev-4y.1.1](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-4y.1.1/README.md) | [dev-4y.1.1](dev-4y.1.1.md) | 0 |

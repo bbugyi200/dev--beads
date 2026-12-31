@@ -15,3 +15,9 @@ band: paint the tinted numbers band under the six facts on daily and period stri
 
 - **Depends on:** [dev-4y.1.3](dev-4y.1.3.md) ◐ · ⧖ 2026-12-31
 - **Blocks:** [dev-4y.1.5](dev-4y.1.5.md) ◐ · ⧖ 2026-12-31
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.dev-4y.1.4](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-4y.1.4/README.md) | [dev-4y.1.4](dev-4y.1.4.md) | 0 |
