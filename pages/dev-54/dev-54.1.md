@@ -1,0 +1,12 @@
+# Bead: dev-54.1 — Average capacity as a daily tally
+
+[Bead Pages](../README.md) / [dev-54](README.md) / dev-54.1
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.dev-54--review](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-54.md) · **Assignee:** `dev-54.1.land`
+**Created:** 2026-12-31 15:52:48 EST
+**Plan:** [202612/daily\_capacity\_tally.md](https://github.com/bugyi-life/dev--plans/blob/main/202612/daily_capacity_tally.md)
+
+## Description
+
+Every finished day's note holds the average share of agent capacity in use across all machines, how many agents had to queue, and for how long. Daily and period notes show it as the capture panel's capacity chip, with the same colors. A period shows the mean of its days, and a day Bob could not measure is shown as missing, never as zero.
