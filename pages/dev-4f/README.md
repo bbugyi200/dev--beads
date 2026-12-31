@@ -94,6 +94,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 Before you recommend or plan anything that touches a linked task, check for its approved plans with `sase bead read <bead> -r "<why>"`. A row may omit a plan or predate its approval. Open a plan with `sase artifact read -p <project> <plan ref> "<why>"`.
 
+## Notes
+
+[2026-12-31T17:12:44Z · bob-dispatch] Linked since dispatch, for context.
+
+\```text
+Other tasks, for context. They are not part of this one.
+
+“Review the "swarm" glossary term!” — depends on → this task
+  blocked
+\```
+
 ## Lineage
 
 ```mermaid
@@ -104,7 +115,7 @@ flowchart TD
     n3["dev-4f.1.10: Add the land agent and its macro (sase) [closed]"]
     n4["dev-4f.1.11: Launch swarms from Bob tasks, switched off (sase-bob) [closed]"]
     n5["dev-4f.1.12: Follow a swarm on one card (sase, sase-bob) [closed]"]
-    n6["dev-4f.1.13: Prove the eight cases and turn it on (sase-bob, sase-core) [in_progress]"]
+    n6["dev-4f.1.13: Prove the eight cases and turn it on (sase-bob, sase-core) [closed]"]
     n7["dev-4f.1.2: Make a bare %wait cover the whole previous step (sase) [closed]"]
     n8["dev-4f.1.3: Add the one-owner rule to the core (sase-core) [closed]"]
     n9["dev-4f.1.4: Plan a block's agents without starting any (sase) [closed]"]

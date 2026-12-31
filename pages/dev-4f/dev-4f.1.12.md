@@ -20,7 +20,7 @@ track: one agent note per swarm with progress, questions from any member, a name
 ## Dependencies
 
 - **Depends on:** [dev-4f.1.11](dev-4f.1.11.md) ✓ · ⧖ 2026-12-30
-- **Blocks:** [dev-4f.1.13](dev-4f.1.13.md) ◐ · ⧖ 2026-12-30
+- **Blocks:** [dev-4f.1.13](dev-4f.1.13.md) ✓ · ⧖ 2026-12-30
 
 ## Agents
 
@@ -35,13 +35,15 @@ track: one agent note per swarm with progress, questions from any member, a name
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-4f.1.11][1] | Write the handoff for the next phase | 1 |
-| read-by | [agent:dev-4s.1.2][2] | Check sponsor intent and overlapping swarm work before implementing dev-4s.1.2 | 1 |
-| read-by | [agent:dev-4s.1.8][3] | Neighbor epic also touches agent pages | 1 |
-| read-by | [agent:dev-4s.final][4] | Follower display overlaps the swarm lookup phase | 1 |
+| read-by | [agent:dev-4f.1.12][2] | Need the phase scope and design file | 2 |
+| read-by | [agent:dev-4s.1.2][3] | Check sponsor intent and overlapping swarm work before implementing dev-4s.1.2 | 1 |
+| read-by | [agent:dev-4s.1.8][4] | Neighbor epic also touches agent pages | 1 |
+| read-by | [agent:dev-4s.final][5] | Follower display overlaps the swarm lookup phase | 1 |
 
 [1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.11/README.md
-[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.2/README.md
-[3]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.8/README.md
-[4]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.final/README.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.12/README.md
+[3]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.2/README.md
+[4]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.8/README.md
+[5]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.final/README.md
 
 <!-- sase:referenced-by:end -->
