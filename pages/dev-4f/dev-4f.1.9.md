@@ -21,3 +21,15 @@ returns: refuse a return or a close from a swarm member that is not the owner.
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-4f.1.9](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.9/README.md) | [dev-4f.1.9](dev-4f.1.9.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-4s.final][1] | Follower role overlaps the owner check phase | 1 |
+
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.final/README.md
+
+<!-- sase:referenced-by:end -->

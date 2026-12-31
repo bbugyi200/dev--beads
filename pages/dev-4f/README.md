@@ -18,7 +18,7 @@
 | related | [bead:dev-4h][4] | dev-4h — mentions → dev-4f |
 | related | [bead:dev-4s][5] | dev-4s — inspired by → dev-4f · The idea came from the other task; neither one waits on the other. |
 
-_Plus 13 automatic references — see [Referenced By](#referenced-by)._
+_Plus 14 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bugyi-life/dev--plans/blob/main/202612/swarm_blocks.md
 [2]: https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-2a/README.md
@@ -107,7 +107,7 @@ flowchart TD
     n6["dev-4f.1.13: Prove the eight cases and turn it on (sase-bob, sase-core) [in_progress]"]
     n7["dev-4f.1.2: Make a bare %wait cover the whole previous step (sase) [closed]"]
     n8["dev-4f.1.3: Add the one-owner rule to the core (sase-core) [closed]"]
-    n9["dev-4f.1.4: Plan a block's agents without starting any (sase) [in_progress]"]
+    n9["dev-4f.1.4: Plan a block's agents without starting any (sase) [closed]"]
     n10["dev-4f.1.5: Show the agents before launch (sase-bob) [in_progress]"]
     n11["dev-4f.1.6: Prove the saved-diff path (sase) [closed]"]
     n12["dev-4f.1.7: Give waiting agents a list of results (sase) [closed]"]
@@ -180,8 +180,9 @@ flowchart TD
 | read-by | [agent:dev-4h][9] | Check whether swarms work can fix approval; linked from dev-4h | 1 |
 | read-by | [agent:dev-4s.cdx][10] | Check approved swarm launch and owner contracts to avoid duplicating linked work | 1 |
 | read-by | [agent:dev-4s.cld][11] | See JSON shape for followers design | 2 |
-| read-by | [agent:dev-4s.gem][12] | Inspect linked task Swarms in SASE Blocks including its approved plan and research | 1 |
-| read-by | [agent:dev-4s.grk][13] | The followers task was inspired by swarms in sase blocks; need that bead's plan and scope before recommending | 1 |
+| read-by | [agent:dev-4s.final][12] | Linked swarm-blocks task sets the owner rule followers must fit | 2 |
+| read-by | [agent:dev-4s.gem][13] | Inspect linked task Swarms in SASE Blocks including its approved plan and research | 1 |
+| read-by | [agent:dev-4s.grk][14] | The followers task was inspired by swarms in sase blocks; need that bead's plan and scope before recommending | 1 |
 
 [1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.1/README.md
 [2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.3/README.md
@@ -194,7 +195,8 @@ flowchart TD
 [9]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4h/README.md
 [10]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.cdx/README.md
 [11]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.cld/README.md
-[12]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.gem/README.md
-[13]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.grk/README.md
+[12]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.final/README.md
+[13]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.gem/README.md
+[14]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.grk/README.md
 
 <!-- sase:referenced-by:end -->

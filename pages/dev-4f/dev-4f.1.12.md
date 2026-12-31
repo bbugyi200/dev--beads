@@ -21,3 +21,15 @@ track: one agent note per swarm with progress, questions from any member, a name
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-4f.1.12](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.12/README.md) | [dev-4f.1.12](dev-4f.1.12.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-4s.final][1] | Follower display overlaps the swarm lookup phase | 1 |
+
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.final/README.md
+
+<!-- sase:referenced-by:end -->
