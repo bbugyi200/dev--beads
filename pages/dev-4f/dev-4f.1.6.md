@@ -54,10 +54,12 @@ Both agent_meta.json code_identity records and sase version identify host 360206
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:dev-4f.1.6][1] | Need the phase scope and design file | 3 |
-| read-by | [agent:dev-4f.1.7][2] | Need saved diff ledger format from the dependency phase | 2 |
+| read-by | [agent:dev-4f.1.10][1] | Need what earlier phases landed, for the land phase | 1 |
+| read-by | [agent:dev-4f.1.6][2] | Need the phase scope and design file | 3 |
+| read-by | [agent:dev-4f.1.7][3] | Need saved diff ledger format from the dependency phase | 2 |
 
-[1]: https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-4f.1.6.md
-[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.7/README.md
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-4f.1.10.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-4f.1.6.md
+[3]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.7/README.md
 
 <!-- sase:referenced-by:end -->

@@ -108,7 +108,7 @@ flowchart TD
     n7["dev-4f.1.2: Make a bare %wait cover the whole previous step (sase) [closed]"]
     n8["dev-4f.1.3: Add the one-owner rule to the core (sase-core) [closed]"]
     n9["dev-4f.1.4: Plan a block's agents without starting any (sase) [closed]"]
-    n10["dev-4f.1.5: Show the agents before launch (sase-bob) [in_progress]"]
+    n10["dev-4f.1.5: Show the agents before launch (sase-bob) [closed]"]
     n11["dev-4f.1.6: Prove the saved-diff path (sase) [closed]"]
     n12["dev-4f.1.7: Give waiting agents a list of results (sase) [closed]"]
     n13["dev-4f.1.8: Launch any supported swarm for a task (sase) [closed]"]
@@ -149,7 +149,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-4f.1.1](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.1/README.md) | [dev-4f.1.1](dev-4f.1.1.md) | 0 |
-| [bbugyi200.athena.dev-4f.1.10](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.10/README.md) | [dev-4f.1.10](dev-4f.1.10.md) | 0 |
+| [bbugyi200.athena.dev-4f.1.10](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-4f.1.10.md) | [dev-4f.1.10](dev-4f.1.10.md) | 0 |
 | [bbugyi200.athena.dev-4f.1.11](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.11/README.md) | [dev-4f.1.11](dev-4f.1.11.md) | 0 |
 | [bbugyi200.athena.dev-4f.1.12](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.12/README.md) | [dev-4f.1.12](dev-4f.1.12.md) | 0 |
 | [bbugyi200.athena.dev-4f.1.13](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.13/README.md) | [dev-4f.1.13](dev-4f.1.13.md) | 0 |

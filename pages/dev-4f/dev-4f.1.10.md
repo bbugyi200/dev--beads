@@ -29,4 +29,16 @@ land: the land_task tag, the built-in bd/land_task macro, saved diffs for forks,
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.dev-4f.1.10](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.10/README.md) | [dev-4f.1.10](dev-4f.1.10.md) | 0 |
+| [bbugyi200.athena.dev-4f.1.10](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-4f.1.10.md) | [dev-4f.1.10](dev-4f.1.10.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-4f.1.10][1] | Check for changes or new notes before finishing | 2 |
+
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-4f.1.10.md
+
+<!-- sase:referenced-by:end -->

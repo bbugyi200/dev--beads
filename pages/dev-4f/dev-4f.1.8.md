@@ -34,12 +34,14 @@ compile: turn the planned agents into a launchable task swarm with safe names, m
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:dev-4f.1.4][1] | Sibling phase context for the plan phase | 1 |
-| read-by | [agent:dev-4f.1.8][2] | Need the phase scope and design file | 1 |
-| read-by | [agent:dev-4s.1.2][3] | Check sponsor intent and overlapping swarm work before implementing dev-4s.1.2 | 1 |
+| read-by | [agent:dev-4f.1.10][1] | Need what earlier phases landed, for the land phase | 1 |
+| read-by | [agent:dev-4f.1.4][2] | Sibling phase context for the plan phase | 1 |
+| read-by | [agent:dev-4f.1.8][3] | Need the phase scope and design file | 1 |
+| read-by | [agent:dev-4s.1.2][4] | Check sponsor intent and overlapping swarm work before implementing dev-4s.1.2 | 1 |
 
-[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.4/README.md
-[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.8/README.md
-[3]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.2/README.md
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-4f.1.10.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.4/README.md
+[3]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.8/README.md
+[4]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.2/README.md
 
 <!-- sase:referenced-by:end -->
