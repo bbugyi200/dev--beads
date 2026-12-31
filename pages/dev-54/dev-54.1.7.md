@@ -15,3 +15,9 @@ turn_on: verify dev-4y.1.5 is deployed and bob is current on the collecting host
 
 - **Depends on:** [dev-54.1.3](dev-54.1.3.md) ◐ · ⧖ 2026-12-31
 - **Depends on:** [dev-54.1.6](dev-54.1.6.md) ◐ · ⧖ 2026-12-31
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.dev-54.1.7](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-54.1.7/README.md) | [dev-54.1.7](dev-54.1.7.md) | 0 |

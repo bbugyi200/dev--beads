@@ -14,3 +14,9 @@ fleet_day: add `bob agents capacity -d DAY` to bob-cli, which asks every machine
 ## Dependencies
 
 - **Blocks:** [dev-54.1.5](dev-54.1.5.md) ◐ · ⧖ 2026-12-31
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.dev-54.1.4](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-54.1.4/README.md) | [dev-54.1.4](dev-54.1.4.md) | 0 |

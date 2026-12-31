@@ -7,6 +7,24 @@
 **Created:** 2026-12-31 15:52:48 EST
 **Plan:** [202612/daily\_capacity\_tally.md](https://github.com/bugyi-life/dev--plans/blob/main/202612/daily_capacity_tally.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/daily_capacity_tally.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bugyi-life/dev--plans/blob/main/202612/daily_capacity_tally.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Every finished day's note holds the average share of agent capacity in use across all machines, how many agents had to queue, and for how long. Daily and period notes show it as the capture panel's capacity chip, with the same colors. A period shows the mean of its days, and a day Bob could not measure is shown as missing, never as zero.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.dev-54.1.land](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-54.1.land/README.md) | [dev-54.1](dev-54.1.md) | 0 |

@@ -14,3 +14,9 @@ record: save each measured interval once, count queue waits by run and start day
 ## Dependencies
 
 - **Blocks:** [dev-54.1.3](dev-54.1.3.md) ◐ · ⧖ 2026-12-31
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.dev-54.1.1](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-54.1.1/README.md) | [dev-54.1.1](dev-54.1.1.md) | 0 |

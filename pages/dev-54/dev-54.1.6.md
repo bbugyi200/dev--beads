@@ -15,3 +15,9 @@ gauge: build on dev-4y.1.4 to draw the capture panel's chip and fixed-scale bars
 
 - **Depends on:** [dev-54.1.5](dev-54.1.5.md) ◐ · ⧖ 2026-12-31
 - **Blocks:** [dev-54.1.7](dev-54.1.7.md) ◐ · ⧖ 2026-12-31
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.dev-54.1.6](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-54.1.6/README.md) | [dev-54.1.6](dev-54.1.6.md) | 0 |
