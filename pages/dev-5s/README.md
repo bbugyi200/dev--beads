@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / dev-5s
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
-**Created:** 2027-01-01 09:57:45 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-5s.land` · **Size:** medium
+**Created:** 2027-01-01 09:57:45 EST · **Closed:** 2027-01-01 10:25:45 EST
 
 ## Bob Task
 
@@ -69,13 +69,48 @@ A done close without a return is refused while you are still alive. One without 
 
 [linked-e2e-test-swarm-blocks.md](https://raw.githubusercontent.com/bugyi-life/dev--attachments/main/files/objects/sha256/34/34896cb2693542d0e3098df876e1a4ab44d69cfbffcbed4dea2e126f8025c90d.md)
 
+[2027-01-01T15:25:45Z · dev-5s.land] Checked both reports against the installed versions: settings on each machine, every example block through the planner, and both capture forms through the parser. They agree. Merged them into research:202701/bob_swarm_blocks_how_to__final.md: table of blocks, limits and the dev-5t bug from opus, draft-first order and the existing-task capture form from astra. Read the saved reply back in Bob.
+
 ## Attachments
 
 - 🌐 [linked-e2e-test-swarm-blocks.md](https://raw.githubusercontent.com/bugyi-life/dev--attachments/main/files/objects/sha256/34/34896cb2693542d0e3098df876e1a4ab44d69cfbffcbed4dea2e126f8025c90d.md) · text/markdown · 302 bytes
+
+## Contributions
+
+- `bbugyi200.apollo.dev-5s.astra` · done · gpt-6.3-astra · Checked the live preview and settings, verified both recipe examples, and registered an illustrated guide for the owner.
+  - [research:202701/bob\_swarm\_blocks\_preview\_guide.md](https://github.com/bugyi-life/dev--research/blob/HEAD/202701/bob_swarm_blocks_preview_guide.md)
+- `bbugyi200.apollo.dev-5s.opus` · done · opus · Wrote a short how-to report with two diagrams, dry-ran the example blocks, and filed dev-5t for a planning bug found on the way.
+  - [research:202701/bob\_swarm\_blocks\_how\_to\_\_opus.md](https://github.com/bugyi-life/dev--research/blob/HEAD/202701/bob_swarm_blocks_how_to__opus.md)
 
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["dev-5s: Are swarm blocks (see “E2E test sase_bob!”) currently enabled? If so, how do I use them? [open]"]
+    n0["dev-5s: Are swarm blocks (see “E2E test sase_bob!”) currently enabled? If so, how do I use them? [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.dev-5s.land](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-5s.land/README.md) | [dev-5s](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| dev--research | [`dev--research@3dabc87`](https://github.com/bugyi-life/dev--research/commit/3dabc87506bee4c5f721891dc84ad3f99ec9b7c0) | docs(research): merge the swarm block how-to reports | [dev-5s](README.md) | 2027-01-01 10:26:35 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-5s.astra][1] | Check the question scope, linked sample and inherited instructions | 2 |
+| read-by | [agent:dev-5s.opus][2] | Research the swarm-block question | 1 |
+
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-5s.astra/README.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-5s.opus/README.md
+
+<!-- sase:referenced-by:end -->
