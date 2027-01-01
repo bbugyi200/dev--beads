@@ -105,7 +105,7 @@ flowchart TD
     n7["dev-4s.1.4: Show followers in sase bead (sase) [closed]"]
     n8["dev-4s.1.5: Shorten what sase bead prints about readers (sase) [closed]"]
     n9["dev-4s.1.6: Teach every reader about contributions (sase-core, sase) [closed]"]
-    n10["dev-4s.1.7: Save each follower's contribution (sase) [in_progress]"]
+    n10["dev-4s.1.7: Save each follower's contribution (sase) [closed]"]
     n11["dev-4s.1.8: Add the Contributions callout to agent pages (bob-cli) [closed]"]
     n12["dev-4s.1.9: Copy contributions to Obsidian (sase-bob) [in_progress]"]
     n0 --> n1
@@ -144,19 +144,12 @@ flowchart TD
 | [bbugyi200.athena.dev-4s.1.2](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.2/README.md) | [dev-4s.1.2](dev-4s.1.2.md) | 0 |
 | [bbugyi200.athena.dev-4s.1.3](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.3/README.md) | [dev-4s.1.3](dev-4s.1.3.md) | 0 |
 | [bbugyi200.athena.dev-4s.1.4](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.4/README.md) | [dev-4s.1.4](dev-4s.1.4.md) | 0 |
-| [bbugyi200.athena.dev-4s.1.5](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.5/README.md) | [dev-4s.1.5](dev-4s.1.5.md) | 2 |
+| [bbugyi200.athena.dev-4s.1.5](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.5/README.md) | [dev-4s.1.5](dev-4s.1.5.md) | 0 |
 | [bbugyi200.athena.dev-4s.1.6](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.6/README.md) | [dev-4s.1.6](dev-4s.1.6.md) | 0 |
 | [bbugyi200.athena.dev-4s.1.7](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.7/README.md) | [dev-4s.1.7](dev-4s.1.7.md) | 0 |
 | [bbugyi200.athena.dev-4s.1.8](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.8/README.md) | [dev-4s.1.8](dev-4s.1.8.md) | 0 |
 | [bbugyi200.athena.dev-4s.1.9](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.9/README.md) | [dev-4s.1.9](dev-4s.1.9.md) | 0 |
 | [bbugyi200.athena.dev-4s.1.land](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.land/README.md) | [dev-4s.1](dev-4s.1.md) | 0 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| dev | [`a3c23ce`](https://github.com/bugyi-life/dev/commit/a3c23ce125f77e6f95264c057061965d80d0bc01) | docs(readme): add sase to public repository research | [dev-4s.1.5](dev-4s.1.5.md) | 2026-12-31 13:52:41 EST |
-| dev--research | [`dev--research@6def8bc`](https://github.com/bugyi-life/dev--research/commit/6def8bc631d4aebd2b1e3db74c0d22b24bc92a5d) | docs(research): index the bead followers report under sase | [dev-4s.1.5](dev-4s.1.5.md) | 2026-12-31 13:53:48 EST |
 
 <!-- sase:referenced-by:start -->
 

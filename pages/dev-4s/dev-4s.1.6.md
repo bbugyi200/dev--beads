@@ -27,7 +27,7 @@ event: add the contribution event and read it everywhere, without writing any ye
 
 ## Dependencies
 
-- **Blocks:** [dev-4s.1.7](dev-4s.1.7.md) ◐ · ⧖ 2026-12-30
+- **Blocks:** [dev-4s.1.7](dev-4s.1.7.md) ✓ · ⧖ 2026-12-30
 
 ## Agents
 

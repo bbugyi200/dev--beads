@@ -14,7 +14,7 @@ bridge: send contributions with the return and once more when the last member en
 ## Dependencies
 
 - **Blocks:** [dev-4s.1.11](dev-4s.1.11.md) ◐ · ⧖ 2026-12-30
-- **Depends on:** [dev-4s.1.7](dev-4s.1.7.md) ◐ · ⧖ 2026-12-30
+- **Depends on:** [dev-4s.1.7](dev-4s.1.7.md) ✓ · ⧖ 2026-12-30
 - **Depends on:** [dev-4s.1.8](dev-4s.1.8.md) ✓ · ⧖ 2026-12-30
 
 ## Agents
