@@ -32,7 +32,9 @@ resume: in bob-cli, accept `bob agents update --resume` on a declined agent note
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-50.1.2][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:dev-50.1.3][2] | Check what the sibling phase landed in sase-bob | 1 |
 
 [1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-50.1.2/README.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-50.1.3/README.md
 
 <!-- sase:referenced-by:end -->

@@ -73,7 +73,7 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 flowchart TD
     n0["dev-50: Add excellent support to the `sase bead work &lt;plan_file&gt;` command when the plan file links to a bob task bead! [in_progress]"]
     n1["dev-50.1: Start a task's approved tale with sase bead work [in_progress]"]
-    n2["dev-50.1.1: Launch a tale's coder from sase bead work [in_progress]"]
+    n2["dev-50.1.1: Launch a tale's coder from sase bead work [closed]"]
     n3["dev-50.1.2: Let bob resume a declined run that returned nothing [closed]"]
     n4["dev-50.1.3: Make the Agent Card follow the new coder [closed]"]
     n0 --> n1
