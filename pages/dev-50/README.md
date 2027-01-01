@@ -75,7 +75,7 @@ flowchart TD
     n1["dev-50.1: Start a task's approved tale with sase bead work [in_progress]"]
     n2["dev-50.1.1: Launch a tale's coder from sase bead work [in_progress]"]
     n3["dev-50.1.2: Let bob resume a declined run that returned nothing [closed]"]
-    n4["dev-50.1.3: Make the Agent Card follow the new coder [in_progress]"]
+    n4["dev-50.1.3: Make the Agent Card follow the new coder [closed]"]
     n0 --> n1
     n1 --> n2
     n1 --> n3

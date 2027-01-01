@@ -16,3 +16,15 @@ route: in sase, send tale plan files to the direct-approval launcher, with bead 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-50.1.1](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-50.1.1/README.md) | [dev-50.1.1](dev-50.1.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-50.1.2][1] | Check sibling phase context | 1 |
+
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-50.1.2/README.md
+
+<!-- sase:referenced-by:end -->
