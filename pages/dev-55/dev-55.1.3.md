@@ -37,7 +37,9 @@ expand: add the optional fill edit to bob-cli's %o:a lead and %sa rewrite, list 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-55.1.3][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:dev-55.1.5][2] | Check earlier phase notes before turn-on | 1 |
 
 [1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-55.1.3/README.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-55.1.5/README.md
 
 <!-- sase:referenced-by:end -->

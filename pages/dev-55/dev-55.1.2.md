@@ -34,8 +34,10 @@ resolve: teach bob-cli's capture grammar the word auto, turn it into a real mach
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-55.1.2][1] | Need the phase scope and design file | 2 |
 | read-by | [agent:dev-55.1.3][2] | See what the previous phase landed | 1 |
+| read-by | [agent:dev-55.1.5][3] | Check earlier phase notes before turn-on | 1 |
 
 [1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-55.1.2/README.md
 [2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-55.1.3/README.md
+[3]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-55.1.5/README.md
 
 <!-- sase:referenced-by:end -->

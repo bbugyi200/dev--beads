@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / dev-55
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-55.plan` · **Size:** large
-**Created:** 2026-12-31 16:27:40 EST
+**Created:** 2026-12-31 16:27:40 EST · **Closed:** 2027-01-01 03:05:38 EST
 
 <!-- sase:links:start -->
 
@@ -78,8 +78,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["dev-55: Capacity Pacing [in_progress]"]
-    n1["dev-55.1: Capacity pacing: let Bob pick the machine with %sase:auto [in_progress]"]
+    n0["dev-55: Capacity Pacing [closed]"]
+    n1["dev-55.1: Capacity pacing: let Bob pick the machine with %sase:auto [closed]"]
     n2["dev-55.1.1: Config keys, the picker, and the auto line in bob agents capacity [closed]"]
     n3["dev-55.1.2: Accept %sase:auto and save a real machine name [closed]"]
     n4["dev-55.1.3: Offer auto from %o:a, %sa, and the MACHINE menu [closed]"]

@@ -32,3 +32,15 @@ turn-on: enable pacing and exclude hypnos in the chezmoi Bob config, add the app
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | chezmoi | [`chezmoi@0c1de3a`](https://github.com/bbugyi200/dotfiles/commit/0c1de3a111f41a8fccee8931a632e671ba71cb1a) | feat(bob): turn on capacity pacing and keep hypnos out of it | [dev-55.1.5](dev-55.1.5.md) | 2027-01-01 01:58:14 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-55.1.5][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-55.1.5/README.md
+
+<!-- sase:referenced-by:end -->
