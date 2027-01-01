@@ -26,7 +26,14 @@ tidy: one line per note instead of one per agent, one reply sentence per edit, a
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.dev-4s.1.5](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.5/README.md) | [dev-4s.1.5](dev-4s.1.5.md) | 0 |
+| [bbugyi200.athena.dev-4s.1.5](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.5/README.md) | [dev-4s.1.5](dev-4s.1.5.md) | 2 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| dev | [`a3c23ce`](https://github.com/bugyi-life/dev/commit/a3c23ce125f77e6f95264c057061965d80d0bc01) | docs(readme): add sase to public repository research | [dev-4s.1.5](dev-4s.1.5.md) | 2026-12-31 13:52:41 EST |
+| dev--research | [`dev--research@6def8bc`](https://github.com/bugyi-life/dev--research/commit/6def8bc631d4aebd2b1e3db74c0d22b24bc92a5d) | docs(research): index the bead followers report under sase | [dev-4s.1.5](dev-4s.1.5.md) | 2026-12-31 13:53:48 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -35,7 +42,9 @@ tidy: one line per note instead of one per agent, one reply sentence per edit, a
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-4s.1.5][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:dev-4s.1.7][2] | Sibling state and notes for the contribute phase | 3 |
 
 [1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.5/README.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.7/README.md
 
 <!-- sase:referenced-by:end -->

@@ -42,7 +42,9 @@ event: add the contribution event and read it everywhere, without writing any ye
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-4s.1.6][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:dev-4s.1.7][2] | Sibling state and notes for the contribute phase | 2 |
 
 [1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.6/README.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.7/README.md
 
 <!-- sase:referenced-by:end -->

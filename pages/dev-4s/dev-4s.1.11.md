@@ -15,7 +15,7 @@ proof: end-to-end tests for the eleven cases, and fixes for small defects they f
 
 - **Depends on:** [dev-4s.1.10](dev-4s.1.10.md) ✓ · ⧖ 2026-12-30
 - **Depends on:** [dev-4s.1.5](dev-4s.1.5.md) ✓ · ⧖ 2026-12-30
-- **Depends on:** [dev-4s.1.9](dev-4s.1.9.md) ◐ · ⧖ 2026-12-30
+- **Depends on:** [dev-4s.1.9](dev-4s.1.9.md) ✓ · ⧖ 2026-12-30
 
 ## Agents
 

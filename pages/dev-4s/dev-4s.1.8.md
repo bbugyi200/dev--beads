@@ -22,7 +22,7 @@ Verified: sase tool run check passed (run a603ff57bb886e41d676c737109ad7d2), doc
 ## Dependencies
 
 - **Blocks:** [dev-4s.1.10](dev-4s.1.10.md) ✓ · ⧖ 2026-12-30
-- **Blocks:** [dev-4s.1.9](dev-4s.1.9.md) ◐ · ⧖ 2026-12-30
+- **Blocks:** [dev-4s.1.9](dev-4s.1.9.md) ✓ · ⧖ 2026-12-30
 
 ## Agents
 
@@ -36,8 +36,10 @@ Verified: sase tool run check passed (run a603ff57bb886e41d676c737109ad7d2), doc
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:dev-4s.1.8][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:dev-4s.1.7][1] | Sibling state and notes for the contribute phase | 2 |
+| read-by | [agent:dev-4s.1.8][2] | Need the phase scope and design file | 2 |
 
-[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.8/README.md
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.7/README.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.8/README.md
 
 <!-- sase:referenced-by:end -->

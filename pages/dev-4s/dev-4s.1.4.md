@@ -38,7 +38,9 @@ show: the FOLLOWERS section and followers[] JSON, with results hidden from agent
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-4s.1.4][1] | Check for changes before closing | 2 |
+| read-by | [agent:dev-4s.1.7][2] | Sibling state and notes for the contribute phase | 2 |
 
 [1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.4/README.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.7/README.md
 
 <!-- sase:referenced-by:end -->
