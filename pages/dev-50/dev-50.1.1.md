@@ -33,8 +33,10 @@ route: in sase, send tale plan files to the direct-approval launcher, with bead 
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:dev-50.1.2][1] | Check sibling phase context | 1 |
+| read-by | [agent:dev-50.1.1][1] | Check for changes before closing | 2 |
+| read-by | [agent:dev-50.1.2][2] | Check sibling phase context | 1 |
 
-[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-50.1.2/README.md
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-50.1.1/README.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-50.1.2/README.md
 
 <!-- sase:referenced-by:end -->
