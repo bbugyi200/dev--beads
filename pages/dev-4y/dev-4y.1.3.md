@@ -39,7 +39,9 @@ report: add the ordered `numbers` list to `bob stats show` and `bob periods show
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-4y.1.3--3][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:dev-4y.1.4][2] | See what the previous phase landed | 2 |
 
 [1]: https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-4y.1.3.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-4y.1.4/README.md
 
 <!-- sase:referenced-by:end -->

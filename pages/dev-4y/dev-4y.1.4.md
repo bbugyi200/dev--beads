@@ -31,3 +31,15 @@ band: paint the tinted numbers band under the six facts on daily and period stri
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.dev-4y.1.4](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-4y.1.4/README.md) | [dev-4y.1.4](dev-4y.1.4.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-4y.1.4][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-4y.1.4/README.md
+
+<!-- sase:referenced-by:end -->
