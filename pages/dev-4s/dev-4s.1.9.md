@@ -46,10 +46,12 @@ Differs from the plan:
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:dev-4s.1.7][1] | Sibling state and notes for the contribute phase | 3 |
-| read-by | [agent:dev-4s.1.9][2] | Confirm the close | 3 |
+| read-by | [agent:dev-4s.1.11][1] | Need sponsor intent, current launch and ownership support, bridge coverage and known baseline failures for the proof | 1 |
+| read-by | [agent:dev-4s.1.7][2] | Sibling state and notes for the contribute phase | 3 |
+| read-by | [agent:dev-4s.1.9][3] | Confirm the close | 3 |
 
-[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.7/README.md
-[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.9/README.md
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.11/README.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.7/README.md
+[3]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.9/README.md
 
 <!-- sase:referenced-by:end -->

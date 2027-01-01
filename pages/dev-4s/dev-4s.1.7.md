@@ -44,13 +44,15 @@ contribute: collect outcome, commits, diffs and reports when a follower ends, ad
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-4f.1.land][1] | See whether the import budget failure is already recorded | 1 |
-| read-by | [agent:dev-4s.1.6][2] | Check sibling state before the core change | 1 |
-| read-by | [agent:dev-4s.1.7][3] | Need the phase scope and design file | 2 |
-| read-by | [agent:dev-4s.1.9][4] | Sibling notes needed for the bridge phase | 1 |
+| read-by | [agent:dev-4s.1.11][2] | Check for earlier evidence of the intermittent git pull failure in the late contribution test | 1 |
+| read-by | [agent:dev-4s.1.6][3] | Check sibling state before the core change | 1 |
+| read-by | [agent:dev-4s.1.7][4] | Need the phase scope and design file | 2 |
+| read-by | [agent:dev-4s.1.9][5] | Sibling notes needed for the bridge phase | 1 |
 
 [1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.land/README.md
-[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.6/README.md
-[3]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.7/README.md
-[4]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.9/README.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.11/README.md
+[3]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.6/README.md
+[4]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.7/README.md
+[5]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.9/README.md
 
 <!-- sase:referenced-by:end -->

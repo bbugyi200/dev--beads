@@ -35,8 +35,10 @@ proof: end-to-end tests for the eleven cases, and fixes for small defects they f
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:dev-4s.1.9][1] | Sibling notes needed for the bridge phase | 1 |
+| read-by | [agent:dev-4s.1.11][1] | Recheck phase verification and closure requirements after the repository check queue | 2 |
+| read-by | [agent:dev-4s.1.9][2] | Sibling notes needed for the bridge phase | 1 |
 
-[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.9/README.md
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.11/README.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.9/README.md
 
 <!-- sase:referenced-by:end -->
