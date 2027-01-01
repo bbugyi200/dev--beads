@@ -41,8 +41,10 @@ record: save each measured interval once, count queue waits by run and start day
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-54.1.1][1] | Check for changes and prior notes before closing | 3 |
 | read-by | [agent:dev-54.1.4][2] | Check recorder status to compare the days file shape with bob's parser | 1 |
+| read-by | [agent:dev-54.1.5--1][3] | Cite the landed recorder and route in the decision record | 1 |
 
 [1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-54.1.1/README.md
 [2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-54.1.4/README.md
+[3]: https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-54.1.5.md
 
 <!-- sase:referenced-by:end -->

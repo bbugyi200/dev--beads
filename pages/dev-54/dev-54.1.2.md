@@ -35,8 +35,10 @@ serve: add the read-only GET /api/v1/capacity/days route to sase-core's gateway,
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-54.1.2][1] | Check for bead changes before closing | 3 |
 | read-by | [agent:dev-54.1.4][2] | Check whether the gateway route landed and its contract notes | 1 |
+| read-by | [agent:dev-54.1.5--1][3] | Cite the landed recorder and route in the decision record | 1 |
 
 [1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-54.1.2/README.md
 [2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-54.1.4/README.md
+[3]: https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-54.1.5.md
 
 <!-- sase:referenced-by:end -->

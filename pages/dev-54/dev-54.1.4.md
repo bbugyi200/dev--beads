@@ -38,7 +38,9 @@ fleet_day: add `bob agents capacity -d DAY` to bob-cli, which asks every machine
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-54.1.4][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:dev-54.1.5--1][2] | Need contract notes from prior phases | 1 |
 
 [1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-54.1.4/README.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-54.1.5.md
 
 <!-- sase:referenced-by:end -->

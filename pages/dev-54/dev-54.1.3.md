@@ -26,3 +26,15 @@ start_recording: update SASE on athena, apollo, and hypnos and check that each o
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.dev-54.1.3](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-54.1.3/README.md) | [dev-54.1.3](dev-54.1.3.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-54.1.5--1][1] | Cite the landed recorder and route in the decision record | 1 |
+
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-54.1.5.md
+
+<!-- sase:referenced-by:end -->

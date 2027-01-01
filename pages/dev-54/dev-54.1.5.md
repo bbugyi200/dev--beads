@@ -29,10 +29,22 @@ tally: build on dev-4y.1.2 and dev-4y.1.3 to collect percent tallies with detail
 
 - **Depends on:** [dev-4y.1.3](../dev-4y/dev-4y.1.3.md) ✓ · ⧖ 2026-12-31
 - **Depends on:** [dev-54.1.4](dev-54.1.4.md) ✓ · ⧖ 2026-12-31
-- **Blocks:** [dev-54.1.6](dev-54.1.6.md) ◐ · ⧖ 2026-12-31
+- **Blocks:** [dev-54.1.6](dev-54.1.6.md) ✓ · ⧖ 2026-12-31
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.dev-54.1.5](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-54.1.5.md) | [dev-54.1.5](dev-54.1.5.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-54.1.5--1][1] | Confirm the phase is closed | 2 |
+
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-54.1.5.md
+
+<!-- sase:referenced-by:end -->

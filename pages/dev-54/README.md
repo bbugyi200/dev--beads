@@ -97,7 +97,7 @@ flowchart TD
     n4["dev-54.1.3: Start recording on all three machines [closed]"]
     n5["dev-54.1.4: bob agents capacity --day reports one day [closed]"]
     n6["dev-54.1.5: Percent tallies and a detail line in bob [closed]"]
-    n7["dev-54.1.6: The capacity chip in the Obsidian band [in_progress]"]
+    n7["dev-54.1.6: The capacity chip in the Obsidian band [closed]"]
     n8["dev-54.1.7: Update bob, add the config, and collect the first days [in_progress]"]
     n0 --> n1
     n1 --> n2
