@@ -13,7 +13,7 @@ mac: apply Bob's fill edit as its own undo step, make the first Backspace remove
 
 ## Dependencies
 
-- **Depends on:** [dev-55.1.3](dev-55.1.3.md) ◐ · ⧖ 2026-12-31
+- **Depends on:** [dev-55.1.3](dev-55.1.3.md) ✓ · ⧖ 2026-12-31
 - **Blocks:** [dev-55.1.5](dev-55.1.5.md) ◐ · ⧖ 2026-12-31
 
 ## Agents

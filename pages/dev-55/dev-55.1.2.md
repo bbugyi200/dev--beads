@@ -18,10 +18,22 @@ resolve: teach bob-cli's capture grammar the word auto, turn it into a real mach
 ## Dependencies
 
 - **Depends on:** [dev-55.1.1](dev-55.1.1.md) ✓ · ⧖ 2026-12-31
-- **Blocks:** [dev-55.1.3](dev-55.1.3.md) ◐ · ⧖ 2026-12-31
+- **Blocks:** [dev-55.1.3](dev-55.1.3.md) ✓ · ⧖ 2026-12-31
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-55.1.2](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-55.1.2/README.md) | [dev-55.1.2](dev-55.1.2.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-55.1.2][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-55.1.2/README.md
+
+<!-- sase:referenced-by:end -->

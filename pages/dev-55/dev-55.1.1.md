@@ -32,7 +32,9 @@ picker: add both capacity_pacing keys to bob-cli, reserve the name auto, write t
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-55.1.1][1] | Confirm scope and notes after the long verification queue before closing the picker phase | 2 |
+| read-by | [agent:dev-55.1.2][2] | Check landed picker verification and any existing failures affecting this phase | 1 |
 
 [1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-55.1.1/README.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-55.1.2/README.md
 
 <!-- sase:referenced-by:end -->
