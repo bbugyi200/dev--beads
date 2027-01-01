@@ -7,6 +7,24 @@
 **Created:** 2026-12-31 14:20:11 EST
 **Plan:** [202612/bead\_work\_tale\_plans.md](https://github.com/bugyi-life/dev--plans/blob/main/202612/bead_work_tale_plans.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/bead_work_tale_plans.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bugyi-life/dev--plans/blob/main/202612/bead_work_tale_plans.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 `sase bead work <plan>` starts one coder for a tale that names a task bead, never a second one beside an agent already on that bead, and the task's Agent Card in Bob follows that coder to Review.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-50.1.land](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-50.1.land/README.md) | [dev-50.1](dev-50.1.md) | 0 |

@@ -13,4 +13,10 @@ card: in sase-bob, move a running or coderless declined card to the agent that t
 
 ## Dependencies
 
-- **Depends on:** [dev-50.1.2](dev-50.1.2.md) ◐ · ⧖ 2026-12-31
+- **Depends on:** [dev-50.1.2](dev-50.1.2.md) ✓ · ⧖ 2026-12-31
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-50.1.3](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-50.1.3/README.md) | [dev-50.1.3](dev-50.1.3.md) | 0 |

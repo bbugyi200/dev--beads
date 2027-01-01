@@ -10,3 +10,9 @@
 ## Description
 
 route: in sase, send tale plan files to the direct-approval launcher, with bead checks, a summary, JSON, tests and docs.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-50.1.1](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-50.1.1/README.md) | [dev-50.1.1](dev-50.1.1.md) | 0 |

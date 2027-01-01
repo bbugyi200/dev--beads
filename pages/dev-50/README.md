@@ -2,9 +2,23 @@
 
 [Bead Pages](../README.md) / dev-50
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-50` · **Size:** large
 **Created:** 2026-12-31 13:51:19 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/bead_work_tale_plans.md][1] | approved plan for this task |
+| related | [bead:dev-51][2] | dev-50 adds a check by launched bead for plan files, which this fix can reuse |
+
+[1]: https://github.com/bugyi-life/dev--plans/blob/main/202612/bead_work_tale_plans.md
+[2]: https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-51/README.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -57,5 +71,24 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["dev-50: Add excellent support to the `sase bead work &lt;plan_file&gt;` command when the plan file links to a bob task bead! [open]"]
+    n0["dev-50: Add excellent support to the `sase bead work &lt;plan_file&gt;` command when the plan file links to a bob task bead! [in_progress]"]
+    n1["dev-50.1: Start a task's approved tale with sase bead work [in_progress]"]
+    n2["dev-50.1.1: Launch a tale's coder from sase bead work [in_progress]"]
+    n3["dev-50.1.2: Let bob resume a declined run that returned nothing [closed]"]
+    n4["dev-50.1.3: Make the Agent Card follow the new coder [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n3 -.-> n4
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-50](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-50.md) | [dev-50](README.md) | 0 |
+| [bbugyi200.athena.dev-50.1.1](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-50.1.1/README.md) | [dev-50.1.1](dev-50.1.1.md) | 0 |
+| [bbugyi200.athena.dev-50.1.2](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-50.1.2/README.md) | [dev-50.1.2](dev-50.1.2.md) | 0 |
+| [bbugyi200.athena.dev-50.1.3](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-50.1.3/README.md) | [dev-50.1.3](dev-50.1.3.md) | 0 |
+| [bbugyi200.athena.dev-50.1.land](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-50.1.land/README.md) | [dev-50.1](dev-50.1.md) | 0 |
