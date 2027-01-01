@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / dev-5u
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
-**Created:** 2027-01-01 11:17:23 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-5u` · **Size:** medium
+**Created:** 2027-01-01 11:17:23 EST · **Closed:** 2027-01-01 11:40:04 EST
 
 <!-- sase:links:start -->
 
@@ -85,6 +85,8 @@ Before you recommend or plan anything that touches a linked task, check for its 
 [linked-standing-task-log.md](https://raw.githubusercontent.com/bugyi-life/dev--attachments/main/files/objects/sha256/b2/b21e211ac4b009fe6d9c20522c669a3a8310e30c5cec10058f98c7d125cee31a.md)
 [linked-e2e-standing-tasks.md](https://raw.githubusercontent.com/bugyi-life/dev--attachments/main/files/objects/sha256/95/95d2bd256e4b25a268ba4352c181956a0b2b50f4790837fdaa3f0c95feaf5095.md)
 
+[2027-01-01T16:40:04Z · dev-5u] Wrote and registered the guide as research:202701/standing_tasks_guide.md. Ran the read-only steps and the TUI key sequence against live standing tasks; the steps that pause tasks or start agents were checked in code only and the guide says so. Filed dev-5v and dev-5w for two confirmed defects.
+
 ## Attachments
 
 - 🌐 [linked-e2e-standing-tasks.md](https://raw.githubusercontent.com/bugyi-life/dev--attachments/main/files/objects/sha256/95/95d2bd256e4b25a268ba4352c181956a0b2b50f4790837fdaa3f0c95feaf5095.md) · text/markdown · 387 bytes
@@ -94,5 +96,17 @@ Before you recommend or plan anything that touches a linked task, check for its 
 
 ```mermaid
 flowchart TD
-    n0["dev-5u: I'm not sure how to E2E test the UX for “Agents launched via routines should require a \"recurring task\"!” (bead:sase-26h). Can you write me a guide to this fea… [open]"]
+    n0["dev-5u: I'm not sure how to E2E test the UX for “Agents launched via routines should require a \"recurring task\"!” (bead:sase-26h). Can you write me a guide to this fea… [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-5u](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-5u/README.md) | [dev-5u](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| dev--research | [`dev--research@fe00508`](https://github.com/bugyi-life/dev--research/commit/fe00508b92411b8c790c373dfcbb54ea61d45535) | docs(research): add a standing tasks guide with steps to try and gaps | [dev-5u](README.md) | 2027-01-01 11:41:00 EST |
