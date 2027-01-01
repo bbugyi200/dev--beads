@@ -17,10 +17,22 @@ picker: add both capacity_pacing keys to bob-cli, reserve the name auto, write t
 
 ## Dependencies
 
-- **Blocks:** [dev-55.1.2](dev-55.1.2.md) ◐ · ⧖ 2026-12-31
+- **Blocks:** [dev-55.1.2](dev-55.1.2.md) ✓ · ⧖ 2026-12-31
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-55.1.1](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-55.1.1/README.md) | [dev-55.1.1](dev-55.1.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-55.1.1][1] | Confirm scope and notes after the long verification queue before closing the picker phase | 2 |
+
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-55.1.1/README.md
+
+<!-- sase:referenced-by:end -->

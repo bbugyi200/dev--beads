@@ -13,7 +13,7 @@ expand: add the optional fill edit to bob-cli's %o:a lead and %sa rewrite, list 
 
 ## Dependencies
 
-- **Depends on:** [dev-55.1.2](dev-55.1.2.md) ◐ · ⧖ 2026-12-31
+- **Depends on:** [dev-55.1.2](dev-55.1.2.md) ✓ · ⧖ 2026-12-31
 - **Blocks:** [dev-55.1.4](dev-55.1.4.md) ◐ · ⧖ 2026-12-31
 
 ## Agents

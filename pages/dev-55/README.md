@@ -81,7 +81,7 @@ flowchart TD
     n0["dev-55: Capacity Pacing [in_progress]"]
     n1["dev-55.1: Capacity pacing: let Bob pick the machine with %sase:auto [in_progress]"]
     n2["dev-55.1.1: Config keys, the picker, and the auto line in bob agents capacity [closed]"]
-    n3["dev-55.1.2: Accept %sase:auto and save a real machine name [in_progress]"]
+    n3["dev-55.1.2: Accept %sase:auto and save a real machine name [closed]"]
     n4["dev-55.1.3: Offer auto from %o:a, %sa, and the MACHINE menu [in_progress]"]
     n5["dev-55.1.4: Bob Mac Capture applies auto and takes it back with Backspace [in_progress]"]
     n6["dev-55.1.5: Turn it on in chezmoi and write down the term [in_progress]"]
