@@ -2,9 +2,21 @@
 
 [Bead Pages](../README.md) / dev-5r
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-5r` · **Size:** large
 **Created:** 2027-01-01 09:16:00 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202701/reused_block_ids.md][1] | approved plan for this task |
+
+[1]: https://github.com/bugyi-life/dev--plans/blob/main/202701/reused_block_ids.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -58,5 +70,11 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["dev-5r: Fix whatever caused sase-bob to think that this task was already worked! [open]"]
+    n0["dev-5r: Fix whatever caused sase-bob to think that this task was already worked! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-5r](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-5r.md) | [dev-5r](README.md) | 0 |
