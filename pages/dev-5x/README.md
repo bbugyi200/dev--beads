@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / dev-5x
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-5x` · **Size:** medium
 **Created:** 2027-01-01 12:18:11 EST
 
 <!-- sase:links:start -->
@@ -76,5 +76,17 @@ Before you recommend or plan anything that touches a linked task, check for its 
 
 ```mermaid
 flowchart TD
-    n0["dev-5x: What macro is used by default to consolidate swarm blocks? Based on my usage of agents (I haven’t use swarm blocks much yet, but launch lots of sase agents eve… [open]"]
+    n0["dev-5x: What macro is used by default to consolidate swarm blocks? Based on my usage of agents (I haven’t use swarm blocks much yet, but launch lots of sase agents eve… [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-5x](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-5x/README.md) | [dev-5x](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| dev--research | [`dev--research@f3957b5`](https://github.com/bugyi-life/dev--research/commit/f3957b55dea7cbde9d9c928aaf017c21548d35b7) | docs(research): show how a swarm's last agent can beat its best attempt | [dev-5x](README.md) | 2027-01-01 12:34:06 EST |
