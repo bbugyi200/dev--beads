@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / dev-5y
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
-**Created:** 2027-01-01 12:20:12 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-5y` · **Size:** large
+**Created:** 2027-01-01 12:20:12 EST · **Closed:** 2027-01-01 13:48:14 EST
 
 <!-- sase:links:start -->
 
@@ -12,9 +12,11 @@
 
 | Relation | Artifact | Why |
 | --- | --- | --- |
-| related | [bead:dev-55][1] | dev-5y — mentions → dev-55 |
+| implemented-by | [plan:202701/auto_machine_in_notifications.md][1] | approved plan for this task |
+| related | [bead:dev-55][2] | dev-5y — mentions → dev-55 |
 
-[1]: https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-55/README.md
+[1]: https://github.com/bugyi-life/dev--plans/blob/main/202701/auto_machine_in_notifications.md
+[2]: https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-55/README.md
 
 <!-- sase:links:end -->
 
@@ -66,9 +68,19 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 Before you recommend or plan anything that touches a linked task, check for its approved plans and research with `sase bead read <bead> -r "<why>"`. A row omits a bead's research and may omit a plan or predate its approval. Open a plan or report with `sase artifact read -p <project> <ref> "<why>"`.
 
+## Notes
+
+[2027-01-01T18:48:14Z · dev-5y--1] Verified on the exact files being landed: macOS CI passed every required job and step, including Build and both test halves (https://github.com/bobs-org/bob-mac-capture/actions/runs/53176689245); on Linux, all 4,346 portable tests, lint and docs-check passed. Not verified: no real banner has been seen, which needs the updated app on the Mac. Scripts/macos-ci-check --landed is still owed after the host pushes.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["dev-5y: We should always show the machine that `%sase:auto` chose in notifications after capture! [open]"]
+    n0["dev-5y: We should always show the machine that `%sase:auto` chose in notifications after capture! [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-5y](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-5y.md) | [dev-5y](README.md) | 0 |
