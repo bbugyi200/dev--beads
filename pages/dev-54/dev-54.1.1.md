@@ -25,7 +25,7 @@ record: save each measured interval once, count queue waits by run and start day
 
 ## Dependencies
 
-- **Blocks:** [dev-54.1.3](dev-54.1.3.md) ◐ · ⧖ 2026-12-31
+- **Blocks:** [dev-54.1.3](dev-54.1.3.md) ✓ · ⧖ 2026-12-31
 
 ## Agents
 
@@ -39,8 +39,10 @@ record: save each measured interval once, count queue waits by run and start day
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:dev-54.1.4][1] | Check recorder status to compare the days file shape with bob's parser | 1 |
+| read-by | [agent:dev-54.1.1][1] | Check for changes and prior notes before closing | 3 |
+| read-by | [agent:dev-54.1.4][2] | Check recorder status to compare the days file shape with bob's parser | 1 |
 
-[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-54.1.4/README.md
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-54.1.1/README.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-54.1.4/README.md
 
 <!-- sase:referenced-by:end -->

@@ -19,7 +19,7 @@ serve: add the read-only GET /api/v1/capacity/days route to sase-core's gateway,
 
 ## Dependencies
 
-- **Blocks:** [dev-54.1.3](dev-54.1.3.md) ◐ · ⧖ 2026-12-31
+- **Blocks:** [dev-54.1.3](dev-54.1.3.md) ✓ · ⧖ 2026-12-31
 
 ## Agents
 

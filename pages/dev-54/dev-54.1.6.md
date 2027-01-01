@@ -13,7 +13,7 @@ gauge: build on dev-4y.1.4 to draw the capture panel's chip and fixed-scale bars
 
 ## Dependencies
 
-- **Depends on:** [dev-54.1.5](dev-54.1.5.md) ◐ · ⧖ 2026-12-31
+- **Depends on:** [dev-54.1.5](dev-54.1.5.md) ✓ · ⧖ 2026-12-31
 - **Blocks:** [dev-54.1.7](dev-54.1.7.md) ◐ · ⧖ 2026-12-31
 
 ## Agents
