@@ -28,3 +28,15 @@ fleet_day: add `bob agents capacity -d DAY` to bob-cli, which asks every machine
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.dev-54.1.4](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-54.1.4/README.md) | [dev-54.1.4](dev-54.1.4.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-54.1.4][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-54.1.4/README.md
+
+<!-- sase:referenced-by:end -->

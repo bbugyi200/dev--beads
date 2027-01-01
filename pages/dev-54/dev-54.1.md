@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/daily_capacity_tally.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bugyi-life/dev--plans/blob/main/202612/daily_capacity_tally.md
 
@@ -38,7 +38,9 @@ Every finished day's note holds the average share of agent capacity in use acros
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-54.1.2][1] | Check sibling phase notes and epic status | 1 |
+| read-by | [agent:dev-54.1.4][2] | Check epic notes and sibling phase status for dev-54.1.4 | 1 |
 
 [1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-54.1.2/README.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-54.1.4/README.md
 
 <!-- sase:referenced-by:end -->

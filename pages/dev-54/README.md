@@ -92,7 +92,7 @@ Before you recommend or plan anything that touches a linked task, check for its 
 flowchart TD
     n0["dev-54: Improvements to “Start adding the total number of sase commits, approved plans, and bob beads opened/closed to every daily file the next day!” (bead:dev-4y)! [in_progress]"]
     n1["dev-54.1: Average capacity as a daily tally [in_progress]"]
-    n2["dev-54.1.1: SASE records each day's capacity and queue waits [in_progress]"]
+    n2["dev-54.1.1: SASE records each day's capacity and queue waits [closed]"]
     n3["dev-54.1.2: The gateway serves the recorded days [closed]"]
     n4["dev-54.1.3: Start recording on all three machines [in_progress]"]
     n5["dev-54.1.4: bob agents capacity --day reports one day [closed]"]

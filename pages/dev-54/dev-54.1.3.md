@@ -13,7 +13,7 @@ start_recording: update SASE on athena, apollo, and hypnos and check that each o
 
 ## Dependencies
 
-- **Depends on:** [dev-54.1.1](dev-54.1.1.md) ◐ · ⧖ 2026-12-31
+- **Depends on:** [dev-54.1.1](dev-54.1.1.md) ✓ · ⧖ 2026-12-31
 - **Depends on:** [dev-54.1.2](dev-54.1.2.md) ✓ · ⧖ 2026-12-31
 - **Blocks:** [dev-54.1.7](dev-54.1.7.md) ◐ · ⧖ 2026-12-31
 
