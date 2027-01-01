@@ -37,13 +37,15 @@ guard: refuse undeclared macro swarms, script guards and processes in a block, a
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-4f.1.1][1] | Verify PROPOSED FOLLOW-UP notes formatting on dev-4f.1.1 | 6 |
-| read-by | [agent:dev-4f.1.2][2] | Check if sibling phase hit the same clean-base bead rebase test failure | 1 |
-| read-by | [agent:dev-4f.1.3][3] | Check which guard changes landed in the core and how they were verified | 1 |
-| read-by | [agent:dev-4f.1.4][4] | See whether a sibling met the sase-bob pragma errors | 3 |
+| read-by | [agent:dev-4f.1.13][2] | Learn what earlier phases landed and left for the proof phase | 1 |
+| read-by | [agent:dev-4f.1.2][3] | Check if sibling phase hit the same clean-base bead rebase test failure | 1 |
+| read-by | [agent:dev-4f.1.3][4] | Check which guard changes landed in the core and how they were verified | 1 |
+| read-by | [agent:dev-4f.1.4][5] | See whether a sibling met the sase-bob pragma errors | 3 |
 
 [1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.1/README.md
-[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.2/README.md
-[3]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.3/README.md
-[4]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.4/README.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.13/README.md
+[3]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.2/README.md
+[4]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.3/README.md
+[5]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.4/README.md
 
 <!-- sase:referenced-by:end -->

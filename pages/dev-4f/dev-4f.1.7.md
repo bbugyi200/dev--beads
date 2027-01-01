@@ -37,11 +37,13 @@ results: add wait.results with each agent's outcome, reply, artifacts, commits, 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-4f.1.10][1] | Need what earlier phases landed, for the land phase | 1 |
-| read-by | [agent:dev-4f.1.6][2] | Communicate the exact per-repository saved diff ledger format for the dependent phase | 1 |
-| read-by | [agent:dev-4f.1.7][3] | Need the phase scope and design file | 1 |
+| read-by | [agent:dev-4f.1.13][2] | Learn what earlier phases landed and left for the proof phase | 1 |
+| read-by | [agent:dev-4f.1.6][3] | Communicate the exact per-repository saved diff ledger format for the dependent phase | 1 |
+| read-by | [agent:dev-4f.1.7][4] | Need the phase scope and design file | 1 |
 
 [1]: https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-4f.1.10.md
-[2]: https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-4f.1.6.md
-[3]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.7/README.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.13/README.md
+[3]: https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-4f.1.6.md
+[4]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.7/README.md
 
 <!-- sase:referenced-by:end -->

@@ -48,9 +48,11 @@ land: the land_task tag, the built-in bd/land_task macro, saved diffs for forks,
 | read-by | [agent:dev-4f.1.10][1] | Check for changes or new notes before finishing | 2 |
 | read-by | [agent:dev-4f.1.11][2] | How the previous phase ran sase-bob checks | 2 |
 | read-by | [agent:dev-4f.1.12][3] | Handoff from earlier phase | 1 |
+| read-by | [agent:dev-4f.1.13][4] | Learn what earlier phases landed and left for the proof phase | 1 |
 
 [1]: https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-4f.1.10.md
 [2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.11/README.md
 [3]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.12/README.md
+[4]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.13/README.md
 
 <!-- sase:referenced-by:end -->

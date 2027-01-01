@@ -36,3 +36,15 @@ proof: real-SASE end-to-end tests for the eight cases, user docs, the editor che
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-4f.1.13](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.13/README.md) | [dev-4f.1.13](dev-4f.1.13.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-4f.1.13][1] | Review bead changes | 3 |
+
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.13/README.md
+
+<!-- sase:referenced-by:end -->

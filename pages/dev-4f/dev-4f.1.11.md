@@ -49,10 +49,12 @@ launch: the bob_sase.swarms settings, delivery text for members and the owner, e
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-4f.1.11][1] | Check for changes or new notes before finishing | 2 |
 | read-by | [agent:dev-4f.1.12][2] | Handoff from previous phase | 1 |
-| read-by | [agent:dev-4f.1.5--2][3] | Check launch phase details to write an accurate handoff note | 1 |
+| read-by | [agent:dev-4f.1.13][3] | Learn what earlier phases landed and left for the proof phase | 1 |
+| read-by | [agent:dev-4f.1.5--2][4] | Check launch phase details to write an accurate handoff note | 1 |
 
 [1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.11/README.md
 [2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.12/README.md
-[3]: https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-4f.1.5.md
+[3]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.13/README.md
+[4]: https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-4f.1.5.md
 
 <!-- sase:referenced-by:end -->

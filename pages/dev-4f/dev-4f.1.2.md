@@ -35,10 +35,12 @@ waits: after a fork, a bare %wait waits for every variant instead of the last on
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:dev-4f.1.2][1] | Need the phase scope and design file | 2 |
-| read-by | [agent:dev-4f.1.4][2] | Sibling phase context for the plan phase | 2 |
+| read-by | [agent:dev-4f.1.13][1] | Learn what earlier phases landed and left for the proof phase | 1 |
+| read-by | [agent:dev-4f.1.2][2] | Need the phase scope and design file | 2 |
+| read-by | [agent:dev-4f.1.4][3] | Sibling phase context for the plan phase | 2 |
 
-[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.2/README.md
-[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.4/README.md
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.13/README.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.2/README.md
+[3]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.4/README.md
 
 <!-- sase:referenced-by:end -->

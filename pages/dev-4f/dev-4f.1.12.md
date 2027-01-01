@@ -36,14 +36,18 @@ track: one agent note per swarm with progress, questions from any member, a name
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-4f.1.11][1] | Write the handoff for the next phase | 1 |
 | read-by | [agent:dev-4f.1.12][2] | Need the phase scope and design file | 2 |
-| read-by | [agent:dev-4s.1.2][3] | Check sponsor intent and overlapping swarm work before implementing dev-4s.1.2 | 1 |
-| read-by | [agent:dev-4s.1.8][4] | Neighbor epic also touches agent pages | 1 |
-| read-by | [agent:dev-4s.final][5] | Follower display overlaps the swarm lookup phase | 1 |
+| read-by | [agent:dev-4f.1.13][3] | Learn what earlier phases landed and left for the proof phase | 1 |
+| read-by | [agent:dev-4s.1.2][4] | Check sponsor intent and overlapping swarm work before implementing dev-4s.1.2 | 1 |
+| read-by | [agent:dev-4s.1.8][5] | Neighbor epic also touches agent pages | 1 |
+| read-by | [agent:dev-4s.1.9][6] | It changes sase-bob tracking | 1 |
+| read-by | [agent:dev-4s.final][7] | Follower display overlaps the swarm lookup phase | 1 |
 
 [1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.11/README.md
 [2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.12/README.md
-[3]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.2/README.md
-[4]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.8/README.md
-[5]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.final/README.md
+[3]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.13/README.md
+[4]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.2/README.md
+[5]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.8/README.md
+[6]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.9/README.md
+[7]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.final/README.md
 
 <!-- sase:referenced-by:end -->
