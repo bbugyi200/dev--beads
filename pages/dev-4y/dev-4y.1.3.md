@@ -22,7 +22,7 @@ report: add the ordered `numbers` list to `bob stats show` and `bob periods show
 ## Dependencies
 
 - **Depends on:** [dev-4y.1.2](dev-4y.1.2.md) ✓ · ⧖ 2026-12-31
-- **Blocks:** [dev-4y.1.4](dev-4y.1.4.md) ◐ · ⧖ 2026-12-31
+- **Blocks:** [dev-4y.1.4](dev-4y.1.4.md) ✓ · ⧖ 2026-12-31
 - **Blocks:** [dev-4y.1.5](dev-4y.1.5.md) ◐ · ⧖ 2026-12-31
 - **Blocks:** [dev-54.1.5](../dev-54/dev-54.1.5.md) ◐ · ⧖ 2026-12-31
 
@@ -31,3 +31,15 @@ report: add the ordered `numbers` list to `bob stats show` and `bob periods show
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.dev-4y.1.3](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-4y.1.3.md) | [dev-4y.1.3](dev-4y.1.3.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-4y.1.3--3][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-4y.1.3.md
+
+<!-- sase:referenced-by:end -->

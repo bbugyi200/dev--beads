@@ -81,7 +81,7 @@ flowchart TD
     n2["dev-4y.1.1: sase bob stats counts Bob beads by day [closed]"]
     n3["dev-4y.1.2: Configurable collection into daily notes [closed]"]
     n4["dev-4y.1.3: Numbers in Stats, period reports, and briefs [closed]"]
-    n5["dev-4y.1.4: The numbers band in Obsidian [in_progress]"]
+    n5["dev-4y.1.4: The numbers band in Obsidian [closed]"]
     n6["dev-4y.1.5: Update the hosts, add the config, and backfill [in_progress]"]
     n0 --> n1
     n1 --> n2
