@@ -83,8 +83,8 @@ flowchart TD
     n2["dev-55.1.1: Config keys, the picker, and the auto line in bob agents capacity [closed]"]
     n3["dev-55.1.2: Accept %sase:auto and save a real machine name [closed]"]
     n4["dev-55.1.3: Offer auto from %o:a, %sa, and the MACHINE menu [closed]"]
-    n5["dev-55.1.4: Bob Mac Capture applies auto and takes it back with Backspace [in_progress]"]
-    n6["dev-55.1.5: Turn it on in chezmoi and write down the term [in_progress]"]
+    n5["dev-55.1.4: Bob Mac Capture applies auto and takes it back with Backspace [closed]"]
+    n6["dev-55.1.5: Turn it on in chezmoi and write down the term [closed]"]
     n0 --> n1
     n1 --> n2
     n1 --> n3
@@ -105,8 +105,14 @@ flowchart TD
 | [bbugyi200.athena.dev-55.1.2](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-55.1.2/README.md) | [dev-55.1.2](dev-55.1.2.md) | 0 |
 | [bbugyi200.athena.dev-55.1.3](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-55.1.3/README.md) | [dev-55.1.3](dev-55.1.3.md) | 0 |
 | [bbugyi200.athena.dev-55.1.4](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-55.1.4.md) | [dev-55.1.4](dev-55.1.4.md) | 0 |
-| [bbugyi200.athena.dev-55.1.5](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-55.1.5/README.md) | [dev-55.1.5](dev-55.1.5.md) | 0 |
+| [bbugyi200.athena.dev-55.1.5](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-55.1.5/README.md) | [dev-55.1.5](dev-55.1.5.md) | 1 |
 | [bbugyi200.athena.dev-55.1.land](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-55.1.land/README.md) | [dev-55.1](dev-55.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| chezmoi | [`chezmoi@0c1de3a`](https://github.com/bbugyi200/dotfiles/commit/0c1de3a111f41a8fccee8931a632e671ba71cb1a) | feat(bob): turn on capacity pacing and keep hypnos out of it | [dev-55.1.5](dev-55.1.5.md) | 2027-01-01 01:58:14 EST |
 
 <!-- sase:referenced-by:start -->
 
