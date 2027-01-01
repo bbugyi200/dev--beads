@@ -106,13 +106,14 @@ flowchart TD
 | [bbugyi200.athena.dev-55.1.3](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-55.1.3/README.md) | [dev-55.1.3](dev-55.1.3.md) | 0 |
 | [bbugyi200.athena.dev-55.1.4](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-55.1.4.md) | [dev-55.1.4](dev-55.1.4.md) | 0 |
 | [bbugyi200.athena.dev-55.1.5](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-55.1.5/README.md) | [dev-55.1.5](dev-55.1.5.md) | 1 |
-| [bbugyi200.athena.dev-55.1.land](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-55.1.land/README.md) | [dev-55.1](dev-55.1.md) | 0 |
+| [bbugyi200.athena.dev-55.1.land](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-55.1.land/README.md) | [dev-55.1](dev-55.1.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | chezmoi | [`chezmoi@0c1de3a`](https://github.com/bbugyi200/dotfiles/commit/0c1de3a111f41a8fccee8931a632e671ba71cb1a) | feat(bob): turn on capacity pacing and keep hypnos out of it | [dev-55.1.5](dev-55.1.5.md) | 2027-01-01 01:58:14 EST |
+| dev--plans | [`dev--plans@59c8f84`](https://github.com/bugyi-life/dev--plans/commit/59c8f84dd827f15a1ff436bff2bb61b4f963755c) | chore(plans): mark the capacity pacing plan done | [dev-55.1](dev-55.1.md) | 2027-01-01 03:06:39 EST |
 
 <!-- sase:referenced-by:start -->
 
