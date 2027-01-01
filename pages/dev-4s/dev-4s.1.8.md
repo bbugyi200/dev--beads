@@ -38,8 +38,10 @@ Verified: sase tool run check passed (run a603ff57bb886e41d676c737109ad7d2), doc
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-4s.1.7][1] | Sibling state and notes for the contribute phase | 2 |
 | read-by | [agent:dev-4s.1.8][2] | Need the phase scope and design file | 2 |
+| read-by | [agent:dev-4s.1.9][3] | Sibling notes needed for the bridge phase | 1 |
 
 [1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.7/README.md
 [2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.8/README.md
+[3]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.9/README.md
 
 <!-- sase:referenced-by:end -->

@@ -30,7 +30,7 @@ Differs from the plan:
 
 ## Dependencies
 
-- **Blocks:** [dev-4s.1.11](dev-4s.1.11.md) ◐ · ⧖ 2026-12-30
+- **Blocks:** [dev-4s.1.11](dev-4s.1.11.md) ✓ · ⧖ 2026-12-30
 - **Depends on:** [dev-4s.1.7](dev-4s.1.7.md) ✓ · ⧖ 2026-12-30
 - **Depends on:** [dev-4s.1.8](dev-4s.1.8.md) ✓ · ⧖ 2026-12-30
 
@@ -47,7 +47,9 @@ Differs from the plan:
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-4s.1.7][1] | Sibling state and notes for the contribute phase | 3 |
+| read-by | [agent:dev-4s.1.9][2] | Confirm the close | 3 |
 
 [1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.7/README.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.9/README.md
 
 <!-- sase:referenced-by:end -->

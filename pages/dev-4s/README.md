@@ -99,7 +99,7 @@ flowchart TD
     n1["dev-4s.1: Bead followers: every agent in a swarm hears you, one agent answers [in_progress]"]
     n2["dev-4s.1.1: Count changes from launch, not from the first turn (sase) [closed]"]
     n3["dev-4s.1.10: Show the number of agents on the Agent Card (bob-plugins) [closed]"]
-    n4["dev-4s.1.11: Prove it with a real swarm (sase-bob, sase) [in_progress]"]
+    n4["dev-4s.1.11: Prove it with a real swarm (sase-bob, sase) [closed]"]
     n5["dev-4s.1.2: Tell the owner apart from other readers (sase-core, sase) [closed]"]
     n6["dev-4s.1.3: Make swarm members follow their bead (sase) [closed]"]
     n7["dev-4s.1.4: Show followers in sase bead (sase) [closed]"]
@@ -144,7 +144,7 @@ flowchart TD
 | [bbugyi200.athena.dev-4s.1.2](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.2/README.md) | [dev-4s.1.2](dev-4s.1.2.md) | 0 |
 | [bbugyi200.athena.dev-4s.1.3](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.3/README.md) | [dev-4s.1.3](dev-4s.1.3.md) | 0 |
 | [bbugyi200.athena.dev-4s.1.4](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.4/README.md) | [dev-4s.1.4](dev-4s.1.4.md) | 0 |
-| [bbugyi200.athena.dev-4s.1.5](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.5/README.md) | [dev-4s.1.5](dev-4s.1.5.md) | 2 |
+| [bbugyi200.athena.dev-4s.1.5](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.5/README.md) | [dev-4s.1.5](dev-4s.1.5.md) | 1 |
 | [bbugyi200.athena.dev-4s.1.6](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.6/README.md) | [dev-4s.1.6](dev-4s.1.6.md) | 0 |
 | [bbugyi200.athena.dev-4s.1.7](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.7/README.md) | [dev-4s.1.7](dev-4s.1.7.md) | 0 |
 | [bbugyi200.athena.dev-4s.1.8](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.8/README.md) | [dev-4s.1.8](dev-4s.1.8.md) | 0 |
@@ -156,7 +156,6 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | dev | [`a3c23ce`](https://github.com/bugyi-life/dev/commit/a3c23ce125f77e6f95264c057061965d80d0bc01) | docs(readme): add sase to public repository research | [dev-4s.1.5](dev-4s.1.5.md) | 2026-12-31 13:52:41 EST |
-| dev--research | [`dev--research@6def8bc`](https://github.com/bugyi-life/dev--research/commit/6def8bc631d4aebd2b1e3db74c0d22b24bc92a5d) | docs(research): index the bead followers report under sase | [dev-4s.1.5](dev-4s.1.5.md) | 2026-12-31 13:53:48 EST |
 
 <!-- sase:referenced-by:start -->
 

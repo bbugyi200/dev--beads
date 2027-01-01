@@ -41,12 +41,14 @@ follow: record follows at launch, send people's changes to followers, and never 
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:dev-4s.1.3][1] | Check for changes before closing | 4 |
-| read-by | [agent:dev-4s.1.4][2] | See what the previous phase landed | 3 |
-| read-by | [agent:dev-4s.1.7][3] | Sibling state and notes for the contribute phase | 2 |
+| read-by | [agent:dev-4f.1.land][1] | Independent sighting of the reboot e2e flake | 1 |
+| read-by | [agent:dev-4s.1.3][2] | Check for changes before closing | 4 |
+| read-by | [agent:dev-4s.1.4][3] | See what the previous phase landed | 3 |
+| read-by | [agent:dev-4s.1.7][4] | Sibling state and notes for the contribute phase | 2 |
 
-[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.3/README.md
-[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.4/README.md
-[3]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.7/README.md
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4f.1.land/README.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.3/README.md
+[3]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.4/README.md
+[4]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.7/README.md
 
 <!-- sase:referenced-by:end -->
