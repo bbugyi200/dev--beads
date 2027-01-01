@@ -26,3 +26,15 @@ serve: add the read-only GET /api/v1/capacity/days route to sase-core's gateway,
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.dev-54.1.2](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-54.1.2/README.md) | [dev-54.1.2](dev-54.1.2.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-54.1.2][1] | Check for bead changes before closing | 3 |
+
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-54.1.2/README.md
+
+<!-- sase:referenced-by:end -->

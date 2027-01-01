@@ -95,7 +95,7 @@ flowchart TD
     n2["dev-54.1.1: SASE records each day's capacity and queue waits [in_progress]"]
     n3["dev-54.1.2: The gateway serves the recorded days [closed]"]
     n4["dev-54.1.3: Start recording on all three machines [in_progress]"]
-    n5["dev-54.1.4: bob agents capacity --day reports one day [in_progress]"]
+    n5["dev-54.1.4: bob agents capacity --day reports one day [closed]"]
     n6["dev-54.1.5: Percent tallies and a detail line in bob [in_progress]"]
     n7["dev-54.1.6: The capacity chip in the Obsidian band [in_progress]"]
     n8["dev-54.1.7: Update bob, add the config, and collect the first days [in_progress]"]

@@ -13,7 +13,7 @@ tally: build on dev-4y.1.2 and dev-4y.1.3 to collect percent tallies with detail
 
 ## Dependencies
 
-- **Depends on:** [dev-54.1.4](dev-54.1.4.md) ◐ · ⧖ 2026-12-31
+- **Depends on:** [dev-54.1.4](dev-54.1.4.md) ✓ · ⧖ 2026-12-31
 - **Blocks:** [dev-54.1.6](dev-54.1.6.md) ◐ · ⧖ 2026-12-31
 
 ## Agents

@@ -2,14 +2,22 @@
 
 [Bead Pages](../README.md) / [dev-54.1](dev-54.1.md) / dev-54.1.4
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.dev-54--review](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-54.md) · **Assignee:** `dev-54.1.4` · **Size:** small
-**Created:** 2026-12-31 15:52:48 EST
+**Created:** 2026-12-31 15:52:48 EST · **Closed:** 2026-12-31 20:10:09 EST
 **Plan:** [202612/daily\_capacity\_tally.md](https://github.com/bugyi-life/dev--plans/blob/main/202612/daily_capacity_tally.md)
 
 ## Description
 
 fleet_day: add `bob agents capacity -d DAY` to bob-cli, which asks every machine for one day and returns the fleet's percent, queued agents, and queue minutes. Validate each day's coverage and support `sleeps` on a machine row.
+
+## Notes
+
+[2027-01-01T01:09:57Z · dev-54.1.4] PROPOSED FOLLOW-UP: flaky bob-cli test capture_clip::pins::tests::concurrent_saves_all_land_whole — under load (~20) a thread panics at src/native/capture_clip/pins/tests.rs:464 with Busy("saved clips are busy"); failed 1 of 5 full lib runs, no open task bead found, untouched by dev-54.1.4
+
+[2027-01-01T01:10:03Z · dev-54.1.4] PROPOSED FOLLOW-UP: flaky bob-cli test task_agent_ids::tests::only_changed_agent_notes_are_opened_again — "warm" pass reopened all three notes once in a full lib run (tests.rs:218); passed 6 reruns alone, no open task bead found, untouched by dev-54.1.4
+
+[2027-01-01T01:10:09Z · dev-54.1.4] Added bob agents capacity -d DAY and agents.machines[].sleeps in bob-cli. Verified: capacity lib tests and 10 CLI tests with fake curl pass; smoke run shows fleet line plus one per machine; just docs-check passes. sase tool run check: fmt, clippy and every non-lib target passed, but never green in one run — its lib target failed twice; the fixed fixture assertion aside, the only lib failures seen were two unrelated load flakes (see follow-ups), and lib reruns passed 11855/0. Not tested against a real gateway (recorder and route phases still open). For tally/gauge phases: percent, fill and step rules are src/native/agents/capacity/gauge.rs; the client color fixture is tests/fixtures/capacity/percent-gauge.json. docs/reference/configuration.md (5998) and json-outputs.md (6000) are at the 6000-word docs budget, so new text there needs equal trimming.
 
 ## Dependencies
 
