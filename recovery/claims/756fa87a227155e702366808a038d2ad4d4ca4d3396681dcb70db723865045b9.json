@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "project_id": "gh_bbugyi200__dev",
+  "epic_id": "dev-50.1",
+  "close_token": "dev-50.1.1:dev-50.1:000027:issue_closed:dev-50.1.1:1450a5e3025bbbe771eed7887a12aee6c3b6f342db3d235452e2f5e1cf43b22c",
+  "owner_machine": "athena",
+  "proc_id": "epic-recovery-756fa87a227155e702366808a038d2ad4d4ca4d3396681dcb70db723865045b9",
+  "request_fingerprint": "epic-recovery:756fa87a227155e702366808a038d2ad4d4ca4d3396681dcb70db723865045b9",
+  "activation_generation": 1,
+  "created_at": "2027-01-01T09:26:56Z"
+}
