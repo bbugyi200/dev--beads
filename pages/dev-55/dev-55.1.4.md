@@ -20,4 +20,4 @@ mac: apply Bob's fill edit as its own undo step, make the first Backspace remove
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.dev-55.1.4](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-55.1.4/README.md) | [dev-55.1.4](dev-55.1.4.md) | 0 |
+| [bbugyi200.athena.dev-55.1.4](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-55.1.4.md) | [dev-55.1.4](dev-55.1.4.md) | 0 |
