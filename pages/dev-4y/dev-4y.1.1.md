@@ -28,3 +28,15 @@ bead-counts: add the read-only `sase bob stats` command to sase-bob, which count
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.dev-4y.1.1](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-4y.1.1/README.md) | [dev-4y.1.1](dev-4y.1.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-4y.1.1][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-4y.1.1/README.md
+
+<!-- sase:referenced-by:end -->

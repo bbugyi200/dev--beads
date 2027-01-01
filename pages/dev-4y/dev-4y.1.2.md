@@ -21,7 +21,7 @@ collect: add `stats.numbers` and `stats.collect` config, `bob stats collect`, th
 
 ## Dependencies
 
-- **Blocks:** [dev-4y.1.3](dev-4y.1.3.md) ◐ · ⧖ 2026-12-31
+- **Blocks:** [dev-4y.1.3](dev-4y.1.3.md) ✓ · ⧖ 2026-12-31
 - **Blocks:** [dev-4y.1.5](dev-4y.1.5.md) ◐ · ⧖ 2026-12-31
 
 ## Agents

@@ -15,7 +15,7 @@ turn-on: update the Bob hosts, commit the four-number config in chezmoi, dry-run
 
 - **Depends on:** [dev-4y.1.1](dev-4y.1.1.md) ✓ · ⧖ 2026-12-31
 - **Depends on:** [dev-4y.1.2](dev-4y.1.2.md) ✓ · ⧖ 2026-12-31
-- **Depends on:** [dev-4y.1.3](dev-4y.1.3.md) ◐ · ⧖ 2026-12-31
+- **Depends on:** [dev-4y.1.3](dev-4y.1.3.md) ✓ · ⧖ 2026-12-31
 - **Depends on:** [dev-4y.1.4](dev-4y.1.4.md) ◐ · ⧖ 2026-12-31
 
 ## Agents

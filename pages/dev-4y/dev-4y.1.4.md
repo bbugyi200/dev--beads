@@ -13,7 +13,7 @@ band: paint the tinted numbers band under the six facts on daily and period stri
 
 ## Dependencies
 
-- **Depends on:** [dev-4y.1.3](dev-4y.1.3.md) ◐ · ⧖ 2026-12-31
+- **Depends on:** [dev-4y.1.3](dev-4y.1.3.md) ✓ · ⧖ 2026-12-31
 - **Blocks:** [dev-4y.1.5](dev-4y.1.5.md) ◐ · ⧖ 2026-12-31
 
 ## Agents

@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/bob_daily_numbers.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bugyi-life/dev--plans/blob/main/202612/bob_daily_numbers.md
 
@@ -37,8 +37,10 @@ Every finished day's note holds its SASE commits, approved plans, and Bob beads 
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:dev-4y.1.2][1] | Epic notes and phase states | 2 |
+| read-by | [agent:dev-4y.1.1][1] | Check epic notes and sibling phases | 1 |
+| read-by | [agent:dev-4y.1.2][2] | Epic notes and phase states | 2 |
 
-[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-4y.1.2/README.md
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-4y.1.1/README.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-4y.1.2/README.md
 
 <!-- sase:referenced-by:end -->

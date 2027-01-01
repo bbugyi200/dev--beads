@@ -16,7 +16,7 @@
 | implemented-by | [plan:202612/bob_daily_numbers.md][2] | approved plan for this task |
 | related | [bead:dev-54][3] | dev-54 — mentions → dev-4y |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bugyi-life/dev--research/blob/HEAD/202612/bob_daily_tally/bob_daily_tally__final.md
 [2]: https://github.com/bugyi-life/dev--plans/blob/main/202612/bob_daily_numbers.md
@@ -80,7 +80,7 @@ flowchart TD
     n1["dev-4y.1: Daily numbers in Bob notes [in_progress]"]
     n2["dev-4y.1.1: sase bob stats counts Bob beads by day [closed]"]
     n3["dev-4y.1.2: Configurable collection into daily notes [closed]"]
-    n4["dev-4y.1.3: Numbers in Stats, period reports, and briefs [in_progress]"]
+    n4["dev-4y.1.3: Numbers in Stats, period reports, and briefs [closed]"]
     n5["dev-4y.1.4: The numbers band in Obsidian [in_progress]"]
     n6["dev-4y.1.5: Update the hosts, add the config, and backfill [in_progress]"]
     n0 --> n1
@@ -103,7 +103,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.dev-4y.1.1](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-4y.1.1/README.md) | [dev-4y.1.1](dev-4y.1.1.md) | 0 |
 | [bbugyi200.apollo.dev-4y.1.2](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-4y.1.2/README.md) | [dev-4y.1.2](dev-4y.1.2.md) | 0 |
-| [bbugyi200.apollo.dev-4y.1.3](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-4y.1.3/README.md) | [dev-4y.1.3](dev-4y.1.3.md) | 0 |
+| [bbugyi200.apollo.dev-4y.1.3](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-4y.1.3.md) | [dev-4y.1.3](dev-4y.1.3.md) | 0 |
 | [bbugyi200.apollo.dev-4y.1.4](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-4y.1.4/README.md) | [dev-4y.1.4](dev-4y.1.4.md) | 0 |
 | [bbugyi200.apollo.dev-4y.1.5](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-4y.1.5/README.md) | [dev-4y.1.5](dev-4y.1.5.md) | 0 |
 | [bbugyi200.apollo.dev-4y.1.land](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-4y.1.land/README.md) | [dev-4y.1](dev-4y.1.md) | 0 |
@@ -114,10 +114,12 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:dev-4y.cld][1] | Read task brief for research | 1 |
-| read-by | [agent:dev-4y.final][2] | Understand task requirements and instructions | 1 |
+| read-by | [agent:dev-4y.1.1][1] | Context on parent task | 1 |
+| read-by | [agent:dev-4y.cld][2] | Read task brief for research | 1 |
+| read-by | [agent:dev-4y.final][3] | Understand task requirements and instructions | 1 |
 
-[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-4y.cld/README.md
-[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-4y.final/README.md
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-4y.1.1/README.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-4y.cld/README.md
+[3]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-4y.final/README.md
 
 <!-- sase:referenced-by:end -->
