@@ -1,0 +1,17 @@
+# Bead: dev-66.1.6 — Show and edit an agent's level
+
+[Bead Pages](../README.md) / [dev-66.1](dev-66.1.md) / dev-66.1.6
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.dev-66.plan](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-66.plan.md) · **Assignee:** `dev-66.1.6` · **Size:** medium
+**Created:** 2027-01-01 14:21:07 EST
+**Plan:** [202701/urgency\_profiles.md](https://github.com/bugyi-life/dev--plans/blob/main/202701/urgency_profiles.md)
+
+## Description
+
+rows: show the level on agent rows and in the Queue field, on other machines' rows too, and edit it in the wait editor.
+
+## Dependencies
+
+- **Depends on:** [dev-66.1.2](dev-66.1.2.md) ◐ · ⧖ 2027-01-01
+- **Blocks:** [dev-66.1.8](dev-66.1.8.md) ◐ · ⧖ 2027-01-01
