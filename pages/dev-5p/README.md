@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / dev-5p
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
-**Created:** 2027-01-01 08:03:37 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-5p` · **Size:** large
+**Created:** 2027-01-01 08:03:37 EST · **Closed:** 2027-01-01 09:42:32 EST
 
 <!-- sase:links:start -->
 
@@ -12,9 +12,11 @@
 
 | Relation | Artifact | Why |
 | --- | --- | --- |
-| related | [bead:sase-2a0][1] | dev-5p — mentions → sase-2a0 |
+| implemented-by | [plan:202701/failed_epic_card_resumes.md][1] | approved plan for this task |
+| related | [bead:sase-2a0][2] | dev-5p — mentions → sase-2a0 |
 
-[1]: https://github.com/sase-org/sase--beads/blob/HEAD/pages/sase-2a0/README.md
+[1]: https://github.com/bugyi-life/dev--plans/blob/main/202701/failed_epic_card_resumes.md
+[2]: https://github.com/sase-org/sase--beads/blob/HEAD/pages/sase-2a0/README.md
 
 <!-- sase:links:end -->
 
@@ -65,9 +67,19 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 Before you recommend or plan anything that touches a linked task, check for its approved plans and research with `sase bead read <bead> -r "<why>"`. A row omits a bead's research and may omit a plan or predate its approval. Open a plan or report with `sase artifact read -p <project> <ref> "<why>"`.
 
+## Notes
+
+[2027-01-01T14:42:32Z · dev-5p--code] sase tool run check passed in sase-bob. With real bob and source SASE, the takeover, plans, completion, research, swarms, crash, agent log, logged runs and questions e2e suites passed (107 cases, none skipped). The live sase-2a0 card was still Failed: athena does not run this code yet.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["dev-5p: Fix whatever is causing the “Add a `role=&lt;role&gt;` kwarg to the `%queue` directive!” (bead:sase-2a0) task to show that its agent has failed! [open]"]
+    n0["dev-5p: Fix whatever is causing the “Add a `role=&lt;role&gt;` kwarg to the `%queue` directive!” (bead:sase-2a0) task to show that its agent has failed! [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-5p](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-5p.md) | [dev-5p](README.md) | 0 |
