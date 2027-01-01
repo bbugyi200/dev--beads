@@ -149,13 +149,14 @@ flowchart TD
 | [bbugyi200.athena.dev-4s.1.7](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.7/README.md) | [dev-4s.1.7](dev-4s.1.7.md) | 0 |
 | [bbugyi200.athena.dev-4s.1.8](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.8/README.md) | [dev-4s.1.8](dev-4s.1.8.md) | 0 |
 | [bbugyi200.athena.dev-4s.1.9](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-4s.1.9/README.md) | [dev-4s.1.9](dev-4s.1.9.md) | 0 |
-| [bbugyi200.athena.dev-4s.1.land](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-4s.1.land.md) | [dev-4s.1](dev-4s.1.md) | 0 |
+| [bbugyi200.athena.dev-4s.1.land](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-4s.1.land.md) | [dev-4s.1](dev-4s.1.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | dev | [`a3c23ce`](https://github.com/bugyi-life/dev/commit/a3c23ce125f77e6f95264c057061965d80d0bc01) | docs(readme): add sase to public repository research | [dev-4s.1.5](dev-4s.1.5.md) | 2026-12-31 13:52:41 EST |
+| dev--plans | [`dev--plans@57867e0`](https://github.com/bugyi-life/dev--plans/commit/57867e024c85bb25ae9021447ed88c7362622f59) | chore(plans): mark the bead followers epic as done | [dev-4s.1](dev-4s.1.md) | 2027-01-01 02:49:21 EST |
 
 <!-- sase:referenced-by:start -->
 
