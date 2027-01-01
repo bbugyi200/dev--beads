@@ -14,6 +14,8 @@
 | --- | --- | --- |
 | related | [bead:dev-4f][1] | dev-5x — mentions → dev-4f |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-4f/README.md
 
 <!-- sase:links:end -->
@@ -83,10 +85,23 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.dev-5x](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-5x/README.md) | [dev-5x](README.md) | 1 |
+| [bbugyi200.athena.dev-5x](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-5x.md) | [dev-5x](README.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | dev--research | [`dev--research@f3957b5`](https://github.com/bugyi-life/dev--research/commit/f3957b55dea7cbde9d9c928aaf017c21548d35b7) | docs(research): show how a swarm's last agent can beat its best attempt | [dev-5x](README.md) | 2027-01-01 12:34:06 EST |
+| dev--research | [`dev--research@b410473`](https://github.com/bugyi-life/dev--research/commit/b410473f0650c26dc9e8fea42af75a5ebddb22b3) | docs(research): critique the proposed swarm landing macro | [dev-5x](README.md) | 2027-01-01 12:47:41 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-5x][1] | Need the task scope | 1 |
+
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-5x.md
+
+<!-- sase:referenced-by:end -->
