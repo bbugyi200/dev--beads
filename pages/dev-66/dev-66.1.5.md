@@ -36,8 +36,10 @@ jobs: give job_level to agents that a job proposes and to reviewed standing runs
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:dev-66.1.5--1][1] | Verify phase scope, notes, and epic decisions after monitor completion | 1 |
+| read-by | [agent:dev-66.1.4][1] | See what the jobs phase needs from the launch value | 1 |
+| read-by | [agent:dev-66.1.5--1][2] | Verify phase scope, notes, and epic decisions after monitor completion | 1 |
 
-[1]: https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-66.1.5.md
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-66.1.4/README.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-66.1.5.md
 
 <!-- sase:referenced-by:end -->

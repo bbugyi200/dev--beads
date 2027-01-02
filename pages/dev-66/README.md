@@ -152,7 +152,7 @@ flowchart TD
     n4["dev-66.1.3: The sase urgency command and the %u menu [in_progress]"]
     n5["dev-66.1.4: The level follows the work [closed]"]
     n6["dev-66.1.5: Jobs and researchers [closed]"]
-    n7["dev-66.1.6: Show and edit an agent's level [in_progress]"]
+    n7["dev-66.1.6: Show and edit an agent's level [closed]"]
     n8["dev-66.1.7: The profile chip and picker [in_progress]"]
     n9["dev-66.1.8: Turn it on for all three machines [in_progress]"]
     n0 --> n1

@@ -16,7 +16,7 @@ rollout: check that every machine has the new SASE, then configure levels and pr
 - **Depends on:** [dev-66.1.3](dev-66.1.3.md) ◐ · ⧖ 2027-01-01
 - **Depends on:** [dev-66.1.4](dev-66.1.4.md) ✓ · ⧖ 2027-01-01
 - **Depends on:** [dev-66.1.5](dev-66.1.5.md) ✓ · ⧖ 2027-01-01
-- **Depends on:** [dev-66.1.6](dev-66.1.6.md) ◐ · ⧖ 2027-01-01
+- **Depends on:** [dev-66.1.6](dev-66.1.6.md) ✓ · ⧖ 2027-01-01
 - **Depends on:** [dev-66.1.7](dev-66.1.7.md) ◐ · ⧖ 2027-01-01
 
 ## Agents
