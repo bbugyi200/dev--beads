@@ -17,7 +17,7 @@
 | related | [bead:sase-2a0][3] | dev-66 — mentions → sase-2a0 |
 | related | [bead:sase-2b9][4] | sase-2b9 — mentions → dev-66 |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bugyi-life/dev--research/blob/HEAD/202701/urgency_profiles/urgency_profiles__final.md
 [2]: https://github.com/bugyi-life/dev--plans/blob/main/202701/urgency_profiles.md
@@ -197,14 +197,16 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:dev-66.cld][1] | My research brief | 1 |
-| read-by | [agent:dev-66.final][2] | Lead research for dev-66 | 1 |
-| read-by | [agent:dev-66.gem][3] | Inspect full bead dev-66 metadata and linked context | 1 |
-| read-by | [agent:dev-66.grk][4] | Load the urgency profiles task, instructions, and links | 1 |
+| read-by | [agent:dev-66.1.2][1] | Find the open ids for epic-symbol lines | 1 |
+| read-by | [agent:dev-66.cld][2] | My research brief | 1 |
+| read-by | [agent:dev-66.final][3] | Lead research for dev-66 | 1 |
+| read-by | [agent:dev-66.gem][4] | Inspect full bead dev-66 metadata and linked context | 1 |
+| read-by | [agent:dev-66.grk][5] | Load the urgency profiles task, instructions, and links | 1 |
 
-[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-66.cld/README.md
-[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-66.final/README.md
-[3]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-66.gem/README.md
-[4]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-66.grk/README.md
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-66.1.2/README.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-66.cld/README.md
+[3]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-66.final/README.md
+[4]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-66.gem/README.md
+[5]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-66.grk/README.md
 
 <!-- sase:referenced-by:end -->

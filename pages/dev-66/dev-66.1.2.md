@@ -48,7 +48,9 @@ levels: add the urgency config, accept %u in prompts, save the level, and use it
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-66.1.1--1][1] | See what the next phase needs from core | 1 |
+| read-by | [agent:dev-66.1.2][2] | Confirm notes and check for changes before closing | 2 |
 
 [1]: https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-66.1.1.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-66.1.2/README.md
 
 <!-- sase:referenced-by:end -->

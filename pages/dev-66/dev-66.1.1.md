@@ -44,7 +44,9 @@ core: parse %u, pick the profile for a moment, work out a level's limit, judge a
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-66.1.1--1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:dev-66.1.2][2] | See what the core phase landed | 1 |
 
 [1]: https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-66.1.1.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-66.1.2/README.md
 
 <!-- sase:referenced-by:end -->
