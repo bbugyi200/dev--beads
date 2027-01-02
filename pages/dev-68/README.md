@@ -73,7 +73,7 @@ flowchart TD
     n0["dev-68: When I cancel an Obsidian task that is associated with a running agent, that agent should not show with a FAILED status. [in_progress]"]
     n1["dev-68.1: Show a canceled task's agent as CANCELED, never FAILED [in_progress]"]
     n2["dev-68.1.1: Teach sase-core the CANCELED status [closed]"]
-    n3["dev-68.1.2: Read canceled turns consistently across SASE [in_progress]"]
+    n3["dev-68.1.2: Read canceled turns consistently across SASE [closed]"]
     n4["dev-68.1.3: Draw canceled rows and start writing the label [in_progress]"]
     n0 --> n1
     n1 --> n2

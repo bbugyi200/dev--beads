@@ -13,7 +13,7 @@ rows: in sase, show the reason, keep the right actions, skip unread marks and up
 
 ## Dependencies
 
-- **Depends on:** [dev-68.1.2](dev-68.1.2.md) ◐ · ⧖ 2027-01-01
+- **Depends on:** [dev-68.1.2](dev-68.1.2.md) ✓ · ⧖ 2027-01-01
 
 ## Agents
 

@@ -17,10 +17,22 @@ core: in sase-core, file CANCELED under Done, let it win over DONE in a finished
 
 ## Dependencies
 
-- **Blocks:** [dev-68.1.2](dev-68.1.2.md) ◐ · ⧖ 2027-01-01
+- **Blocks:** [dev-68.1.2](dev-68.1.2.md) ✓ · ⧖ 2027-01-01
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-68.1.1](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-68.1.1.md) | [dev-68.1.1](dev-68.1.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-68.1.1--1][1] | Check live bead before closing | 1 |
+
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-68.1.1.md
+
+<!-- sase:referenced-by:end -->
