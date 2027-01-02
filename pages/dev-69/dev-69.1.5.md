@@ -17,3 +17,9 @@ note-typing: apply the new edits with one undo each, ask once after an edit, and
 - **Depends on:** [dev-69.1.4](dev-69.1.4.md) ◐ · ⧖ 2027-01-01
 - **Blocks:** [dev-69.1.6](dev-69.1.6.md) ◐ · ⧖ 2027-01-01
 - **Blocks:** [dev-69.1.7](dev-69.1.7.md) ◐ · ⧖ 2027-01-01
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-69.1.5](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-69.1.5/README.md) | [dev-69.1.5](dev-69.1.5.md) | 0 |

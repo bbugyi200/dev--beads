@@ -15,3 +15,9 @@ panel-typing: request server edits for typed {, | and }, apply them with one und
 
 - **Depends on:** [dev-69.1.5](dev-69.1.5.md) ◐ · ⧖ 2027-01-01
 - **Blocks:** [dev-69.1.8](dev-69.1.8.md) ◐ · ⧖ 2027-01-01
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-69.1.7](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-69.1.7/README.md) | [dev-69.1.7](dev-69.1.7.md) | 0 |

@@ -13,6 +13,12 @@ typing: answer typed {, | and } with edits, write the case file every editor run
 
 ## Dependencies
 
-- **Depends on:** [dev-69.1.2](dev-69.1.2.md) ◐ · ⧖ 2027-01-01
+- **Depends on:** [dev-69.1.2](dev-69.1.2.md) ✓ · ⧖ 2027-01-01
 - **Blocks:** [dev-69.1.5](dev-69.1.5.md) ◐ · ⧖ 2027-01-01
 - **Blocks:** [dev-69.1.9](dev-69.1.9.md) ◐ · ⧖ 2027-01-01
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-69.1.3](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-69.1.3/README.md) | [dev-69.1.3](dev-69.1.3.md) | 0 |

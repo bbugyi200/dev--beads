@@ -14,3 +14,9 @@ composer: move sase's core pin and replace the composer's own fork editing with 
 ## Dependencies
 
 - **Depends on:** [dev-69.1.3](dev-69.1.3.md) ◐ · ⧖ 2027-01-01
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-69.1.9](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-69.1.9/README.md) | [dev-69.1.9](dev-69.1.9.md) | 0 |

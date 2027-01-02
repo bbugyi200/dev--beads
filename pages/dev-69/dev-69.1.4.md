@@ -14,5 +14,11 @@ menus: offer models and efforts after |, the two kinds of step, earlier step nam
 ## Dependencies
 
 - **Depends on:** [dev-69.1.1](dev-69.1.1.md) ◐ · ⧖ 2027-01-01
-- **Depends on:** [dev-69.1.2](dev-69.1.2.md) ◐ · ⧖ 2027-01-01
+- **Depends on:** [dev-69.1.2](dev-69.1.2.md) ✓ · ⧖ 2027-01-01
 - **Blocks:** [dev-69.1.5](dev-69.1.5.md) ◐ · ⧖ 2027-01-01
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-69.1.4](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-69.1.4/README.md) | [dev-69.1.4](dev-69.1.4.md) | 0 |

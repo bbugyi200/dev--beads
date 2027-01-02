@@ -14,3 +14,9 @@ note-view: draw the step line, add Ctrl+G then -, and show the agent chip and it
 ## Dependencies
 
 - **Depends on:** [dev-69.1.5](dev-69.1.5.md) ◐ · ⧖ 2027-01-01
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-69.1.6](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-69.1.6/README.md) | [dev-69.1.6](dev-69.1.6.md) | 0 |

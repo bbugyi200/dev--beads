@@ -14,3 +14,9 @@ edits: end every completion at the edge of its branch, and complete values insid
 ## Dependencies
 
 - **Blocks:** [dev-69.1.4](dev-69.1.4.md) ◐ · ⧖ 2027-01-01
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-69.1.1](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-69.1.1/README.md) | [dev-69.1.1](dev-69.1.1.md) | 0 |
