@@ -101,7 +101,7 @@ Before you recommend or plan anything that touches a linked task, check for its 
 flowchart TD
     n0["dev-69: Add excellent support for `%{ foo | bar }` style alternations and `---` separators inside of sase blocks to Obsidian and the capture panel! [in_progress]"]
     n1["dev-69.1: Write forks and steps in SASE blocks with real editor help [in_progress]"]
-    n2["dev-69.1.1: Stop completion from deleting text in a fork (sase-core) [in_progress]"]
+    n2["dev-69.1.1: Stop completion from deleting text in a fork (sase-core) [closed]"]
     n3["dev-69.1.2: Read steps the way the planner does, and flag three mistakes (sase-core) [closed]"]
     n4["dev-69.1.3: Add the typing edits and their shared case file (sase-core) [in_progress]"]
     n5["dev-69.1.4: Add the menus and step labels (sase-core) [in_progress]"]

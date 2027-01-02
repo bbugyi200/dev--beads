@@ -33,3 +33,15 @@ steps: share one step splitter with the planner, add the cut-fork, lost-first-st
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-69.1.2](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-69.1.2/README.md) | [dev-69.1.2](dev-69.1.2.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-69.1.2][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-69.1.2/README.md
+
+<!-- sase:referenced-by:end -->
