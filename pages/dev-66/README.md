@@ -151,7 +151,7 @@ flowchart TD
     n3["dev-66.1.2: A level works for one agent [closed]"]
     n4["dev-66.1.3: The sase urgency command and the %u menu [in_progress]"]
     n5["dev-66.1.4: The level follows the work [in_progress]"]
-    n6["dev-66.1.5: Jobs and researchers [in_progress]"]
+    n6["dev-66.1.5: Jobs and researchers [closed]"]
     n7["dev-66.1.6: Show and edit an agent's level [in_progress]"]
     n8["dev-66.1.7: The profile chip and picker [in_progress]"]
     n9["dev-66.1.8: Turn it on for all three machines [in_progress]"]
@@ -185,7 +185,7 @@ flowchart TD
 | [bbugyi200.athena.dev-66.1.2](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-66.1.2/README.md) | [dev-66.1.2](dev-66.1.2.md) | 0 |
 | [bbugyi200.athena.dev-66.1.3](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-66.1.3/README.md) | [dev-66.1.3](dev-66.1.3.md) | 0 |
 | [bbugyi200.athena.dev-66.1.4](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-66.1.4/README.md) | [dev-66.1.4](dev-66.1.4.md) | 0 |
-| [bbugyi200.athena.dev-66.1.5](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-66.1.5/README.md) | [dev-66.1.5](dev-66.1.5.md) | 0 |
+| [bbugyi200.athena.dev-66.1.5](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-66.1.5.md) | [dev-66.1.5](dev-66.1.5.md) | 0 |
 | [bbugyi200.athena.dev-66.1.6](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-66.1.6/README.md) | [dev-66.1.6](dev-66.1.6.md) | 0 |
 | [bbugyi200.athena.dev-66.1.7](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-66.1.7/README.md) | [dev-66.1.7](dev-66.1.7.md) | 0 |
 | [bbugyi200.athena.dev-66.1.8](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-66.1.8/README.md) | [dev-66.1.8](dev-66.1.8.md) | 0 |
