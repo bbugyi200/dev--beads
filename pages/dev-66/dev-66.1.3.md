@@ -21,4 +21,4 @@ cli: add sase urgency list, set and auto, and show each level's description when
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.dev-66.1.3](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-66.1.3/README.md) | [dev-66.1.3](dev-66.1.3.md) | 0 |
+| [bbugyi200.athena.dev-66.1.3](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-66.1.3.md) | [dev-66.1.3](dev-66.1.3.md) | 0 |

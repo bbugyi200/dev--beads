@@ -35,6 +35,8 @@ Typing %u:2 says how soon a piece of work should start, a profile such as Sleepi
 
 The Bob Task section of dev-66 is the current version.
 
+[2027-01-02T07:42:34Z · sase-2ba.plan--code] DISCOVERED ISSUE: on sase master fcbe7bec4f, symvision fails (just _lint-symvision) because set_urgency_profile and clear_urgency_profile in src/sase/core/runner_slots/urgency.py have no caller outside tests. Came in with a3eba9043e. Add the caller, or an --epic-symbol entry until a later phase uses them.
+
 ## Agents
 
 | Agent | Bead | Commits |
