@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / dev-4y
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-4y.plan` · **Size:** large
-**Created:** 2026-12-31 13:14:45 EST
+**Created:** 2026-12-31 13:14:45 EST · **Closed:** 2027-01-02 03:37:34 EST
 
 <!-- sase:links:start -->
 
@@ -14,13 +14,15 @@
 | --- | --- | --- |
 | derives-from | [research:202612/bob_daily_tally/bob_daily_tally__final.md][1] | Sets the design: nightly collection, numbers in daily notes, one numbers band, and committed plans as approved plans |
 | implemented-by | [plan:202612/bob_daily_numbers.md][2] | approved plan for this task |
-| related | [bead:dev-54][3] | dev-54 — mentions → dev-4y |
+| related | [bead:bob-cli-1bu][3] | bob-cli-1bu — inspired by → dev-4y · The idea came from the other task; neither one waits on the other. |
+| related | [bead:dev-54][4] | dev-54 — mentions → dev-4y |
 
 _Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bugyi-life/dev--research/blob/HEAD/202612/bob_daily_tally/bob_daily_tally__final.md
 [2]: https://github.com/bugyi-life/dev--plans/blob/main/202612/bob_daily_numbers.md
-[3]: https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-54/README.md
+[3]: https://github.com/bobs-org/bob-cli--beads/blob/HEAD/pages/bob-cli-1bu/README.md
+[4]: https://github.com/bugyi-life/dev--beads/blob/main/pages/dev-54/README.md
 
 <!-- sase:links:end -->
 
@@ -76,13 +78,13 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["dev-4y: Start adding the total number of sase commits, approved plans, and bob beads opened/closed to every daily file the next day! [in_progress]"]
-    n1["dev-4y.1: Daily numbers in Bob notes [in_progress]"]
+    n0["dev-4y: Start adding the total number of sase commits, approved plans, and bob beads opened/closed to every daily file the next day! [closed]"]
+    n1["dev-4y.1: Daily numbers in Bob notes [closed]"]
     n2["dev-4y.1.1: sase bob stats counts Bob beads by day [closed]"]
     n3["dev-4y.1.2: Configurable collection into daily notes [closed]"]
     n4["dev-4y.1.3: Numbers in Stats, period reports, and briefs [closed]"]
     n5["dev-4y.1.4: The numbers band in Obsidian [closed]"]
-    n6["dev-4y.1.5: Update the hosts, add the config, and backfill [in_progress]"]
+    n6["dev-4y.1.5: Update the hosts, add the config, and backfill [closed]"]
     n0 --> n1
     n1 --> n2
     n1 --> n3
@@ -106,13 +108,14 @@ flowchart TD
 | [bbugyi200.apollo.dev-4y.1.3](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-4y.1.3.md) | [dev-4y.1.3](dev-4y.1.3.md) | 0 |
 | [bbugyi200.apollo.dev-4y.1.4](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-4y.1.4/README.md) | [dev-4y.1.4](dev-4y.1.4.md) | 0 |
 | [bbugyi200.apollo.dev-4y.1.5](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-4y.1.5.md) | [dev-4y.1.5](dev-4y.1.5.md) | 1 |
-| [bbugyi200.apollo.dev-4y.1.land](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-4y.1.land/README.md) | [dev-4y.1](dev-4y.1.md) | 0 |
+| [bbugyi200.apollo.dev-4y.1.land](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-4y.1.land.md) | [dev-4y.1](dev-4y.1.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | chezmoi | [`chezmoi@5b1b427`](https://github.com/bbugyi200/dotfiles/commit/5b1b4278ab0446d255a7bdb8bce6b253fb10a85c) | feat(bob): configure daily numbers collection for Bob stats | [dev-4y.1.5](dev-4y.1.5.md) | 2027-01-01 12:15:22 EST |
+| dev--plans | [`dev--plans@954f498`](https://github.com/bugyi-life/dev--plans/commit/954f498cb4d3a79347f5dcb2ba41406d14b45e41) | docs(plans): mark the daily numbers epic done | [dev-4y.1](dev-4y.1.md) | 2027-01-02 03:38:27 EST |
 
 <!-- sase:referenced-by:start -->
 

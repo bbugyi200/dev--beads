@@ -24,7 +24,7 @@ band: paint the tinted numbers band under the six facts on daily and period stri
 ## Dependencies
 
 - **Depends on:** [dev-4y.1.3](dev-4y.1.3.md) ✓ · ⧖ 2026-12-31
-- **Blocks:** [dev-4y.1.5](dev-4y.1.5.md) ◐ · ⧖ 2026-12-31
+- **Blocks:** [dev-4y.1.5](dev-4y.1.5.md) ✓ · ⧖ 2026-12-31
 
 ## Agents
 
@@ -39,7 +39,9 @@ band: paint the tinted numbers band under the six facts on daily and period stri
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-4y.1.4][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:dev-54.1.6][2] | This phase builds on its band | 1 |
 
 [1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-4y.1.4/README.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-54.1.6/README.md
 
 <!-- sase:referenced-by:end -->

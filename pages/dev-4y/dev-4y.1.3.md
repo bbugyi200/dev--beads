@@ -23,8 +23,8 @@ report: add the ordered `numbers` list to `bob stats show` and `bob periods show
 
 - **Depends on:** [dev-4y.1.2](dev-4y.1.2.md) ✓ · ⧖ 2026-12-31
 - **Blocks:** [dev-4y.1.4](dev-4y.1.4.md) ✓ · ⧖ 2026-12-31
-- **Blocks:** [dev-4y.1.5](dev-4y.1.5.md) ◐ · ⧖ 2026-12-31
-- **Blocks:** [dev-54.1.5](../dev-54/dev-54.1.5.md) ◐ · ⧖ 2026-12-31
+- **Blocks:** [dev-4y.1.5](dev-4y.1.5.md) ✓ · ⧖ 2026-12-31
+- **Blocks:** [dev-54.1.5](../dev-54/dev-54.1.5.md) ✓ · ⧖ 2026-12-31
 
 ## Agents
 
@@ -40,8 +40,10 @@ report: add the ordered `numbers` list to `bob stats show` and `bob periods show
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-4y.1.3--3][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:dev-4y.1.4][2] | See what the previous phase landed | 2 |
+| read-by | [agent:dev-54.1.5--1][3] | Confirm resolution of the prerequisite phase | 1 |
 
 [1]: https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-4y.1.3.md
 [2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-4y.1.4/README.md
+[3]: https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-54.1.5.md
 
 <!-- sase:referenced-by:end -->

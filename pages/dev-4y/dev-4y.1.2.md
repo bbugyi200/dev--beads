@@ -22,7 +22,7 @@ collect: add `stats.numbers` and `stats.collect` config, `bob stats collect`, th
 ## Dependencies
 
 - **Blocks:** [dev-4y.1.3](dev-4y.1.3.md) ✓ · ⧖ 2026-12-31
-- **Blocks:** [dev-4y.1.5](dev-4y.1.5.md) ◐ · ⧖ 2026-12-31
+- **Blocks:** [dev-4y.1.5](dev-4y.1.5.md) ✓ · ⧖ 2026-12-31
 
 ## Agents
 
@@ -38,8 +38,10 @@ collect: add `stats.numbers` and `stats.collect` config, `bob stats collect`, th
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-4y.1.2][1] | Need the phase scope and design file | 2 |
 | read-by | [agent:dev-4y.1.3--3][2] | Need what the previous phase landed and its notes | 1 |
+| read-by | [agent:dev-54.1.5--1][3] | Need contract notes from prior phases | 1 |
 
 [1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.apollo.dev-4y.1.2/README.md
 [2]: https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-4y.1.3.md
+[3]: https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.apollo.dev-54.1.5.md
 
 <!-- sase:referenced-by:end -->

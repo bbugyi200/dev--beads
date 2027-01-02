@@ -21,7 +21,7 @@ bead-counts: add the read-only `sase bob stats` command to sase-bob, which count
 
 ## Dependencies
 
-- **Blocks:** [dev-4y.1.5](dev-4y.1.5.md) ◐ · ⧖ 2026-12-31
+- **Blocks:** [dev-4y.1.5](dev-4y.1.5.md) ✓ · ⧖ 2026-12-31
 
 ## Agents
 
