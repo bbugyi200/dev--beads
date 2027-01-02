@@ -41,7 +41,9 @@ travel: carry the level through sessions, swarms, restarts, epics and the approv
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-66.1.4][1] | Check for changes before closing | 2 |
+| read-by | [agent:dev-66.1.6][2] | See sibling phase state and notes | 2 |
 
 [1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-66.1.4/README.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-66.1.6/README.md
 
 <!-- sase:referenced-by:end -->

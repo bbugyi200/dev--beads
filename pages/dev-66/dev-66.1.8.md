@@ -13,7 +13,7 @@ rollout: check that every machine has the new SASE, then configure levels and pr
 
 ## Dependencies
 
-- **Depends on:** [dev-66.1.3](dev-66.1.3.md) ◐ · ⧖ 2027-01-01
+- **Depends on:** [dev-66.1.3](dev-66.1.3.md) ✓ · ⧖ 2027-01-01
 - **Depends on:** [dev-66.1.4](dev-66.1.4.md) ✓ · ⧖ 2027-01-01
 - **Depends on:** [dev-66.1.5](dev-66.1.5.md) ✓ · ⧖ 2027-01-01
 - **Depends on:** [dev-66.1.6](dev-66.1.6.md) ✓ · ⧖ 2027-01-01
@@ -24,3 +24,15 @@ rollout: check that every machine has the new SASE, then configure levels and pr
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-66.1.8](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-66.1.8/README.md) | [dev-66.1.8](dev-66.1.8.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-66.1.6][1] | See sibling phase state and notes | 1 |
+
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-66.1.6/README.md
+
+<!-- sase:referenced-by:end -->

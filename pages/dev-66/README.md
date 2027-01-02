@@ -149,7 +149,7 @@ flowchart TD
     n1["dev-66.1: Urgency levels and profiles, with %u [in_progress]"]
     n2["dev-66.1.1: The rules in sase-core [closed]"]
     n3["dev-66.1.2: A level works for one agent [closed]"]
-    n4["dev-66.1.3: The sase urgency command and the %u menu [in_progress]"]
+    n4["dev-66.1.3: The sase urgency command and the %u menu [closed]"]
     n5["dev-66.1.4: The level follows the work [closed]"]
     n6["dev-66.1.5: Jobs and researchers [closed]"]
     n7["dev-66.1.6: Show and edit an agent's level [closed]"]
@@ -190,6 +190,13 @@ flowchart TD
 | [bbugyi200.athena.dev-66.1.7](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-66.1.7/README.md) | [dev-66.1.7](dev-66.1.7.md) | 0 |
 | [bbugyi200.athena.dev-66.1.8](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-66.1.8/README.md) | [dev-66.1.8](dev-66.1.8.md) | 0 |
 | [bbugyi200.athena.dev-66.1.land](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-66.1.land/README.md) | [dev-66.1](dev-66.1.md) | 0 |
+| [bbugyi200.athena.dev-66.gem](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-66.gem/README.md) | [dev-66](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| dev--research | [`dev--research@35ffb6f`](https://github.com/bugyi-life/dev--research/commit/35ffb6f7cf0a32375b89108f8cf9e629c2fa273e) | docs(research): add gem research report for urgency profiles (dev-66) | [dev-66](README.md) | 2027-01-01 13:48:47 EST |
 
 <!-- sase:referenced-by:start -->
 

@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202701/urgency_profiles.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bugyi-life/dev--plans/blob/main/202701/urgency_profiles.md
 
@@ -50,7 +50,9 @@ The Bob Task section of dev-66 is the current version.
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:dev-66.1.2][1] | Find the cli phase's bead id | 1 |
+| read-by | [agent:dev-66.1.6][2] | epic notes | 1 |
 
 [1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-66.1.2/README.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-66.1.6/README.md
 
 <!-- sase:referenced-by:end -->
