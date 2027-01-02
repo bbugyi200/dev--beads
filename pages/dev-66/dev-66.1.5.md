@@ -15,3 +15,9 @@ jobs: give job_level to agents that a job proposes and to reviewed standing runs
 
 - **Depends on:** [dev-66.1.2](dev-66.1.2.md) ◐ · ⧖ 2027-01-01
 - **Blocks:** [dev-66.1.8](dev-66.1.8.md) ◐ · ⧖ 2027-01-01
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-66.1.5](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-66.1.5/README.md) | [dev-66.1.5](dev-66.1.5.md) | 0 |

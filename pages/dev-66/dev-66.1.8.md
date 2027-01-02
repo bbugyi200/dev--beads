@@ -18,3 +18,9 @@ rollout: check that every machine has the new SASE, then configure levels and pr
 - **Depends on:** [dev-66.1.5](dev-66.1.5.md) ◐ · ⧖ 2027-01-01
 - **Depends on:** [dev-66.1.6](dev-66.1.6.md) ◐ · ⧖ 2027-01-01
 - **Depends on:** [dev-66.1.7](dev-66.1.7.md) ◐ · ⧖ 2027-01-01
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-66.1.8](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-66.1.8/README.md) | [dev-66.1.8](dev-66.1.8.md) | 0 |

@@ -13,8 +13,14 @@ levels: add the urgency config, accept %u in prompts, save the level, and use it
 
 ## Dependencies
 
-- **Depends on:** [dev-66.1.1](dev-66.1.1.md) ◐ · ⧖ 2027-01-01
+- **Depends on:** [dev-66.1.1](dev-66.1.1.md) ✓ · ⧖ 2027-01-01
 - **Blocks:** [dev-66.1.3](dev-66.1.3.md) ◐ · ⧖ 2027-01-01
 - **Blocks:** [dev-66.1.4](dev-66.1.4.md) ◐ · ⧖ 2027-01-01
 - **Blocks:** [dev-66.1.5](dev-66.1.5.md) ◐ · ⧖ 2027-01-01
 - **Blocks:** [dev-66.1.6](dev-66.1.6.md) ◐ · ⧖ 2027-01-01
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-66.1.2](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-66.1.2/README.md) | [dev-66.1.2](dev-66.1.2.md) | 0 |

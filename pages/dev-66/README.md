@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / dev-66
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `dev-66.plan` · **Size:** large
 **Created:** 2027-01-01 13:34:20 EST
 
 <!-- sase:links:start -->
@@ -12,9 +12,17 @@
 
 | Relation | Artifact | Why |
 | --- | --- | --- |
-| related | [bead:sase-2a0][1] | dev-66 — mentions → sase-2a0 |
+| derives-from | [research:202701/urgency_profiles/urgency_profiles__final.md][1] | Sets late-bound levels, keep_free and free_up config, who each level covers, the picker UX, and the nine risks to fix |
+| implemented-by | [plan:202701/urgency_profiles.md][2] | approved plan for this task |
+| related | [bead:sase-2a0][3] | dev-66 — mentions → sase-2a0 |
+| related | [bead:sase-2b9][4] | sase-2b9 — mentions → dev-66 |
 
-[1]: https://github.com/sase-org/sase--beads/blob/HEAD/pages/sase-2a0/README.md
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bugyi-life/dev--research/blob/HEAD/202701/urgency_profiles/urgency_profiles__final.md
+[2]: https://github.com/bugyi-life/dev--plans/blob/main/202701/urgency_profiles.md
+[3]: https://github.com/sase-org/sase--beads/blob/HEAD/pages/sase-2a0/README.md
+[4]: https://github.com/sase-org/sase--beads/blob/HEAD/pages/sase-2b9/README.md
 
 <!-- sase:links:end -->
 
@@ -61,7 +69,8 @@ Created: 2027-01-01
 - I think we can solve that by building another abstraction on top of queue capacity: urgency.  
 - We should support this by configuring (in my chezmoi repo) "urgency levels" and "urgency profiles”. Levels determine how a task should be prioritized and profiles determine how much total capacity I need to preserve (e.g. based on whether I'm likely to need to launch new planner/research agents) and, based on that, decide what queue capacities are set for each level.  
 - The urgency levels 0-5 should be configured for me. These levels should be associated with values that should be used for the worker role's queue capacity and priority (see the `%queue` directive’s corresponding kwargs for context).  
-- The urgency level for a sase agent should be determined by the new `%u|%urgency` sase directive, which should take a numeric input (remember to show the urgency level descriptions in urgency level completion menus!).
+- The urgency level for a sase agent should be determined by the new `%u|%urgency` sase directive, which should take a numeric input (remember to show the urgency level descriptions in urgency level completion menus!).  
+- 2027-01-01 15:13 — Actually, can we change the urgency profile windows (for my config in my chezmoi repo) to 7pm-12am (Inactive) and 12am-5am (Sleeping)?
 
 ## Instructions
 
@@ -105,9 +114,97 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 Before you recommend or plan anything that touches a linked task, check for its approved plans and research with `sase bead read <bead> -r "<why>"`. A row omits a bead's research and may omit a plan or predate its approval. Open a plan or report with `sase artifact read -p <project> <ref> "<why>"`.
 
+## Notes
+
+[2027-01-01T20:16:40Z · bob-dispatch] Bob task updated
+
+\```text
++ Note: Actually, can we change the urgency profile windows (for my config in my chezmoi repo) to 7pm-12am (Inactive) and 12am-5am (Sleeping)?
+\```
+
+The Bob Task section is the current version.
+
+## Contributions
+
+- `bbugyi200.athena.dev-66.cld` · done · opus · Researched urgency levels and profiles; recommends saving only the level, one number per profile, and a clock-driven schedule.
+  - [research:202701/urgency\_profiles\_\_cld.md](https://github.com/bugyi-life/dev--research/blob/HEAD/202701/urgency_profiles__cld.md)
+- `bbugyi200.athena.dev-66.gem` · done · gemini-4-neon-xhigh · Wrote and registered independent gem research report on Urgency Profiles (research:202701/urgency\_profiles\_\_gem.md)
+  - [research:202701/urgency\_profiles\_\_gem.md](https://github.com/bugyi-life/dev--research/blob/HEAD/202701/urgency_profiles__gem.md)
+- `bbugyi200.athena.dev-66.grk` · done · grok-4.7 · no summary
+  - [research:202701/urgency\_profiles\_\_grk.md](https://github.com/bugyi-life/dev--research/blob/HEAD/202701/urgency_profiles__grk.md)
+- `bbugyi200.athena.dev-66.cdx` · done · gpt-6.3-astra · no summary
+  - [research:202701/urgency\_at\_admission\_\_cdx.md](https://github.com/bugyi-life/dev--research/blob/HEAD/202701/urgency_at_admission__cdx.md)
+- `bbugyi200.athena.dev-66.final` · done · opus · no summary
+  - [research:202701/urgency\_profiles/urgency\_profiles\_\_final.md](https://github.com/bugyi-life/dev--research/blob/HEAD/202701/urgency_profiles/urgency_profiles__final.md)
+- `bbugyi200.athena.dev-66.image` · done · gpt-6.3-astra · no summary
+  - file:explicit:abf3520322d4223a7ab5c912
+- `bbugyi200.athena.dev-66.linker` · done · opus · no summary
+  - [research:202701/urgency\_profiles/urgency\_profiles.md](https://github.com/bugyi-life/dev--research/blob/HEAD/202701/urgency_profiles/urgency_profiles.md)
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["dev-66: Urgency Profiles [open]"]
+    n0["dev-66: Urgency Profiles [in_progress]"]
+    n1["dev-66.1: Urgency levels and profiles, with %u [in_progress]"]
+    n2["dev-66.1.1: The rules in sase-core [closed]"]
+    n3["dev-66.1.2: A level works for one agent [in_progress]"]
+    n4["dev-66.1.3: The sase urgency command and the %u menu [in_progress]"]
+    n5["dev-66.1.4: The level follows the work [in_progress]"]
+    n6["dev-66.1.5: Jobs and researchers [in_progress]"]
+    n7["dev-66.1.6: Show and edit an agent's level [in_progress]"]
+    n8["dev-66.1.7: The profile chip and picker [in_progress]"]
+    n9["dev-66.1.8: Turn it on for all three machines [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n1 --> n7
+    n1 --> n8
+    n1 --> n9
+    n2 -.-> n3
+    n3 -.-> n4
+    n3 -.-> n5
+    n3 -.-> n6
+    n3 -.-> n7
+    n4 -.-> n8
+    n4 -.-> n9
+    n5 -.-> n9
+    n6 -.-> n9
+    n7 -.-> n9
+    n8 -.-> n9
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-66.1.1](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-66.1.1.md) | [dev-66.1.1](dev-66.1.1.md) | 0 |
+| [bbugyi200.athena.dev-66.1.2](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-66.1.2/README.md) | [dev-66.1.2](dev-66.1.2.md) | 0 |
+| [bbugyi200.athena.dev-66.1.3](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-66.1.3/README.md) | [dev-66.1.3](dev-66.1.3.md) | 0 |
+| [bbugyi200.athena.dev-66.1.4](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-66.1.4/README.md) | [dev-66.1.4](dev-66.1.4.md) | 0 |
+| [bbugyi200.athena.dev-66.1.5](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-66.1.5/README.md) | [dev-66.1.5](dev-66.1.5.md) | 0 |
+| [bbugyi200.athena.dev-66.1.6](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-66.1.6/README.md) | [dev-66.1.6](dev-66.1.6.md) | 0 |
+| [bbugyi200.athena.dev-66.1.7](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-66.1.7/README.md) | [dev-66.1.7](dev-66.1.7.md) | 0 |
+| [bbugyi200.athena.dev-66.1.8](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-66.1.8/README.md) | [dev-66.1.8](dev-66.1.8.md) | 0 |
+| [bbugyi200.athena.dev-66.1.land](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-66.1.land/README.md) | [dev-66.1](dev-66.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-66.cld][1] | My research brief | 1 |
+| read-by | [agent:dev-66.final][2] | Lead research for dev-66 | 1 |
+| read-by | [agent:dev-66.gem][3] | Inspect full bead dev-66 metadata and linked context | 1 |
+| read-by | [agent:dev-66.grk][4] | Load the urgency profiles task, instructions, and links | 1 |
+
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-66.cld/README.md
+[2]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-66.final/README.md
+[3]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-66.gem/README.md
+[4]: https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-66.grk/README.md
+
+<!-- sase:referenced-by:end -->

@@ -7,6 +7,34 @@
 **Created:** 2027-01-01 14:21:06 EST
 **Plan:** [202701/urgency\_profiles.md](https://github.com/bugyi-life/dev--plans/blob/main/202701/urgency_profiles.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202701/urgency_profiles.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/bugyi-life/dev--plans/blob/main/202701/urgency_profiles.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Typing %u:2 says how soon a piece of work should start, a profile such as Sleeping loosens every level's limit while Bryan is away, and agents that already wait follow a profile change within seconds.
+
+## Notes
+
+[2027-01-01T20:16:46Z · bob-dispatch] Bob task updated
+
+\```text
++ Note: Actually, can we change the urgency profile windows (for my config in my chezmoi repo) to 7pm-12am (Inactive) and 12am-5am (Sleeping)?
+\```
+
+The Bob Task section of dev-66 is the current version.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-66.1.land](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-66.1.land/README.md) | [dev-66.1](dev-66.1.md) | 0 |
