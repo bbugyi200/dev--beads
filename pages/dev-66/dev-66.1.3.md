@@ -13,7 +13,7 @@ cli: add sase urgency list, set and auto, and show each level's description when
 
 ## Dependencies
 
-- **Depends on:** [dev-66.1.2](dev-66.1.2.md) ◐ · ⧖ 2027-01-01
+- **Depends on:** [dev-66.1.2](dev-66.1.2.md) ✓ · ⧖ 2027-01-01
 - **Blocks:** [dev-66.1.7](dev-66.1.7.md) ◐ · ⧖ 2027-01-01
 - **Blocks:** [dev-66.1.8](dev-66.1.8.md) ◐ · ⧖ 2027-01-01
 

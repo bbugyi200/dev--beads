@@ -13,7 +13,7 @@ travel: carry the level through sessions, swarms, restarts, epics and the approv
 
 ## Dependencies
 
-- **Depends on:** [dev-66.1.2](dev-66.1.2.md) ◐ · ⧖ 2027-01-01
+- **Depends on:** [dev-66.1.2](dev-66.1.2.md) ✓ · ⧖ 2027-01-01
 - **Blocks:** [dev-66.1.8](dev-66.1.8.md) ◐ · ⧖ 2027-01-01
 
 ## Agents

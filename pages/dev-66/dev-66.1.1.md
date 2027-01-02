@@ -29,10 +29,22 @@ core: parse %u, pick the profile for a moment, work out a level's limit, judge a
 
 ## Dependencies
 
-- **Blocks:** [dev-66.1.2](dev-66.1.2.md) ◐ · ⧖ 2027-01-01
+- **Blocks:** [dev-66.1.2](dev-66.1.2.md) ✓ · ⧖ 2027-01-01
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.dev-66.1.1](https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-66.1.1.md) | [dev-66.1.1](dev-66.1.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:dev-66.1.1--1][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/bugyi-life/dev--agents/blob/main/sessions/bbugyi200.athena.dev-66.1.1.md
+
+<!-- sase:referenced-by:end -->

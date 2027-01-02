@@ -148,7 +148,7 @@ flowchart TD
     n0["dev-66: Urgency Profiles [in_progress]"]
     n1["dev-66.1: Urgency levels and profiles, with %u [in_progress]"]
     n2["dev-66.1.1: The rules in sase-core [closed]"]
-    n3["dev-66.1.2: A level works for one agent [in_progress]"]
+    n3["dev-66.1.2: A level works for one agent [closed]"]
     n4["dev-66.1.3: The sase urgency command and the %u menu [in_progress]"]
     n5["dev-66.1.4: The level follows the work [in_progress]"]
     n6["dev-66.1.5: Jobs and researchers [in_progress]"]
