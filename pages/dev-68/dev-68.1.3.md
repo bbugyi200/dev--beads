@@ -14,3 +14,9 @@ rows: in sase, show the reason, keep the right actions, skip unread marks and up
 ## Dependencies
 
 - **Depends on:** [dev-68.1.2](dev-68.1.2.md) ◐ · ⧖ 2027-01-01
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.dev-68.1.3](https://github.com/bugyi-life/dev--agents/blob/main/agents/bbugyi200.athena.dev-68.1.3/README.md) | [dev-68.1.3](dev-68.1.3.md) | 0 |
